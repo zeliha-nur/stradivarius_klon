@@ -1,76 +1,118 @@
-import express, { type Request, type Response } from 'express'
-import cors from 'cors'
-import fs from 'node:fs'
-import path from 'node:path'
-
-const app = express()
-const PORT = 3001
-
-app.use(cors())
-app.use(express.json())
-
-const dataDir = path.join(process.cwd(), 'server-api', 'data')
-
-function readJson<T>(filename: string): T[] {
-  const filePath = path.join(dataDir, filename)
-  if (!fs.existsSync(filePath)) return []
-  return JSON.parse(fs.readFileSync(filePath, 'utf-8')) as T[]
+export interface ProductVariant {
+  color: string
+  colorHex: string
+  sizes: string[]
+  stock: number
 }
 
-// 1. Sağlık kontrolü
-app.get('/api/health', (_req: Request, res: Response) => {
-  res.json({ success: true, data: { status: 'ok' } })
-})
+export interface Product {
+  id: string
+  slug: string
+  title: string
+  description: string
+  price: number
+  discountPrice?: number
+  categorySlug: string
+  brandSlug: string
+  images: string[]
+  variants: ProductVariant[]
+  rating: number
+  reviewCount: number
+  isNew?: boolean
+  isFeatured?: boolean
+  tags: string[]
+}
 
-// 2. Ürün listesi (filtreleme, arama, sıralama, sayfalama destekli)
-app.get('/api/products', (req: Request, res: Response) => {
-  let products = readJson<any>('products.json')
-  const { category, brand, q, sort, page = '1', limit = '12' } = req.query
+export interface Category {
+  id: string
+  slug: string
+  name: string
+  image: string
+  description: string
+}
 
-  if (typeof category === 'string' && category) {
-    products = products.filter(p => p.categorySlug === category)
-  }
-  if (typeof brand === 'string' && brand) {
-    products = products.filter(p => p.brandSlug === brand)
-  }
-  if (typeof q === 'string' && q) {
-    const query = q.toLowerCase()
-    products = products.filter(p => p.title.toLowerCase().includes(query))
-  }
+export interface Brand {
+  id: string
+  slug: string
+  name: string
+  logoText: string
+  description: string
+}
 
-  if (sort === 'price_asc') {
-    products.sort((a, b) => (a.discountPrice ?? a.price) - (b.discountPrice ?? b.price))
-  } else if (sort === 'price_desc') {
-    products.sort((a, b) => (b.discountPrice ?? b.price) - (a.discountPrice ?? a.price))
-  } else if (sort === 'rating') {
-    products.sort((a, b) => b.rating - a.rating)
-  }
+export interface Campaign {
+  id: string
+  slug: string
+  title: string
+  subtitle: string
+  discountRate: number
+  bannerImage: string
+  active: boolean
+}
 
-  const total = products.length
-  const pageNum = Math.max(1, Number(page))
-  const limitNum = Math.max(1, Number(limit))
-  const start = (pageNum - 1) * limitNum
-  const paginated = products.slice(start, start + limitNum)
+export interface Banner {
+  id: string
+  title: string
+  subtitle: string
+  image: string
+  ctaText: string
+  ctaLink: string
+}
 
-  res.json({ success: true, data: paginated, total, page: pageNum, limit: limitNum })
-})
+export interface CartItem {
+  productId: string
+  title: string
+  price: number
+  image: string
+  color: string
+  size: string
+  quantity: number
+}
 
-// 3. Ürün detay
-app.get('/api/products/:id', (req: Request, res: Response) => {
-  const products = readJson<any>('products.json')
-  const product = products.find(p => p.id === req.params.id || p.slug === req.params.id)
-  if (!product) {
-    res.status(404).json({ success: false, message: 'Ürün bulunamadı' })
-    return
-  }
-  res.json({ success: true, data: product })
-})
+export interface Address {
+  id: string
+  title: string
+  fullName: string
+  phone: string
+  city: string
+  district: string
+  detail: string
+  zipCode: string
+  isDefault: boolean
+}
 
-// 4. Kategoriler
-app.get('/api/categories', (_req: Request, res: Response) => {
-  res.json({ success: true, data: readJson('categories.json') })
-})
+export interface Order {
+  id: string
+  userId: string
+  items: CartItem[]
+  totalAmount: number
+  status: 'hazirlaniyor' | 'kargoda' | 'teslim_edildi' | 'iptal'
+  address: Address
+  createdAt: string
+}
 
-app.listen(PORT, () => {
-  console.log(`Express API http://localhost:${PORT} adresinde çalışıyor`)
-})
+export interface UserProfile {
+  uid: string
+  email: string
+  fullName: string
+  phone?: string
+  createdAt: string
+}
+
+export interface Review {
+  id: string
+  productId: string
+  userId: string
+  userName: string
+  rating: number
+  comment: string
+  createdAt: string
+}
+
+export interface ApiResponse<T> {
+  success: boolean
+  data: T
+  total?: number
+  page?: number
+  limit?: number
+  message?: string
+}
