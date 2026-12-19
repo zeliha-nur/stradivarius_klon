@@ -1,0 +1,46 @@
+[
+  {
+    "id": "p1",
+    "slug": "oversize-siyah-blazer-ceket",
+    "title": "Oversize Siyah Blazer Ceket",
+    "description": "Çift düğmeli, vatkalı, içi astarlı klasik kesim oversize blazer ceket.",
+    "price": 1899.95,
+    "discountPrice": 1499.95,
+    "categorySlug": "kadin-ceket",
+    "brandSlug": "stradivarius-studio",
+    "images": [
+      "https://picsum.photos/seed/p1a/800/1100",
+      "https://picsum.photos/seed/p1b/800/1100"
+    ],
+    "variants": [
+      { "color": "Siyah", "colorHex": "#111111", "sizes": ["XS", "S", "M", "L"], "stock": 15 },
+      { "color": "Ekru", "colorHex": "#F5F2EB", "sizes": ["S", "M", "L"], "stock": 8 }
+    ],
+    "rating": 4.8,
+    "reviewCount": 42,
+    "isNew": true,
+    "isFeatured": true,
+    "tags": ["ofis", "blazer", "sonbahar"]
+  },
+  {
+    "id": "p2",
+    "slug": "wide-leg-yuksek-bel-jean",
+    "title": "Wide Leg Yüksek Bel Jean",
+    "description": "Geniş paça, pamuklu denim kumaştan üretilmiş yüksek bel pantolon.",
+    "price": 1299.95,
+    "categorySlug": "pantolon",
+    "brandSlug": "stradivarius-denim",
+    "images": [
+      "https://picsum.photos/seed/p2a/800/1100",
+      "https://picsum.photos/seed/p2b/800/1100"
+    ],
+    "variants": [
+      { "color": "Açık Mavi", "colorHex": "#9BB7D4", "sizes": ["34", "36", "38", "40"], "stock": 20 }
+    ],
+    "rating": 4.6,
+    "reviewCount": 29,
+    "isNew": false,
+    "isFeatured": true,
+    "tags": ["denim", "gunluk"]
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "id": "c1", "slug": "kadin-ceket", "name": "Ceket & Kaban", "image": "https://picsum.photos/seed/cat1/600/800", "description": "Mevsimlik ve kışlık kadın ceket modelleri." },
+  { "id": "c2", "slug": "pantolon", "name": "Pantolon & Jean", "image": "https://picsum.photos/seed/cat2/600/800", "description": "Yüksek bel, wide leg ve mom jean seçenekleri." },
+  { "id": "c3", "slug": "elbise", "name": "Elbise", "image": "https://picsum.photos/seed/cat3/600/800", "description": "Günlük ve özel gün elbiseleri." },
+  { "id": "c4", "slug": "triko", "name": "Triko & Kazak", "image": "https://picsum.photos/seed/cat4/600/800", "description": "Yumuşak dokulu kazak ve hırkalar." },
+  { "id": "c5", "slug": "ayakkabi", "name": "Ayakkabı & Bot", "image": "https://picsum.photos/seed/cat5/600/800", "description": "Bot, çizme ve günlük spor ayakkabılar." }
+]
