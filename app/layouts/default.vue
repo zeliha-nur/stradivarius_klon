@@ -2,6 +2,9 @@
 import { useCartStore } from '../stores/cart'
 
 const cartStore = useCartStore()
+const route = useRoute()
+const isHomePage = computed(() => route.path === '/')
+
 const isMenuOpen = ref(false)
 const isSearchOpen = ref(false)
 const showA11yWidget = ref(true)
@@ -177,8 +180,8 @@ async function handleDrawerSearch() {
 
 <template>
   <div class="layout-default">
-    <!-- Her Zaman Şeffaf Sabit Üst Menü -->
-    <header class="site-header">
+    <!-- Ana sayfada şeffaf, diğer sayfalarda beyaz zeminli üst menü -->
+    <header class="site-header" :class="{ 'is-solid': !isHomePage }">
       <div class="header-left">
         <button class="menu-btn" aria-label="Menü" @click="isMenuOpen = true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -519,7 +522,7 @@ async function handleDrawerSearch() {
 </template>
 
 <style scoped>
-/* Her zaman şeffaf, beyaz yazı ve ikonlu üst menü */
+/* Ana sayfada şeffaf, beyaz yazı ve ikonlu üst menü */
 .site-header {
   position: fixed;
   top: 0;
@@ -531,6 +534,33 @@ async function handleDrawerSearch() {
   padding: 18px 28px;
   z-index: 100;
   background: transparent;
+  color: #ffffff;
+}
+
+/* Ana sayfa dışındaki sayfalarda beyaz zemin + siyah yazı header */
+.site-header.is-solid {
+  background: #ffffff;
+  color: #111111;
+  border-bottom: 1px solid #ececec;
+}
+
+.site-header.is-solid .menu-btn {
+  border-color: #111111;
+  color: #111111;
+}
+
+.site-header.is-solid .header-logo,
+.site-header.is-solid .icon-btn {
+  color: #111111;
+}
+
+.site-header.is-solid .search-box {
+  background: #f4f4f4;
+  color: #111111;
+}
+
+.site-header.is-solid .cart-badge {
+  background: #111111;
   color: #ffffff;
 }
 
