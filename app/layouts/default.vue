@@ -7,23 +7,116 @@ const isSearchOpen = ref(false)
 const showA11yWidget = ref(true)
 
 const activeDrawerTab = ref<'koleksiyon' | 'stradilooks'>('koleksiyon')
+const activeSubmenuKey = ref<string | null>(null)
 const drawerSearch = ref('')
 const overlaySearch = ref('')
 const searchInputRef = ref<HTMLInputElement | null>(null)
 const recommendedRef = ref<HTMLElement | null>(null)
 
-const menuItems = [
+interface SubMenuItem {
+  label: string
+  to: string
+  badge?: string
+  highlight?: boolean
+}
+
+interface MenuItem {
+  num: string
+  key?: string
+  label: string
+  to: string
+  arrow: boolean
+  badge?: string
+  highlight?: boolean
+}
+
+const menuItems: MenuItem[] = [
   { num: '01', label: 'YENİ', to: '/category/kadin-ceket', arrow: false },
   { num: '02', label: 'PARTY', to: '/category/elbise', arrow: false },
-  { num: '03', label: 'GİYİM', to: '/category/pantolon', arrow: true },
-  { num: '04', label: 'AYAKKABI', to: '/category/ayakkabi', arrow: true },
-  { num: '05', label: 'AKSESUAR', to: '/category/canta', arrow: true },
+  { num: '03', key: 'giyim', label: 'GİYİM', to: '/category/giyim', arrow: true },
+  { num: '04', key: 'ayakkabi', label: 'AYAKKABI', to: '/category/ayakkabi', arrow: true },
+  { num: '05', key: 'aksesuar', label: 'AKSESUAR', to: '/category/aksesuar', arrow: true },
   { num: '06', label: 'ÇANTA', to: '/category/canta', arrow: false },
   { num: '07', label: 'STR TEEN', to: '/category/elbise', arrow: false, badge: 'UPDATED' },
   { num: '08', label: 'CASUAL SPORT', to: '/category/triko', arrow: false },
   { num: '09', label: 'ÖZEL FİYATLAR', to: '/campaigns', arrow: false, highlight: true },
   { num: '10', label: 'HEDİYE KARTI', to: '/campaigns', arrow: false }
 ]
+
+const subMenus: Record<string, SubMenuItem[]> = {
+  giyim: [
+    { label: 'JEAN', to: '/category/jean' },
+    { label: 'PANTOLON', to: '/category/pantolon' },
+    { label: 'CEKETLER VE TRENÇKOTLAR', to: '/category/kadin-ceket' },
+    { label: 'KABAN', to: '/category/kaban' },
+    { label: 'SUNİ KÜRK', to: '/category/suni-kurk' },
+    { label: 'KAZAK VE HIRKA', to: '/category/kazak-hirka' },
+    { label: 'TRİKO', to: '/category/triko' },
+    { label: 'SWEATSHİRT', to: '/category/sweatshirt' },
+    { label: 'ELBİSE', to: '/category/elbise' },
+    { label: 'TOP VE BODY', to: '/category/top-body' },
+    { label: 'TİŞÖRT', to: '/category/tisort' },
+    { label: 'GÖMLEK VE BLUZ', to: '/category/gomlek-bluz' },
+    { label: 'ETEK', to: '/category/etek' },
+    { label: 'ŞORT VE BERMUDA', to: '/category/sort-bermuda' },
+    { label: 'PARTY', to: '/category/party' },
+    { label: 'BASİCS', to: '/category/basics' },
+    { label: 'İKİLİ TAKIMLAR', to: '/category/ikili-takimlar' },
+    { label: 'TÜMÜNÜ GÖR', to: '/category/giyim' },
+    { label: 'ÖZEL FİYATLAR', to: '/campaigns', highlight: true }
+  ],
+  ayakkabi: [
+    { label: 'TÜMÜ', to: '/category/ayakkabi' },
+    { label: 'YENİ', to: '/category/ayakkabi-yeni' },
+    { label: 'ÇİZME | BOT', to: '/category/cizme-bot' },
+    { label: 'TOPUKLU AYAKKABI', to: '/category/topuklu-ayakkabi' },
+    { label: 'DÜZ AYAKKABI', to: '/category/duz-ayakkabi' },
+    { label: 'BABET', to: '/category/babet' },
+    { label: 'MAKOSEN', to: '/category/makosen' },
+    { label: 'SPOR AYAKKABI', to: '/category/spor-ayakkabi' },
+    { label: 'SANDALET', to: '/category/sandalet' },
+    { label: 'DERİ', to: '/category/deri-ayakkabi' },
+    { label: 'PARTY', to: '/category/party-ayakkabi' },
+    { label: 'HOLIDAY SHOES GUIDE', to: '/category/holiday-shoes-guide', badge: 'NEW' },
+    { label: 'EVERYDAY SHOES', to: '/category/everyday-shoes' },
+    { label: 'THE BOOT GUIDE', to: '/category/the-boot-guide' },
+    { label: 'ÖZEL FİYATLAR', to: '/campaigns', highlight: true }
+  ],
+  aksesuar: [
+    { label: 'TÜMÜ', to: '/category/aksesuar' },
+    { label: 'HEDİYE REHBERİ 🎁', to: '/campaigns' },
+    { label: 'KIŞ AKSESUARLARI', to: '/category/kis-aksesuarlari' },
+    { label: 'PARTY', to: '/category/party-aksesuar' },
+    { label: 'ÇANTA', to: '/category/canta' },
+    { label: 'CÜZDAN', to: '/category/cuzdan' },
+    { label: 'BİJUTERİ', to: '/category/bijuteri' },
+    { label: 'BALAKLAVALAR | ATKILAR', to: '/category/balaklava-atki' },
+    { label: 'KEMER', to: '/category/kemer' },
+    { label: 'ŞAPKA VE BERE', to: '/category/sapka-bere' },
+    { label: 'SAÇ AKSESUARI', to: '/category/sac-aksesuari' },
+    { label: 'GÜNEŞ GÖZLÜĞÜ', to: '/category/gunes-gozlugu' },
+    { label: 'PARFÜM', to: '/category/parfum' }
+  ]
+}
+
+const currentSubMenu = computed(() => {
+  if (!activeSubmenuKey.value) return []
+  return subMenus[activeSubmenuKey.value] ?? []
+})
+
+function closeMenu() {
+  isMenuOpen.value = false
+  activeSubmenuKey.value = null
+}
+
+function handleMenuItemClick(item: MenuItem, e: MouseEvent) {
+  if (item.key && subMenus[item.key]) {
+    e.preventDefault()
+    activeSubmenuKey.value = activeSubmenuKey.value === item.key ? null : item.key
+    return
+  }
+  closeMenu()
+}
 
 const recommendedItems = [
   { id: 1, slug: 'd92-straight-fit-genis-paca-jean', title: 'D92 Straight fit geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-06.jpg' },
@@ -44,7 +137,7 @@ const filteredRecommended = computed(() => {
 })
 
 function openSearchOverlay() {
-  isMenuOpen.value = false
+  closeMenu()
   isSearchOpen.value = true
   nextTick(() => {
     searchInputRef.value?.focus()
@@ -72,7 +165,7 @@ async function handleOverlaySearch() {
 
 async function handleDrawerSearch() {
   const q = drawerSearch.value.trim()
-  isMenuOpen.value = false
+  closeMenu()
   if (q) {
     await navigateTo({ path: '/search', query: { q } })
     drawerSearch.value = ''
@@ -142,7 +235,6 @@ async function handleDrawerSearch() {
     <!-- Üstten Açılan Tam Genişlik Arama Paneli (Search Overlay) -->
     <div v-if="isSearchOpen" class="search-overlay-backdrop" @click="closeSearchOverlay">
       <div class="search-overlay-panel" @click.stop>
-        <!-- Üst Bar: Geri Ok + Input + Sağ İkonlar -->
         <div class="search-overlay-top">
           <button class="overlay-back-btn" aria-label="Geri" @click="closeSearchOverlay">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -185,7 +277,6 @@ async function handleDrawerSearch() {
           </div>
         </div>
 
-        <!-- Önerilen Ürünler Alanı -->
         <div class="recommended-section">
           <h3 class="recommended-title">SENİN İÇİN ÖNERİLENLER</h3>
 
@@ -221,95 +312,119 @@ async function handleDrawerSearch() {
       </div>
     </div>
 
-    <!-- Orijinal Stradivarius Sol Menü Çekmecesi -->
-    <div v-if="isMenuOpen" class="drawer-backdrop" @click="isMenuOpen = false">
-      <aside class="menu-drawer" @click.stop>
-        <!-- Üst Bar: X + Ara + Büyüteç -->
-        <div class="drawer-header">
-          <button class="drawer-close-btn" aria-label="Menüyü kapat" @click="isMenuOpen = false">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-              <line x1="4" y1="4" x2="20" y2="20" />
-              <line x1="20" y1="4" x2="4" y2="20" />
-            </svg>
-          </button>
-
-          <form class="drawer-search-form" @submit.prevent="handleDrawerSearch">
-            <input
-              v-model="drawerSearch"
-              type="text"
-              placeholder="Ara"
-              class="drawer-search-input"
-              @focus="openSearchOverlay"
-            />
-            <button type="submit" class="drawer-search-submit" aria-label="Ara">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <circle cx="11" cy="11" r="7" />
-                <line x1="20" y1="20" x2="16.4" y2="16.4" />
+    <!-- Orijinal Stradivarius Sol Menü + Sağa Açılan Alt Menü Paneli -->
+    <div v-if="isMenuOpen" class="drawer-backdrop" @click="closeMenu">
+      <div class="drawer-wrapper" @click.stop>
+        <!-- 1. Sol Ana Menü Çekmecesi -->
+        <aside class="menu-drawer">
+          <div class="drawer-header">
+            <button class="drawer-close-btn" aria-label="Menüyü kapat" @click="closeMenu">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                <line x1="4" y1="4" x2="20" y2="20" />
+                <line x1="20" y1="4" x2="4" y2="20" />
               </svg>
             </button>
-          </form>
-        </div>
 
-        <!-- Sekmeler: KOLEKSİYON | #STRADILOOKS -->
-        <div class="drawer-tabs">
-          <button
-            class="drawer-tab"
-            :class="{ active: activeDrawerTab === 'koleksiyon' }"
-            @click="activeDrawerTab = 'koleksiyon'"
-          >
-            KOLEKSİYON
-          </button>
-          <button
-            class="drawer-tab"
-            :class="{ active: activeDrawerTab === 'stradilooks' }"
-            @click="activeDrawerTab = 'stradilooks'"
-          >
-            #STRADILOOKS
-          </button>
-        </div>
-
-        <!-- Kaydırılabilir İçerik -->
-        <div class="drawer-scroll-body">
-          <nav v-if="activeDrawerTab === 'koleksiyon'" class="drawer-list" @click="isMenuOpen = false">
-            <NuxtLink
-              v-for="item in menuItems"
-              :key="item.num"
-              :to="item.to"
-              class="drawer-list-item"
-              :class="{ 'is-highlight': item.highlight }"
-            >
-              <span class="item-left">
-                <span class="item-num">{{ item.num }}</span>
-                <span class="item-label">{{ item.label }}</span>
-                <span v-if="item.badge" class="item-badge">{{ item.badge }}</span>
-              </span>
-              <svg
-                v-if="item.arrow"
-                class="item-arrow"
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <polyline points="9 5 16 12 9 19" />
-              </svg>
-            </NuxtLink>
-          </nav>
-
-          <div v-else class="drawer-stradilooks" @click="isMenuOpen = false">
-            <p class="stradilooks-drawer-text">
-              En iyi kıyafetinle bize ilham ver! Stradivarius stillerini #stradilooks etiketiyle keşfet.
-            </p>
-            <NuxtLink to="/campaigns" class="stradilooks-drawer-link">
-              TÜM LOOKLARI KEŞFET
-            </NuxtLink>
+            <form class="drawer-search-form" @submit.prevent="handleDrawerSearch">
+              <input
+                v-model="drawerSearch"
+                type="text"
+                placeholder="Ara"
+                class="drawer-search-input"
+                @focus="openSearchOverlay"
+              />
+              <button type="submit" class="drawer-search-submit" aria-label="Ara">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="11" cy="11" r="7" />
+                  <line x1="20" y1="20" x2="16.4" y2="16.4" />
+                </svg>
+              </button>
+            </form>
           </div>
-        </div>
-      </aside>
+
+          <div class="drawer-tabs">
+            <button
+              class="drawer-tab"
+              :class="{ active: activeDrawerTab === 'koleksiyon' }"
+              @click="activeDrawerTab = 'koleksiyon'"
+            >
+              KOLEKSİYON
+            </button>
+            <button
+              class="drawer-tab"
+              :class="{ active: activeDrawerTab === 'stradilooks' }"
+              @click="activeDrawerTab = 'stradilooks'; activeSubmenuKey = null"
+            >
+              #STRADILOOKS
+            </button>
+          </div>
+
+          <div class="drawer-scroll-body">
+            <nav v-if="activeDrawerTab === 'koleksiyon'" class="drawer-list">
+              <NuxtLink
+                v-for="item in menuItems"
+                :key="item.num"
+                :to="item.to"
+                class="drawer-list-item"
+                :class="{
+                  'is-highlight': item.highlight,
+                  'is-active': item.key && activeSubmenuKey === item.key
+                }"
+                @mouseenter="item.key ? (activeSubmenuKey = item.key) : null"
+                @click="(e: MouseEvent) => handleMenuItemClick(item, e)"
+              >
+                <span class="item-left">
+                  <span class="item-num">{{ item.num }}</span>
+                  <span class="item-label">{{ item.label }}</span>
+                  <span v-if="item.badge" class="item-badge">{{ item.badge }}</span>
+                </span>
+                <svg
+                  v-if="item.arrow"
+                  class="item-arrow"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="9 5 16 12 9 19" />
+                </svg>
+              </NuxtLink>
+            </nav>
+
+            <div v-else class="drawer-stradilooks" @click="closeMenu">
+              <p class="stradilooks-drawer-text">
+                En iyi kıyafetinle bize ilham ver! Stradivarius stillerini #stradilooks etiketiyle keşfet.
+              </p>
+              <NuxtLink to="/campaigns" class="stradilooks-drawer-link">
+                TÜM LOOKLARI KEŞFET
+              </NuxtLink>
+            </div>
+          </div>
+        </aside>
+
+        <!-- 2. Sağ Alt Menü Paneli (GİYİM / AYAKKABI / AKSESUAR) -->
+        <aside v-if="activeSubmenuKey && currentSubMenu.length" class="submenu-drawer">
+          <div class="submenu-scroll-body">
+            <nav class="submenu-list">
+              <NuxtLink
+                v-for="sub in currentSubMenu"
+                :key="sub.label"
+                :to="sub.to"
+                class="submenu-item"
+                :class="{ 'is-highlight': sub.highlight }"
+                @click="closeMenu"
+              >
+                <span class="submenu-label">{{ sub.label }}</span>
+                <span v-if="sub.badge" class="item-badge">{{ sub.badge }}</span>
+              </NuxtLink>
+            </nav>
+          </div>
+        </aside>
+      </div>
     </div>
 
     <main class="site-main">
@@ -364,7 +479,6 @@ async function handleDrawerSearch() {
         </div>
       </div>
 
-      <!-- 1. Boydan Boya İnce Beyaz Çizgi -->
       <div class="footer-top-line" />
 
       <div class="footer-seo-block">
@@ -378,7 +492,6 @@ async function handleDrawerSearch() {
         </p>
       </div>
 
-      <!-- 2. Menü Satırı (Üstü ve altı boydan boya çizgili) -->
       <nav class="footer-menu-row">
         <NuxtLink to="/faq">YARDIM</NuxtLink>
         <NuxtLink to="/about">HAKKIMIZDA</NuxtLink>
@@ -390,7 +503,6 @@ async function handleDrawerSearch() {
         <span>TURKEY | TÜRKÇE</span>
       </nav>
 
-      <!-- 3. Dev STRADIVARIUS Logosu -->
       <div class="footer-giant-brand">
         <svg class="brand-emblem" viewBox="0 0 120 180" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M64 14C78 14 82 36 68 58C54 80 30 92 30 116C30 134 45 148 64 148C83 148 96 134 96 116C96 98 83 84 66 84C51 84 42 94 42 106C42 117 50 125 60 125C68 125 74 119 74 111C74 103 68 98 61 98" />
@@ -399,7 +511,6 @@ async function handleDrawerSearch() {
         <span class="giant-word">STRADIVARIUS</span>
       </div>
 
-      <!-- 4. En Alt İnce Çizgi ve Telif Yazısı -->
       <div class="footer-bottom-copy">
         <p class="footer-copy">© 2026 Stradivarius</p>
       </div>
@@ -677,12 +788,19 @@ async function handleDrawerSearch() {
   cursor: pointer;
 }
 
-/* Sol Çekmece (Orijinal Stradivarius Hamburger Sidebar) */
+/* Sol Çekmece + Sağa Açılan Alt Menü */
 .drawer-backdrop {
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.45);
   z-index: 200;
+}
+
+.drawer-wrapper {
+  display: flex;
+  height: 100%;
+  width: fit-content;
+  max-width: 100vw;
 }
 
 .menu-drawer {
@@ -694,6 +812,63 @@ async function handleDrawerSearch() {
   display: flex;
   flex-direction: column;
   font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
+  border-right: 1px solid #ececec;
+}
+
+.submenu-drawer {
+  width: 360px;
+  max-width: 85vw;
+  height: 100%;
+  background: #ffffff;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.submenu-scroll-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 28px 36px 40px;
+  scrollbar-width: thin;
+  scrollbar-color: #d9d9d9 transparent;
+}
+
+.submenu-scroll-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.submenu-scroll-body::-webkit-scrollbar-thumb {
+  background: #d9d9d9;
+  border-radius: 999px;
+}
+
+.submenu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.submenu-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #111111;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  width: fit-content;
+}
+
+.submenu-item:hover .submenu-label {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+
+.submenu-item.is-highlight {
+  color: #e60023;
 }
 
 /* Üst Arama Alanı */
@@ -808,14 +983,11 @@ async function handleDrawerSearch() {
   text-decoration: none;
 }
 
-.drawer-list-item:hover .item-label {
+.drawer-list-item:hover .item-label,
+.drawer-list-item.is-active .item-label {
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-thickness: 1.5px;
-}
-
-.drawer-list-item:hover {
-  opacity: 1;
 }
 
 .drawer-list-item.is-highlight {
@@ -984,7 +1156,6 @@ async function handleDrawerSearch() {
   line-height: 1.5;
 }
 
-/* 1. Boydan Boya İnce Beyaz Çizgi */
 .footer-top-line {
   width: 100%;
   border-top: 1px solid rgba(255, 255, 255, 0.55);
@@ -1023,7 +1194,6 @@ async function handleDrawerSearch() {
   color: #ffffff;
 }
 
-/* 2. Menü Satırı */
 .footer-menu-row {
   display: flex;
   flex-wrap: wrap;
@@ -1048,7 +1218,6 @@ async function handleDrawerSearch() {
   text-decoration: underline;
 }
 
-/* 3. Dev STRADIVARIUS Logosu */
 .footer-giant-brand {
   display: flex;
   align-items: center;
@@ -1076,7 +1245,6 @@ async function handleDrawerSearch() {
   white-space: nowrap;
 }
 
-/* 4. En Alt Telif Alanı */
 .footer-bottom-copy {
   width: 100%;
   border-top: 1px solid rgba(255, 255, 255, 0.55);
@@ -1104,6 +1272,13 @@ async function handleDrawerSearch() {
   .drawer-scroll-body {
     padding-left: 20px;
     padding-right: 20px;
+  }
+  .submenu-drawer {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    max-width: 100vw;
+    z-index: 210;
   }
 }
 </style>
