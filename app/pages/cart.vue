@@ -171,7 +171,7 @@ function removeItem(productId: string, size: string, color: string) {
               <strong class="total-amount">{{ formatPrice(subtotal) }}</strong>
             </div>
 
-            <NuxtLink to="/checkout" class="checkout-btn">
+            <NuxtLink to="/login?redirect=/checkout" class="checkout-btn">
               SİPARİŞİ İŞLEME KOY
             </NuxtLink>
           </div>
