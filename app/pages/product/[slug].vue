@@ -88,6 +88,7 @@ const isFavorite = ref(false)
 const sizeError = ref(false)
 const addedFeedback = ref(false)
 const openAccordion = ref<'desc' | 'shipping' | null>('desc')
+const isMiniCartOpen = ref(false)
 
 watch(slug, () => {
   selectedImage.value = 0
@@ -119,9 +120,16 @@ function handleAddToCart() {
   })
 
   addedFeedback.value = true
+  isMiniCartOpen.value = true
   setTimeout(() => {
     addedFeedback.value = false
   }, 2000)
+}
+
+function selectSizeAndAdd(size: string) {
+  selectedSize.value = size
+  sizeError.value = false
+  handleAddToCart()
 }
 
 useSeoMeta({
@@ -216,7 +224,7 @@ useSeoMeta({
               type="button"
               class="size-btn"
               :class="{ active: selectedSize === size }"
-              @click="selectedSize = size; sizeError = false"
+              @click="selectSizeAndAdd(size)"
             >
               {{ size }}
             </button>
@@ -272,6 +280,14 @@ useSeoMeta({
         />
       </div>
     </div>
+
+    <!-- Sağdan Açılan Mini Sepet -->
+    <OrganismsMiniCartDrawer
+      :is-open="isMiniCartOpen"
+      :added-image="product.image"
+      :added-title="product.title"
+      @close="isMiniCartOpen = false"
+    />
   </section>
 </template>
 
