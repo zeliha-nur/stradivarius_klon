@@ -3,7 +3,83 @@ import { useCartStore } from '../stores/cart'
 
 const cartStore = useCartStore()
 const isMenuOpen = ref(false)
+const isSearchOpen = ref(false)
 const showA11yWidget = ref(true)
+
+const activeDrawerTab = ref<'koleksiyon' | 'stradilooks'>('koleksiyon')
+const drawerSearch = ref('')
+const overlaySearch = ref('')
+const searchInputRef = ref<HTMLInputElement | null>(null)
+const recommendedRef = ref<HTMLElement | null>(null)
+
+const menuItems = [
+  { num: '01', label: 'YENİ', to: '/category/kadin-ceket', arrow: false },
+  { num: '02', label: 'PARTY', to: '/category/elbise', arrow: false },
+  { num: '03', label: 'GİYİM', to: '/category/pantolon', arrow: true },
+  { num: '04', label: 'AYAKKABI', to: '/category/ayakkabi', arrow: true },
+  { num: '05', label: 'AKSESUAR', to: '/category/canta', arrow: true },
+  { num: '06', label: 'ÇANTA', to: '/category/canta', arrow: false },
+  { num: '07', label: 'STR TEEN', to: '/category/elbise', arrow: false, badge: 'UPDATED' },
+  { num: '08', label: 'CASUAL SPORT', to: '/category/triko', arrow: false },
+  { num: '09', label: 'ÖZEL FİYATLAR', to: '/campaigns', arrow: false, highlight: true },
+  { num: '10', label: 'HEDİYE KARTI', to: '/campaigns', arrow: false }
+]
+
+const recommendedItems = [
+  { id: 1, slug: 'd92-straight-fit-genis-paca-jean', title: 'D92 Straight fit geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-06.jpg' },
+  { id: 2, slug: 'ayarlanabilir-dugmeli-kisa-paca-pantolon', title: 'Ayarlanabilir düğmeli klasik pantolon', price: '1.890,00 TL', image: '/images/latest/latest-10.jpg' },
+  { id: 3, slug: 'd80-barrel-fit-jean', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg' },
+  { id: 4, slug: 'd92-straight-fit-genis-paca-jean-2', title: 'D92 Straight fit geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-08.jpg' },
+  { id: 5, slug: 'd80-barrel-fit-jean-2', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg' },
+  { id: 6, slug: 'd91-dusuk-bel-genis-paca-jean', title: 'D91 düşük bel geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-06.jpg' },
+  { id: 7, slug: 'd91-dusuk-bel-genis-paca-jean-2', title: 'D91 düşük bel geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-08.jpg' },
+  { id: 8, slug: 'leopar-desenli-flok-baskili-jean', title: 'Leopar desenli flok baskılı jean', price: '2.890,00 TL', image: '/images/latest/latest-09.jpg' },
+  { id: 9, slug: 'd80-barrel-fit-jean-3', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-10.jpg' }
+]
+
+const filteredRecommended = computed(() => {
+  const q = overlaySearch.value.trim().toLowerCase()
+  if (!q) return recommendedItems
+  return recommendedItems.filter((item) => item.title.toLowerCase().includes(q))
+})
+
+function openSearchOverlay() {
+  isMenuOpen.value = false
+  isSearchOpen.value = true
+  nextTick(() => {
+    searchInputRef.value?.focus()
+  })
+}
+
+function closeSearchOverlay() {
+  isSearchOpen.value = false
+}
+
+function scrollRecommendedRight() {
+  if (!recommendedRef.value) return
+  recommendedRef.value.scrollBy({ left: 360, behavior: 'smooth' })
+}
+
+async function handleOverlaySearch() {
+  const q = overlaySearch.value.trim()
+  isSearchOpen.value = false
+  if (q) {
+    await navigateTo({ path: '/search', query: { q } })
+  } else {
+    await navigateTo('/search')
+  }
+}
+
+async function handleDrawerSearch() {
+  const q = drawerSearch.value.trim()
+  isMenuOpen.value = false
+  if (q) {
+    await navigateTo({ path: '/search', query: { q } })
+    drawerSearch.value = ''
+  } else {
+    await navigateTo('/search')
+  }
+}
 </script>
 
 <template>
@@ -30,13 +106,13 @@ const showA11yWidget = ref(true)
       </div>
 
       <div class="header-right">
-        <NuxtLink to="/search" class="search-box">
+        <button type="button" class="search-box" @click="openSearchOverlay">
           <span>Ne aramak istersin?</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
             <circle cx="11" cy="11" r="7" />
             <line x1="20" y1="20" x2="16.5" y2="16.5" />
           </svg>
-        </NuxtLink>
+        </button>
 
         <NuxtLink to="/account" class="icon-btn" aria-label="Hesabım">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -63,25 +139,176 @@ const showA11yWidget = ref(true)
       </div>
     </header>
 
-    <!-- Sol Menü Çekmecesi -->
+    <!-- Üstten Açılan Tam Genişlik Arama Paneli (Search Overlay) -->
+    <div v-if="isSearchOpen" class="search-overlay-backdrop" @click="closeSearchOverlay">
+      <div class="search-overlay-panel" @click.stop>
+        <!-- Üst Bar: Geri Ok + Input + Sağ İkonlar -->
+        <div class="search-overlay-top">
+          <button class="overlay-back-btn" aria-label="Geri" @click="closeSearchOverlay">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="19" y1="12" x2="5" y2="12" />
+              <polyline points="11 18 5 12 11 6" />
+            </svg>
+          </button>
+
+          <form class="overlay-input-wrap" @submit.prevent="handleOverlaySearch">
+            <input
+              ref="searchInputRef"
+              v-model="overlaySearch"
+              type="text"
+              placeholder="Ne aramak istersin?"
+              class="overlay-input"
+            />
+          </form>
+
+          <div class="overlay-right-icons">
+            <NuxtLink to="/account" class="overlay-icon-btn" aria-label="Hesabım" @click="closeSearchOverlay">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+              </svg>
+            </NuxtLink>
+            <NuxtLink to="/account/favorites" class="overlay-icon-btn" aria-label="Favoriler" @click="closeSearchOverlay">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
+              </svg>
+            </NuxtLink>
+            <NuxtLink to="/cart" class="overlay-icon-btn cart-icon" aria-label="Sepet" @click="closeSearchOverlay">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M6 8h12l-1 12H7L6 8z" />
+                <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+              </svg>
+              <span v-if="cartStore.totalItems > 0" class="overlay-cart-badge">
+                {{ cartStore.totalItems }}
+              </span>
+            </NuxtLink>
+          </div>
+        </div>
+
+        <!-- Önerilen Ürünler Alanı -->
+        <div class="recommended-section">
+          <h3 class="recommended-title">SENİN İÇİN ÖNERİLENLER</h3>
+
+          <div class="recommended-carousel-wrap">
+            <div ref="recommendedRef" class="recommended-carousel">
+              <NuxtLink
+                v-for="item in filteredRecommended"
+                :key="item.id"
+                :to="`/product/${item.slug}`"
+                class="recommended-card"
+                @click="closeSearchOverlay"
+              >
+                <div class="recommended-image-wrap">
+                  <img :src="item.image" :alt="item.title" class="recommended-image" />
+                  <span class="recommended-heart" aria-label="Favorilere ekle" @click.prevent>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                      <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
+                    </svg>
+                  </span>
+                </div>
+                <p class="recommended-name">{{ item.title }}</p>
+                <p class="recommended-price">{{ item.price }}</p>
+              </NuxtLink>
+            </div>
+
+            <button class="recommended-next-btn" aria-label="Sağa kaydır" @click="scrollRecommendedRight">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 6 15 12 9 18" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Orijinal Stradivarius Sol Menü Çekmecesi -->
     <div v-if="isMenuOpen" class="drawer-backdrop" @click="isMenuOpen = false">
       <aside class="menu-drawer" @click.stop>
-        <div class="drawer-top">
-          <span class="drawer-brand">STRADIVARIUS</span>
-          <button class="close-btn" @click="isMenuOpen = false">✕</button>
+        <!-- Üst Bar: X + Ara + Büyüteç -->
+        <div class="drawer-header">
+          <button class="drawer-close-btn" aria-label="Menüyü kapat" @click="isMenuOpen = false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <line x1="4" y1="4" x2="20" y2="20" />
+              <line x1="20" y1="4" x2="4" y2="20" />
+            </svg>
+          </button>
+
+          <form class="drawer-search-form" @submit.prevent="handleDrawerSearch">
+            <input
+              v-model="drawerSearch"
+              type="text"
+              placeholder="Ara"
+              class="drawer-search-input"
+              @focus="openSearchOverlay"
+            />
+            <button type="submit" class="drawer-search-submit" aria-label="Ara">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="20" y1="20" x2="16.4" y2="16.4" />
+              </svg>
+            </button>
+          </form>
         </div>
-        <nav class="drawer-nav" @click="isMenuOpen = false">
-          <NuxtLink to="/">YENİ</NuxtLink>
-          <NuxtLink to="/category/kadin-ceket">CEKET & KABAN</NuxtLink>
-          <NuxtLink to="/category/pantolon">JEAN</NuxtLink>
-          <NuxtLink to="/category/elbise">ELBİSE & PARTİ</NuxtLink>
-          <NuxtLink to="/category/triko">TRİKO & KAZAK</NuxtLink>
-          <NuxtLink to="/category/ayakkabi">AYAKKABI</NuxtLink>
-          <hr class="drawer-sep" />
-          <NuxtLink to="/campaigns" class="drawer-sub">KAMPANYALAR</NuxtLink>
-          <NuxtLink to="/about" class="drawer-sub">HAKKIMIZDA</NuxtLink>
-          <NuxtLink to="/faq" class="drawer-sub">YARDIM / SSS</NuxtLink>
-        </nav>
+
+        <!-- Sekmeler: KOLEKSİYON | #STRADILOOKS -->
+        <div class="drawer-tabs">
+          <button
+            class="drawer-tab"
+            :class="{ active: activeDrawerTab === 'koleksiyon' }"
+            @click="activeDrawerTab = 'koleksiyon'"
+          >
+            KOLEKSİYON
+          </button>
+          <button
+            class="drawer-tab"
+            :class="{ active: activeDrawerTab === 'stradilooks' }"
+            @click="activeDrawerTab = 'stradilooks'"
+          >
+            #STRADILOOKS
+          </button>
+        </div>
+
+        <!-- Kaydırılabilir İçerik -->
+        <div class="drawer-scroll-body">
+          <nav v-if="activeDrawerTab === 'koleksiyon'" class="drawer-list" @click="isMenuOpen = false">
+            <NuxtLink
+              v-for="item in menuItems"
+              :key="item.num"
+              :to="item.to"
+              class="drawer-list-item"
+              :class="{ 'is-highlight': item.highlight }"
+            >
+              <span class="item-left">
+                <span class="item-num">{{ item.num }}</span>
+                <span class="item-label">{{ item.label }}</span>
+                <span v-if="item.badge" class="item-badge">{{ item.badge }}</span>
+              </span>
+              <svg
+                v-if="item.arrow"
+                class="item-arrow"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="9 5 16 12 9 19" />
+              </svg>
+            </NuxtLink>
+          </nav>
+
+          <div v-else class="drawer-stradilooks" @click="isMenuOpen = false">
+            <p class="stradilooks-drawer-text">
+              En iyi kıyafetinle bize ilham ver! Stradivarius stillerini #stradilooks etiketiyle keşfet.
+            </p>
+            <NuxtLink to="/campaigns" class="stradilooks-drawer-link">
+              TÜM LOOKLARI KEŞFET
+            </NuxtLink>
+          </div>
+        </div>
       </aside>
     </div>
 
@@ -243,9 +470,11 @@ const showA11yWidget = ref(true)
   padding: 7px 14px;
   background: rgba(255, 255, 255, 0.25);
   backdrop-filter: blur(8px);
+  border: none;
   font-size: 12px;
   color: #ffffff;
   min-width: 185px;
+  cursor: pointer;
 }
 
 .icon-btn {
@@ -271,7 +500,184 @@ const showA11yWidget = ref(true)
   justify-content: center;
 }
 
-/* Sol Çekmece */
+/* Tam Genişlik Üstten Açılan Arama Paneli (Search Overlay) */
+.search-overlay-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 300;
+}
+
+.search-overlay-panel {
+  width: 100%;
+  background: #ffffff;
+  color: #111111;
+  padding: 20px 36px 36px;
+  font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.search-overlay-top {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 32px;
+}
+
+.overlay-back-btn {
+  border: none;
+  background: transparent;
+  color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.overlay-input-wrap {
+  flex: 1;
+}
+
+.overlay-input {
+  width: 100%;
+  border: none;
+  background: #f5f5f5;
+  padding: 12px 16px;
+  font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 13px;
+  color: #111111;
+  outline: none;
+}
+
+.overlay-input::placeholder {
+  color: #8c8c8c;
+}
+
+.overlay-right-icons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.overlay-icon-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: #111111;
+}
+
+.overlay-cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #111111;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.recommended-section {
+  padding-left: 56px;
+}
+
+.recommended-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #111111;
+  margin-bottom: 16px;
+}
+
+.recommended-carousel-wrap {
+  position: relative;
+}
+
+.recommended-carousel {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-right: 40px;
+}
+
+.recommended-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.recommended-card {
+  flex: 0 0 132px;
+  text-decoration: none;
+  color: #111111;
+}
+
+.recommended-image-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: #f0f0f0;
+  margin-bottom: 8px;
+}
+
+.recommended-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.recommended-heart {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.recommended-name {
+  font-size: 11px;
+  font-weight: 500;
+  color: #111111;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+
+.recommended-price {
+  font-size: 11px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.recommended-next-btn {
+  position: absolute;
+  right: 6px;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #e5e5e5;
+  background: #ffffff;
+  color: #111111;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Sol Çekmece (Orijinal Stradivarius Hamburger Sidebar) */
 .drawer-backdrop {
   position: fixed;
   inset: 0;
@@ -280,53 +686,193 @@ const showA11yWidget = ref(true)
 }
 
 .menu-drawer {
-  width: 320px;
-  max-width: 85vw;
+  width: 520px;
+  max-width: 96vw;
   height: 100%;
   background: #ffffff;
   color: #111111;
-  padding: 24px;
   display: flex;
   flex-direction: column;
+  font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
 }
 
-.drawer-top {
+/* Üst Arama Alanı */
+.drawer-header {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  margin-bottom: 32px;
+  gap: 20px;
+  padding: 28px 34px 20px;
 }
 
-.drawer-brand {
-  font-family: Georgia, 'Times New Roman', serif;
-  font-size: 18px;
-  letter-spacing: 0.08em;
-}
-
-.close-btn {
+.drawer-close-btn {
   border: none;
-  background: none;
-  font-size: 18px;
+  background: transparent;
+  color: #111111;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
-.drawer-nav {
+.drawer-search-form {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #767676;
+  padding-bottom: 8px;
+}
+
+.drawer-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 15px;
+  color: #111111;
+}
+
+.drawer-search-input::placeholder {
+  color: #6f6f6f;
+}
+
+.drawer-search-submit {
+  border: none;
+  background: transparent;
+  color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+/* Sekmeler: KOLEKSİYON | #STRADILOOKS */
+.drawer-tabs {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  padding: 6px 34px 20px;
+}
+
+.drawer-tab {
+  border: none;
+  background: transparent;
+  font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #111111;
+  padding: 0 0 4px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+}
+
+.drawer-tab.active {
+  border-bottom-color: #111111;
+}
+
+/* Kaydırılabilir Liste */
+.drawer-scroll-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 34px 36px;
+  scrollbar-width: thin;
+  scrollbar-color: #d9d9d9 transparent;
+}
+
+.drawer-scroll-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.drawer-scroll-body::-webkit-scrollbar-thumb {
+  background: #d9d9d9;
+  border-radius: 999px;
+}
+
+.drawer-list {
   display: flex;
   flex-direction: column;
-  gap: 18px;
-  font-size: 13px;
-  letter-spacing: 0.08em;
 }
 
-.drawer-sep {
-  border: none;
-  border-top: 1px solid #eee;
-  margin: 8px 0;
+.drawer-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 6px;
+  border-bottom: 1px solid #ececec;
+  color: #111111;
+  text-decoration: none;
 }
 
-.drawer-sub {
+.drawer-list-item:hover .item-label {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+}
+
+.drawer-list-item:hover {
+  opacity: 1;
+}
+
+.drawer-list-item.is-highlight {
+  color: #e60023;
+}
+
+.item-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.item-num {
   font-size: 12px;
-  color: #555;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  min-width: 18px;
+}
+
+.item-label {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.item-badge {
+  background: #000000;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 3px 6px;
+  line-height: 1;
+}
+
+.item-arrow {
+  color: #111111;
+  flex-shrink: 0;
+}
+
+.drawer-stradilooks {
+  padding: 18px 4px;
+}
+
+.stradilooks-drawer-text {
+  font-size: 14px;
+  color: #333333;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.stradilooks-drawer-link {
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: #111111;
 }
 
 /* Sabit Sağ Alt Erişilebilirlik Butonu */
@@ -546,6 +1092,18 @@ const showA11yWidget = ref(true)
 @media (max-width: 768px) {
   .search-box {
     display: none;
+  }
+  .search-overlay-panel {
+    padding: 16px 18px 28px;
+  }
+  .recommended-section {
+    padding-left: 0;
+  }
+  .drawer-header,
+  .drawer-tabs,
+  .drawer-scroll-body {
+    padding-left: 20px;
+    padding-right: 20px;
   }
 }
 </style>

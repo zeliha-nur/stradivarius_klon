@@ -124,16 +124,13 @@ useSeoMeta({
         :style="{ transform: `translateX(-${currentSlide * 100}%)` }"
       >
         <div class="slide slide-strad">
-          <div class="split-bg">
-            <div class="bg-half" style="background-image: url('https://picsum.photos/seed/strad-hero-1/1000/1300')" />
-            <div class="bg-half" style="background-image: url('https://picsum.photos/seed/strad-hero-2/1000/1300')" />
-          </div>
+          <div class="full-bg" style="background-image: url('/images/anasayfa_1.jpg')" />
           <h1 class="title-strad">STRADIVARIUS</h1>
           <NuxtLink to="/category/kadin-ceket" class="corner-label">YENİ</NuxtLink>
         </div>
 
         <div class="slide slide-teen">
-          <div class="full-bg" style="background-image: url('https://picsum.photos/seed/strteen-hero/1600/1100')" />
+          <div class="full-bg" style="background-image: url('/images/anasayfa_2.jpg')" />
           <NuxtLink to="/category/elbise" class="slide-link-center">
             <span class="title-teen">
               <strong class="teen-bold">str</strong><span class="teen-light">teen</span>
@@ -142,10 +139,7 @@ useSeoMeta({
         </div>
 
         <div class="slide slide-sport">
-          <div class="split-bg">
-            <div class="bg-half" style="background-image: url('https://picsum.photos/seed/sport-hero-1/1000/1300')" />
-            <div class="bg-half" style="background-image: url('https://picsum.photos/seed/sport-hero-2/1000/1300')" />
-          </div>
+          <div class="full-bg" style="background-image: url('/images/anasayfa_3.jpg')" />
           <NuxtLink to="/category/triko" class="slide-link-center">
             <span class="title-sport">
               <span>CASUAL</span>
@@ -167,14 +161,16 @@ useSeoMeta({
       </div>
     </section>
 
-    <!-- 2. İkili Bölüm: TOP - BODY | JEAN -->
-    <section class="split-row">
-      <NuxtLink to="/category/triko" class="split-card card-top">
-        <span class="corner-label">TOP - BODY</span>
-      </NuxtLink>
-      <NuxtLink to="/category/pantolon" class="split-card card-jean">
-        <span class="corner-label">JEAN</span>
-      </NuxtLink>
+    <!-- 2. İkili Bölüm: TOP - BODY | JEAN (Kırpmadan tek görsel) -->
+    <section class="full-banner banner-top-jean">
+      <div class="split-overlay-links">
+        <NuxtLink to="/category/triko" class="half-link">
+          <span class="corner-label">TOP - BODY</span>
+        </NuxtLink>
+        <NuxtLink to="/category/pantolon" class="half-link">
+          <span class="corner-label">JEAN</span>
+        </NuxtLink>
+      </div>
     </section>
 
     <!-- 3. Tekli Bölüm: PARTİ -->
@@ -329,14 +325,18 @@ useSeoMeta({
       <div class="stradilooks-row">
         <div class="mosaic-single">
           <img
-            src="/images/stradilooks-mosaic.png"
+            :src="'/images/stradilooks-mosaic.png'"
             alt="#STRADILOOKS"
             class="mosaic-single-img"
           />
         </div>
 
         <div class="stradilooks-text">
-          <h2 class="dark-heading stradilooks-heading">#STRADILOOKS</h2>
+          <img
+            :src="'/images/stradilooks-logo.png'"
+            alt="#STRADILOOKS"
+            class="stradilooks-logo-img"
+          />
           <p class="dark-desc">
             En iyi kıyafetinle bize ilham ver! Stradivarius stillerini #stradilooks etiketiyle ve @stradivarius'tan bahsederek paylaş.
           </p>
@@ -355,7 +355,7 @@ useSeoMeta({
         </div>
         <div class="collective-single">
           <img
-            src="/images/collective-strip.png"
+            :src="'/images/collective-strip.png'"
             alt="The Collective"
             class="collective-single-img"
           />
@@ -535,14 +535,27 @@ useSeoMeta({
   height: 100%;
 }
 
-.card-top { background-image: url('https://picsum.photos/seed/strad-top/900/1200'); }
-.card-jean { background-image: url('https://picsum.photos/seed/strad-jean/900/1200'); }
-.banner-party { background-image: url('https://picsum.photos/seed/strad-party/1600/1100'); }
-.card-shoes { background-image: url('https://picsum.photos/seed/strad-shoes/900/1200'); }
-.card-coat { background-image: url('https://picsum.photos/seed/strad-coat/900/1200'); }
-.banner-knitwear { background-image: url('https://picsum.photos/seed/strad-knitwear/1600/1100'); }
-.banner-bag { background-image: url('https://picsum.photos/seed/strad-bag/1600/1100'); }
-.banner-gift { background-image: url('https://picsum.photos/seed/strad-gift/1600/1100'); }
+.split-overlay-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  height: 100%;
+}
+
+.half-link {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.banner-top-jean { background-image: url('/images/anasayfa_4.jpg'); }
+.banner-party { background-image: url('/images/anasayfa_5.jpg'); }
+.card-shoes { background-image: url('/images/anasayfa_6.jpg'); }
+.card-coat { background-image: url('/images/anasayfa_7.jpg'); }
+.banner-knitwear { background-image: url('/images/anasayfa_8.jpg'); }
+.banner-bag { background-image: url('/images/anasayfa_9.jpg'); }
+.banner-gift { background-image: url('/images/anasayfa_10.jpg'); }
 
 /* KEY ITEMS (Videolu LOOK 01-06) */
 .key-items-section {
@@ -637,7 +650,7 @@ useSeoMeta({
   text-align: center;
   font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 700;
   letter-spacing: 0.04em;
   color: #111111;
   margin-top: 12px;
@@ -840,7 +853,7 @@ useSeoMeta({
   text-underline-offset: 4px;
 }
 
-/* #STRADILOOKS (Tek Görsel + Üst Hizalı İnce Başlık) */
+/* #STRADILOOKS (Tek Görsel + Üst Hizalı Logo) */
 .stradilooks-row {
   display: grid;
   grid-template-columns: 1.55fr 0.85fr;
@@ -865,12 +878,11 @@ useSeoMeta({
   max-width: 300px;
 }
 
-.stradilooks-row .stradilooks-heading {
-  font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
-  font-size: 38px;
-  font-weight: 300;
-  letter-spacing: 0.02em;
-  line-height: 1.05;
+.stradilooks-logo-img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  display: block;
   margin-bottom: 16px;
 }
 
