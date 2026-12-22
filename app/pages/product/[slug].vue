@@ -215,6 +215,18 @@ function scrollToInfo() {
   document.getElementById('details-section')?.scrollIntoView({ behavior: 'smooth' })
 }
 
+const activeCareIndex = ref(0)
+const activeInfoPanel = ref<'store' | 'eco' | 'shipping' | null>(null)
+
+const careItems = [
+  { key: 'wash', label: '30°c de elde yikama' },
+  { key: 'bleach', label: 'Beyazlatici kullanilmaz' },
+  { key: 'iron', label: '110°c derecede ütüleme' },
+  { key: 'dry', label: 'Kuru temizleme yapilamaz' },
+  { key: 'tumble', label: 'Merdaneli temizleme yapilamaz' },
+  { key: 'tag', label: 'Tersinden ütüleyin' }
+]
+
 useSeoMeta({
   title: () => `${product.value.title} | Stradivarius`,
   description: () => product.value.description
@@ -273,10 +285,12 @@ useSeoMeta({
     <div id="details-section" class="details-grid">
       <div class="details-left">
         <h2 class="details-title">{{ product.title.toUpperCase() }}</h2>
-        <p class="details-ref">SİYAH | Ref. {{ product.code }}</p>
+        <p class="details-ref">SİYAH | REF. {{ product.code }}</p>
         <p class="details-desc">{{ product.description }}</p>
         <p v-if="product.tag" class="details-tag">{{ product.tag }}</p>
-        <button type="button" class="details-link">MAĞAZA STOK DURUMU →</button>
+        <button type="button" class="details-link" @click="activeInfoPanel = 'store'">
+          MAĞAZA STOK DURUMU →
+        </button>
       </div>
 
       <div class="details-center">
@@ -291,16 +305,134 @@ useSeoMeta({
           <p class="care-sub">Astar</p>
           <p>{{ product.materialLining }}</p>
         </div>
-        <div class="care-icons" aria-hidden="true">
-          <span>30°</span>
-          <span>⊗</span>
-          <span>⌧</span>
-          <span>⏚</span>
-          <span>⊘</span>
+
+        <!-- Etkileşimli Yıkama İkonları -->
+        <div class="care-icons">
+          <button
+            v-for="(item, idx) in careItems"
+            :key="item.key"
+            type="button"
+            class="care-ico-btn"
+            :class="{ active: activeCareIndex === idx }"
+            :aria-label="item.label"
+            @mouseenter="activeCareIndex = idx"
+            @click="activeCareIndex = idx"
+          >
+            <!-- 30°c de elde yıkama -->
+            <svg v-if="item.key === 'wash'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 5l3 13h16l3-13" />
+              <path d="M4.5 9c1.5 1.5 3 1.5 4.5 0s3-1.5 4.5 0 3 1.5 4.5 0 3-1.5 4.5 0" />
+              <line x1="6" y1="21" x2="22" y2="21" />
+              <text x="14" y="16" text-anchor="middle" font-size="8" font-weight="600" fill="currentColor" stroke="none">30</text>
+            </svg>
+
+            <!-- Beyazlatıcı kullanılmaz -->
+            <svg v-else-if="item.key === 'bleach'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon points="14,3 25,20 3,20" />
+              <line x1="4" y1="4" x2="24" y2="21" />
+              <line x1="24" y1="4" x2="4" y2="21" />
+            </svg>
+
+            <!-- 110°c derecede ütüleme -->
+            <svg v-else-if="item.key === 'iron'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M6 6h14l4 13H4c0-5 4-8 10-8h7" />
+              <circle cx="13" cy="15" r="1.3" fill="currentColor" stroke="none" />
+            </svg>
+
+            <!-- Kuru temizleme yapılamaz -->
+            <svg v-else-if="item.key === 'dry'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="14" cy="12" r="8.5" />
+              <line x1="4" y1="3" x2="24" y2="21" />
+              <line x1="24" y1="3" x2="4" y2="21" />
+            </svg>
+
+            <!-- Merdaneli temizleme yapılamaz -->
+            <svg v-else-if="item.key === 'tumble'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="5" y="3" width="18" height="18" />
+              <circle cx="14" cy="12" r="7.5" />
+              <line x1="4" y1="3" x2="24" y2="21" />
+              <line x1="24" y1="3" x2="4" y2="21" />
+            </svg>
+
+            <!-- Tersinden ütüleyin -->
+            <svg v-else width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M16 4l6 4-8 12-7-4L15 4z" />
+              <circle cx="17.5" cy="8.5" r="1.2" fill="currentColor" stroke="none" />
+              <line x1="11" y1="12" x2="15.5" y2="14.5" />
+              <line x1="9.5" y1="14.5" x2="14" y2="17" />
+            </svg>
+          </button>
         </div>
-        <button type="button" class="care-text-link">ÇEVRESEL ÖZELLİKLER</button>
-        <h3 class="care-heading mt-block">GÖNDERİLER VE İADELER →</h3>
-        <p class="free-ship-note">Mağazaya ücretsiz gönderi</p>
+        <p class="care-note">{{ careItems[activeCareIndex]?.label }}</p>
+
+        <button type="button" class="care-text-link" @click="activeInfoPanel = 'eco'">
+          ÇEVRESEL ÖZELLİKLER
+        </button>
+
+        <button type="button" class="care-heading mt-block clickable-heading" @click="activeInfoPanel = 'shipping'">
+          GÖNDERİLER VE İADELER →
+        </button>
+        <p class="free-ship-note">Mağazaya ücretsiz gönderi!</p>
+      </div>
+    </div>
+
+    <!-- SAĞDAN AÇILAN BİLGİ PANELİ (Stok / Çevresel / Gönderi) -->
+    <div v-if="activeInfoPanel" class="info-drawer-backdrop" @click="activeInfoPanel = null">
+      <div class="info-drawer-panel" @click.stop>
+        <div class="info-drawer-header">
+          <h3 v-if="activeInfoPanel === 'store'">MAĞAZA STOK DURUMU</h3>
+          <h3 v-else-if="activeInfoPanel === 'eco'">ÇEVRESEL ÖZELLİKLER</h3>
+          <h3 v-else>GÖNDERİLER VE İADELER</h3>
+          <button type="button" class="info-drawer-close" @click="activeInfoPanel = null">×</button>
+        </div>
+
+        <div v-if="activeInfoPanel === 'store'" class="info-drawer-body">
+          <p class="drawer-lead">Seçtiğiniz bedenin yakınınızdaki mağazalardaki stok durumunu kontrol edin.</p>
+          <input type="text" class="drawer-input" placeholder="Şehir veya mağaza ara..." />
+          <div class="drawer-store-item">
+            <strong>Yalova Star AVM</strong>
+            <span class="stock-ok">Stokta var</span>
+          </div>
+          <div class="drawer-store-item">
+            <strong>Bursa Korupark AVM</strong>
+            <span class="stock-ok">Stokta var</span>
+          </div>
+          <div class="drawer-store-item">
+            <strong>İzmir İstinyePark</strong>
+            <span class="stock-low">Son 2 ürün</span>
+          </div>
+        </div>
+
+        <div v-else-if="activeInfoPanel === 'eco'" class="info-drawer-body">
+          <p class="drawer-lead">Tedarik zincirimizi daha şeffaf ve sürdürülebilir hale getirmek için çalışıyoruz.</p>
+          <div class="drawer-block">
+            <strong>Dış Kumaş</strong>
+            <p>{{ product.materialOuter }}</p>
+          </div>
+          <div class="drawer-block">
+            <strong>Astar</strong>
+            <p>{{ product.materialLining }}</p>
+          </div>
+          <div class="drawer-block">
+            <strong>Üretim</strong>
+            <p>Sosyal ve çevresel standartlarımıza uygun sertifikalı tedarikçilerle üretilmiştir.</p>
+          </div>
+        </div>
+
+        <div v-else class="info-drawer-body">
+          <div class="drawer-block">
+            <strong>Mağazaya Teslimat</strong>
+            <p class="free-ship-note">Ücretsiz (2-4 iş günü)</p>
+          </div>
+          <div class="drawer-block">
+            <strong>Standart Ev Teslimatı</strong>
+            <p>2599 TL ve üzeri siparişlerde ücretsiz (3-5 iş günü).</p>
+          </div>
+          <div class="drawer-block">
+            <strong>İadeler</strong>
+            <p>Satın alma tarihinden itibaren 30 gün içinde mağazadan veya kargoyla ücretsiz iade.</p>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -561,49 +693,56 @@ useSeoMeta({
   cursor: pointer;
 }
 
-/* 2. Ürün Detay & Malzeme */
+/* 2. Ürün Detay & Malzeme (Tam Ekran) */
 .details-grid {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr 1fr;
-  gap: 48px;
+  grid-template-columns: 1.15fr 0.9fr 1fr;
+  gap: 56px;
   align-items: center;
-  padding: 72px 64px;
+  min-height: calc(100vh - 170px);
+  padding: 64px 80px;
   border-bottom: 1px solid #f0f0f0;
+  box-sizing: border-box;
 }
 
 .details-title {
-  font-size: 20px;
+  font-size: 32px;
   font-weight: 700;
-  margin-bottom: 6px;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+  margin-bottom: 10px;
 }
 
 .details-ref {
-  font-size: 11px;
-  color: #888888;
-  margin-bottom: 24px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #666666;
+  margin-bottom: 34px;
 }
 
 .details-desc {
-  font-size: 13px;
-  line-height: 1.6;
-  color: #333333;
-  max-width: 360px;
-  margin-bottom: 14px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #111111;
+  max-width: 420px;
+  margin-bottom: 24px;
 }
 
 .details-tag {
-  font-size: 11px;
-  font-weight: 600;
-  color: #777777;
-  margin-bottom: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #555555;
+  margin-bottom: 42px;
 }
 
 .details-link {
   border: none;
   background: transparent;
   padding: 0;
-  font-size: 12px;
+  font-size: 17px;
   font-weight: 700;
+  letter-spacing: 0.01em;
   cursor: pointer;
   color: #111111;
 }
@@ -614,57 +753,181 @@ useSeoMeta({
 }
 
 .cutout-img {
-  width: 210px;
-  height: 270px;
+  width: 280px;
+  height: 360px;
   object-fit: cover;
-  background: #f5f5f5;
+  background: #ffffff;
 }
 
 .care-heading {
-  font-size: 13px;
+  font-size: 17px;
   font-weight: 700;
-  margin-bottom: 12px;
+  letter-spacing: 0.01em;
+  margin-bottom: 20px;
 }
 
 .care-block {
-  font-size: 12px;
-  color: #444444;
+  font-size: 15px;
+  color: #111111;
   line-height: 1.6;
-  margin-bottom: 14px;
+  margin-bottom: 24px;
 }
 
 .care-sub {
   font-weight: 600;
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 .care-icons {
   display: flex;
-  gap: 12px;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.care-ico-btn {
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #111111;
+  padding: 4px 4px 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.15s ease;
+}
+
+.care-ico-btn:hover,
+.care-ico-btn.active {
+  border-bottom-color: #111111;
+}
+
+.care-note {
   font-size: 13px;
-  color: #555555;
-  margin-bottom: 16px;
+  color: #666666;
+  min-height: 20px;
+  margin-bottom: 22px;
 }
 
 .care-text-link {
   border: none;
   background: transparent;
   padding: 0;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
   cursor: pointer;
+  color: #111111;
 }
 
 .mt-block {
-  margin-top: 28px;
+  margin-top: 40px;
+}
+
+.clickable-heading {
+  display: block;
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #111111;
+  cursor: pointer;
+  text-align: left;
 }
 
 .free-ship-note {
-  font-size: 12px;
-  color: #555555;
-  text-decoration: underline;
+  font-size: 15px;
+  font-weight: 500;
+  color: #00a6a6;
+}
+
+/* Sağdan Açılan Bilgi Paneli */
+.info-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 220;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.info-drawer-panel {
+  width: 100%;
+  max-width: 420px;
+  height: 100%;
+  background: #ffffff;
+  padding: 28px 32px;
+  overflow-y: auto;
+}
+
+.info-drawer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #ececec;
+}
+
+.info-drawer-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.info-drawer-close {
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.drawer-lead {
+  font-size: 13px;
+  color: #444444;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.drawer-input {
+  width: 100%;
+  border: 1px solid #d4d4d4;
+  padding: 10px 12px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.drawer-store-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 13px;
+}
+
+.stock-ok {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.stock-low {
+  color: #b45309;
+  font-weight: 600;
+}
+
+.drawer-block {
+  margin-bottom: 20px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #333333;
+}
+
+.drawer-block strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #111111;
 }
 
 /* 3. Diğer Renkler */
