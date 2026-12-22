@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "slug": "kis-indirimi",
+    "title": "Kış İndirimi %40'a Varan",
+    "discountPercent": 40,
+    "active": true
+  },
+  {
+    "id": 2,
+    "slug": "night-out",
+    "title": "Night Out Koleksiyonu",
+    "discountPercent": 0,
+    "active": true
+  },
+  {
+    "id": 3,
+    "slug": "denim-gunleri",
+    "title": "Denim Günleri",
+    "discountPercent": 20,
+    "active": true
+  }
+]

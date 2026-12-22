@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Yeni Sezon Koleksiyonu",
+    "subtitle": "D80 Barrel Fit & Yeni Denimler",
+    "image": "/images/latest/latest-01.jpg",
+    "link": "/category/jean"
+  },
+  {
+    "id": 2,
+    "title": "Night Out",
+    "subtitle": "Gece stiline özel parçalar",
+    "image": "/images/latest/latest-06.jpg",
+    "link": "/category/elbise"
+  }
+]

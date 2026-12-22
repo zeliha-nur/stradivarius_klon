@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "api": "tsx server-api/index.ts",
+    "api:seed": "tsx server-api/seed.ts",
     "build": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",

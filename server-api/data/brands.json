@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "slug": "stradivarius-studio",
+    "name": "Stradivarius Studio"
+  },
+  {
+    "id": 2,
+    "slug": "str-denim",
+    "name": "STR Denim"
+  },
+  {
+    "id": 3,
+    "slug": "night-out",
+    "name": "Night Out"
+  },
+  {
+    "id": 4,
+    "slug": "str-teen",
+    "name": "STR Teen"
+  },
+  {
+    "id": 5,
+    "slug": "casual-edit",
+    "name": "Casual Edit"
+  },
+  {
+    "id": 6,
+    "slug": "basic-essentials",
+    "name": "Basic Essentials"
+  },
+  {
+    "id": 7,
+    "slug": "minimal-line",
+    "name": "Minimal Line"
+  },
+  {
+    "id": 8,
+    "slug": "limited-edition",
+    "name": "Limited Edition"
+  }
+]

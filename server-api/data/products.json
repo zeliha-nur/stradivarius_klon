@@ -1,46 +1,6381 @@
 [
   {
-    "id": "p1",
-    "slug": "oversize-siyah-blazer-ceket",
-    "title": "Oversize Siyah Blazer Ceket",
-    "description": "Çift düğmeli, vatkalı, içi astarlı klasik kesim oversize blazer ceket.",
-    "price": 1899.95,
-    "discountPrice": 1499.95,
-    "categorySlug": "kadin-ceket",
-    "brandSlug": "stradivarius-studio",
-    "images": [
-      "https://picsum.photos/seed/p1a/800/1100",
-      "https://picsum.photos/seed/p1b/800/1100"
+    "id": 1,
+    "slug": "d80-barrel-fit-jean-1",
+    "title": "D80 barrel fit jean",
+    "price": 790,
+    "oldPrice": 1190,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1401/101/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "D80 barrel fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
-    "variants": [
-      { "color": "Siyah", "colorHex": "#111111", "sizes": ["XS", "S", "M", "L"], "stock": 15 },
-      { "color": "Ekru", "colorHex": "#F5F2EB", "sizes": ["S", "M", "L"], "stock": 8 }
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
     ],
-    "rating": 4.8,
-    "reviewCount": 42,
-    "isNew": true,
-    "isFeatured": true,
-    "tags": ["ofis", "blazer", "sonbahar"]
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": false
   },
   {
-    "id": "p2",
-    "slug": "wide-leg-yuksek-bel-jean",
-    "title": "Wide Leg Yüksek Bel Jean",
-    "description": "Geniş paça, pamuklu denim kumaştan üretilmiş yüksek bel pantolon.",
-    "price": 1299.95,
-    "categorySlug": "pantolon",
-    "brandSlug": "stradivarius-denim",
-    "images": [
-      "https://picsum.photos/seed/p2a/800/1100",
-      "https://picsum.photos/seed/p2b/800/1100"
+    "id": 2,
+    "slug": "ayarlanabilir-düğmeli-klasik-pantolon-2",
+    "title": "Ayarlanabilir düğmeli klasik pantolon",
+    "price": 990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1402/102/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Ayarlanabilir düğmeli klasik pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
     ],
-    "variants": [
-      { "color": "Açık Mavi", "colorHex": "#9BB7D4", "sizes": ["34", "36", "38", "40"], "stock": 20 }
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "slug": "dantel-detaylı-mini-elbise-3",
+    "title": "Dantel detaylı mini elbise",
+    "price": 1190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1403/103/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Dantel detaylı mini elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "slug": "basic-dik-yaka-suni-kürk-ceket-4",
+    "title": "Basic dik yaka suni kürk ceket",
+    "price": 1390,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1404/104/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Basic dik yaka suni kürk ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "slug": "kaşmir-uzun-kollu-v-yaka-t-shirt-5",
+    "title": "Kaşmir uzun kollu V yaka t-shirt",
+    "price": 1590,
+    "oldPrice": 1990,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1405/105/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kaşmir uzun kollu V yaka t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "slug": "bisiklet-yaka-yumuşak-kazak-6",
+    "title": "Bisiklet yaka yumuşak kazak",
+    "price": 1790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1406/106/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Bisiklet yaka yumuşak kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "slug": "poplin-oversize-gömlek-7",
+    "title": "Poplin oversize gömlek",
+    "price": 1990,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1407/107/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Poplin oversize gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.6,
-    "reviewCount": 29,
-    "isNew": false,
-    "isFeatured": true,
-    "tags": ["denim", "gunluk"]
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "slug": "kemerli-mini-pileli-etek-8",
+    "title": "Kemerli mini pileli etek",
+    "price": 2190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1408/108/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kemerli mini pileli etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "slug": "topuklu-sivri-burun-çizme-9",
+    "title": "Topuklu sivri burun çizme",
+    "price": 2390,
+    "oldPrice": 2790,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1409/109/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Topuklu sivri burun çizme. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 10,
+    "slug": "omuz-askılı-suni-deri-çanta-10",
+    "title": "Omuz askılı suni deri çanta",
+    "price": 2590,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1410/110/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Omuz askılı suni deri çanta. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "id": 11,
+    "slug": "d92-straight-fit-geniş-paça-jean-11",
+    "title": "D92 straight fit geniş paça jean",
+    "price": 790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1411/111/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "D92 straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": true
+  },
+  {
+    "id": 12,
+    "slug": "geniş-paça-krep-pantolon-12",
+    "title": "Geniş paça krep pantolon",
+    "price": 990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1412/112/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Geniş paça krep pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": false
+  },
+  {
+    "id": 13,
+    "slug": "saten-askılı-midi-elbise-13",
+    "title": "Saten askılı midi elbise",
+    "price": 1190,
+    "oldPrice": 1590,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1413/113/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Saten askılı midi elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 14,
+    "slug": "oversize-suni-deri-biker-ceket-14",
+    "title": "Oversize suni deri biker ceket",
+    "price": 1390,
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1414/114/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Oversize suni deri biker ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 15,
+    "slug": "fitted-fit-basic-t-shirt-15",
+    "title": "Fitted fit basic t-shirt",
+    "price": 1590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1415/115/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Fitted fit basic t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 16,
+    "slug": "v-yaka-düğmeli-hırka-16",
+    "title": "V yaka düğmeli hırka",
+    "price": 1790,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1416/116/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "V yaka düğmeli hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 17,
+    "slug": "saten-dökümlü-gömlek-17",
+    "title": "Saten dökümlü gömlek",
+    "price": 1990,
+    "oldPrice": 2390,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1417/117/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Saten dökümlü gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 18,
+    "slug": "yırtmaçlı-denim-midi-etek-18",
+    "title": "Yırtmaçlı denim midi etek",
+    "price": 2190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1418/118/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Yırtmaçlı denim midi etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 19,
+    "slug": "kalın-tabanlı-chelsea-bot-19",
+    "title": "Kalın tabanlı chelsea bot",
+    "price": 2390,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1419/119/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kalın tabanlı chelsea bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 20,
+    "slug": "metal-tokalı-deri-kemer-20",
+    "title": "Metal tokalı deri kemer",
+    "price": 2590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1420/120/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Metal tokalı deri kemer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "id": 21,
+    "slug": "d91-düşük-bel-geniş-paça-jean-21",
+    "title": "D91 düşük bel geniş paça jean",
+    "price": 790,
+    "oldPrice": 1190,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1421/121/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "D91 düşük bel geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": true
+  },
+  {
+    "id": 22,
+    "slug": "yüksek-bel-pileli-pantolon-22",
+    "title": "Yüksek bel pileli pantolon",
+    "price": 990,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1422/122/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Yüksek bel pileli pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 23,
+    "slug": "triko-bodycon-elbise-23",
+    "title": "Triko bodycon elbise",
+    "price": 1190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1423/123/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Triko bodycon elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": false
+  },
+  {
+    "id": 24,
+    "slug": "kruveze-kesim-blazer-ceket-24",
+    "title": "Kruveze kesim blazer ceket",
+    "price": 1390,
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1424/124/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kruveze kesim blazer ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 25,
+    "slug": "baskılı-oversize-t-shirt-25",
+    "title": "Baskılı oversize t-shirt",
+    "price": 1590,
+    "oldPrice": 1990,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1425/125/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Baskılı oversize t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 26,
+    "slug": "çizgili-oversize-triko-26",
+    "title": "Çizgili oversize triko",
+    "price": 1790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1426/126/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Çizgili oversize triko. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 27,
+    "slug": "çizgili-boyfriend-gömlek-27",
+    "title": "Çizgili boyfriend gömlek",
+    "price": 1990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1427/127/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Çizgili boyfriend gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 28,
+    "slug": "suni-deri-kalem-etek-28",
+    "title": "Suni deri kalem etek",
+    "price": 2190,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1428/128/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Suni deri kalem etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 29,
+    "slug": "klasik-rugan-loafer-29",
+    "title": "Klasik rugan loafer",
+    "price": 2390,
+    "oldPrice": 2790,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1429/129/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Klasik rugan loafer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 30,
+    "slug": "oversize-kaşkol-atkı-30",
+    "title": "Oversize kaşkol atkı",
+    "price": 2590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1430/130/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Oversize kaşkol atkı. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "id": 31,
+    "slug": "çapraz-belli-baggy-jean-31",
+    "title": "Çapraz belli baggy jean",
+    "price": 790,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1431/131/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Çapraz belli baggy jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": true
+  },
+  {
+    "id": 32,
+    "slug": "kargo-cepli-rahat-pantolon-32",
+    "title": "Kargo cepli rahat pantolon",
+    "price": 990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1432/132/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kargo cepli rahat pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 33,
+    "slug": "oversize-gömlek-elbise-33",
+    "title": "Oversize gömlek elbise",
+    "price": 1190,
+    "oldPrice": 1590,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1433/133/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Oversize gömlek elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 34,
+    "slug": "kısa-kaşe-ceket-34",
+    "title": "Kısa kaşe ceket",
+    "price": 1390,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1434/134/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kısa kaşe ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": false
+  },
+  {
+    "id": 35,
+    "slug": "dantel-yakalı-uzun-kollu-üst-35",
+    "title": "Dantel yakalı uzun kollu üst",
+    "price": 1590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1435/135/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Dantel yakalı uzun kollu üst. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 36,
+    "slug": "balıkçı-yaka-fitilli-kazak-36",
+    "title": "Balıkçı yaka fitilli kazak",
+    "price": 1790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1436/136/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Balıkçı yaka fitilli kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 37,
+    "slug": "kısa-kesim-keten-gömlek-37",
+    "title": "Kısa kesim keten gömlek",
+    "price": 1990,
+    "oldPrice": 2390,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1437/137/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kısa kesim keten gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 38,
+    "slug": "saten-biyeli-midi-etek-38",
+    "title": "Saten biyeli midi etek",
+    "price": 2190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1438/138/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Saten biyeli midi etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 39,
+    "slug": "düz-günlük-sneaker-39",
+    "title": "Düz günlük sneaker",
+    "price": 2390,
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1439/139/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Düz günlük sneaker. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 40,
+    "slug": "altın-kaplama-halka-küpe-40",
+    "title": "Altın kaplama halka küpe",
+    "price": 2590,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1440/140/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Altın kaplama halka küpe. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "id": 41,
+    "slug": "d85-mom-fit-jean-41",
+    "title": "D85 mom fit jean",
+    "price": 790,
+    "oldPrice": 1190,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1441/141/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "D85 mom fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": true
+  },
+  {
+    "id": 42,
+    "slug": "düz-kesim-ofis-pantolonu-42",
+    "title": "Düz kesim ofis pantolonu",
+    "price": 990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1442/142/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Düz kesim ofis pantolonu. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 43,
+    "slug": "asimetrik-kesim-gece-elbisesi-43",
+    "title": "Asimetrik kesim gece elbisesi",
+    "price": 1190,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1443/143/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Asimetrik kesim gece elbisesi. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 44,
+    "slug": "yıkamalı-denim-ceket-44",
+    "title": "Yıkamalı denim ceket",
+    "price": 1390,
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1444/144/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Yıkamalı denim ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 45,
+    "slug": "kare-yaka-fitilli-t-shirt-45",
+    "title": "Kare yaka fitilli t-shirt",
+    "price": 1590,
+    "oldPrice": 1990,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1445/145/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kare yaka fitilli t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": false
+  },
+  {
+    "id": 46,
+    "slug": "kısa-kesim-örgü-hırka-46",
+    "title": "Kısa kesim örgü hırka",
+    "price": 1790,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1446/146/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kısa kesim örgü hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 47,
+    "slug": "fiyonk-yakalı-bluz-47",
+    "title": "Fiyonk yakalı bluz",
+    "price": 1990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1447/147/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Fiyonk yakalı bluz. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 48,
+    "slug": "fırfırlı-kısa-etek-48",
+    "title": "Fırfırlı kısa etek",
+    "price": 2190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1448/148/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Fırfırlı kısa etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 49,
+    "slug": "ince-bantlı-topuklu-sandalet-49",
+    "title": "İnce bantlı topuklu sandalet",
+    "price": 2390,
+    "oldPrice": 2790,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1449/149/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "İnce bantlı topuklu sandalet. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 50,
+    "slug": "güneş-gözlüğü-klasik-çerçeve-50",
+    "title": "Güneş gözlüğü klasik çerçeve",
+    "price": 2590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1450/150/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Güneş gözlüğü klasik çerçeve. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "id": 51,
+    "slug": "d80-barrel-fit-jean-51",
+    "title": "D80 barrel fit jean",
+    "price": 790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1451/151/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "D80 barrel fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": true
+  },
+  {
+    "id": 52,
+    "slug": "ayarlanabilir-düğmeli-klasik-pantolon-52",
+    "title": "Ayarlanabilir düğmeli klasik pantolon",
+    "price": 990,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1452/152/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Ayarlanabilir düğmeli klasik pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 53,
+    "slug": "dantel-detaylı-mini-elbise-53",
+    "title": "Dantel detaylı mini elbise",
+    "price": 1190,
+    "oldPrice": 1590,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1453/153/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Dantel detaylı mini elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 54,
+    "slug": "basic-dik-yaka-suni-kürk-ceket-54",
+    "title": "Basic dik yaka suni kürk ceket",
+    "price": 1390,
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1454/154/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Basic dik yaka suni kürk ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 55,
+    "slug": "kaşmir-uzun-kollu-v-yaka-t-shirt-55",
+    "title": "Kaşmir uzun kollu V yaka t-shirt",
+    "price": 1590,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1455/155/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kaşmir uzun kollu V yaka t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 56,
+    "slug": "bisiklet-yaka-yumuşak-kazak-56",
+    "title": "Bisiklet yaka yumuşak kazak",
+    "price": 1790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1456/156/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Bisiklet yaka yumuşak kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": false
+  },
+  {
+    "id": 57,
+    "slug": "poplin-oversize-gömlek-57",
+    "title": "Poplin oversize gömlek",
+    "price": 1990,
+    "oldPrice": 2390,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1457/157/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Poplin oversize gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 58,
+    "slug": "kemerli-mini-pileli-etek-58",
+    "title": "Kemerli mini pileli etek",
+    "price": 2190,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1458/158/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kemerli mini pileli etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 59,
+    "slug": "topuklu-sivri-burun-çizme-59",
+    "title": "Topuklu sivri burun çizme",
+    "price": 2390,
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1459/159/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Topuklu sivri burun çizme. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 60,
+    "slug": "omuz-askılı-suni-deri-çanta-60",
+    "title": "Omuz askılı suni deri çanta",
+    "price": 2590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1460/160/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Omuz askılı suni deri çanta. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "id": 61,
+    "slug": "d92-straight-fit-geniş-paça-jean-61",
+    "title": "D92 straight fit geniş paça jean",
+    "price": 790,
+    "oldPrice": 1190,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1461/161/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "D92 straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": true
+  },
+  {
+    "id": 62,
+    "slug": "geniş-paça-krep-pantolon-62",
+    "title": "Geniş paça krep pantolon",
+    "price": 990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1462/162/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Geniş paça krep pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 63,
+    "slug": "saten-askılı-midi-elbise-63",
+    "title": "Saten askılı midi elbise",
+    "price": 1190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1463/163/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Saten askılı midi elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 64,
+    "slug": "oversize-suni-deri-biker-ceket-64",
+    "title": "Oversize suni deri biker ceket",
+    "price": 1390,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1464/164/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Oversize suni deri biker ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 65,
+    "slug": "fitted-fit-basic-t-shirt-65",
+    "title": "Fitted fit basic t-shirt",
+    "price": 1590,
+    "oldPrice": 1990,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1465/165/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Fitted fit basic t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 66,
+    "slug": "v-yaka-düğmeli-hırka-66",
+    "title": "V yaka düğmeli hırka",
+    "price": 1790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1466/166/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "V yaka düğmeli hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 67,
+    "slug": "saten-dökümlü-gömlek-67",
+    "title": "Saten dökümlü gömlek",
+    "price": 1990,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1467/167/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Saten dökümlü gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.6,
+    "inStock": false
+  },
+  {
+    "id": 68,
+    "slug": "yırtmaçlı-denim-midi-etek-68",
+    "title": "Yırtmaçlı denim midi etek",
+    "price": 2190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1468/168/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Yırtmaçlı denim midi etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 69,
+    "slug": "kalın-tabanlı-chelsea-bot-69",
+    "title": "Kalın tabanlı chelsea bot",
+    "price": 2390,
+    "oldPrice": 2790,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1469/169/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kalın tabanlı chelsea bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 70,
+    "slug": "metal-tokalı-deri-kemer-70",
+    "title": "Metal tokalı deri kemer",
+    "price": 2590,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1470/170/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Metal tokalı deri kemer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "id": 71,
+    "slug": "d91-düşük-bel-geniş-paça-jean-71",
+    "title": "D91 düşük bel geniş paça jean",
+    "price": 790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1471/171/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "D91 düşük bel geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": true
+  },
+  {
+    "id": 72,
+    "slug": "yüksek-bel-pileli-pantolon-72",
+    "title": "Yüksek bel pileli pantolon",
+    "price": 990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1472/172/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Yüksek bel pileli pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 73,
+    "slug": "triko-bodycon-elbise-73",
+    "title": "Triko bodycon elbise",
+    "price": 1190,
+    "oldPrice": 1590,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1473/173/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Triko bodycon elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 74,
+    "slug": "kruveze-kesim-blazer-ceket-74",
+    "title": "Kruveze kesim blazer ceket",
+    "price": 1390,
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1474/174/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kruveze kesim blazer ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 75,
+    "slug": "baskılı-oversize-t-shirt-75",
+    "title": "Baskılı oversize t-shirt",
+    "price": 1590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1475/175/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Baskılı oversize t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 76,
+    "slug": "çizgili-oversize-triko-76",
+    "title": "Çizgili oversize triko",
+    "price": 1790,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1476/176/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Çizgili oversize triko. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 77,
+    "slug": "çizgili-boyfriend-gömlek-77",
+    "title": "Çizgili boyfriend gömlek",
+    "price": 1990,
+    "oldPrice": 2390,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1477/177/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Çizgili boyfriend gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 78,
+    "slug": "suni-deri-kalem-etek-78",
+    "title": "Suni deri kalem etek",
+    "price": 2190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1478/178/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Suni deri kalem etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": false
+  },
+  {
+    "id": 79,
+    "slug": "klasik-rugan-loafer-79",
+    "title": "Klasik rugan loafer",
+    "price": 2390,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1479/179/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Klasik rugan loafer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 80,
+    "slug": "oversize-kaşkol-atkı-80",
+    "title": "Oversize kaşkol atkı",
+    "price": 2590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1480/180/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Oversize kaşkol atkı. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "id": 81,
+    "slug": "çapraz-belli-baggy-jean-81",
+    "title": "Çapraz belli baggy jean",
+    "price": 790,
+    "oldPrice": 1190,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1481/181/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Çapraz belli baggy jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": true
+  },
+  {
+    "id": 82,
+    "slug": "kargo-cepli-rahat-pantolon-82",
+    "title": "Kargo cepli rahat pantolon",
+    "price": 990,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1482/182/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kargo cepli rahat pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 83,
+    "slug": "oversize-gömlek-elbise-83",
+    "title": "Oversize gömlek elbise",
+    "price": 1190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1483/183/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Oversize gömlek elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 84,
+    "slug": "kısa-kaşe-ceket-84",
+    "title": "Kısa kaşe ceket",
+    "price": 1390,
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1484/184/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kısa kaşe ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 85,
+    "slug": "dantel-yakalı-uzun-kollu-üst-85",
+    "title": "Dantel yakalı uzun kollu üst",
+    "price": 1590,
+    "oldPrice": 1990,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1485/185/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Dantel yakalı uzun kollu üst. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 86,
+    "slug": "balıkçı-yaka-fitilli-kazak-86",
+    "title": "Balıkçı yaka fitilli kazak",
+    "price": 1790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1486/186/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Balıkçı yaka fitilli kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 87,
+    "slug": "kısa-kesim-keten-gömlek-87",
+    "title": "Kısa kesim keten gömlek",
+    "price": 1990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1487/187/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kısa kesim keten gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 88,
+    "slug": "saten-biyeli-midi-etek-88",
+    "title": "Saten biyeli midi etek",
+    "price": 2190,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1488/188/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Saten biyeli midi etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 89,
+    "slug": "düz-günlük-sneaker-89",
+    "title": "Düz günlük sneaker",
+    "price": 2390,
+    "oldPrice": 2790,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1489/189/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Düz günlük sneaker. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": false
+  },
+  {
+    "id": 90,
+    "slug": "altın-kaplama-halka-küpe-90",
+    "title": "Altın kaplama halka küpe",
+    "price": 2590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1490/190/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Altın kaplama halka küpe. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": true
+  },
+  {
+    "id": 91,
+    "slug": "d85-mom-fit-jean-91",
+    "title": "D85 mom fit jean",
+    "price": 790,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-01.jpg",
+    "category": "jean",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1491/191/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "D85 mom fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%99 pamuk, %1 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4,
+    "inStock": true
+  },
+  {
+    "id": 92,
+    "slug": "düz-kesim-ofis-pantolonu-92",
+    "title": "Düz kesim ofis pantolonu",
+    "price": 990,
+    "image": "/images/latest/latest-06.jpg",
+    "category": "pantolon",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1492/192/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Düz kesim ofis pantolonu. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.1,
+    "inStock": true
+  },
+  {
+    "id": 93,
+    "slug": "asimetrik-kesim-gece-elbisesi-93",
+    "title": "Asimetrik kesim gece elbisesi",
+    "price": 1190,
+    "oldPrice": 1590,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-08.jpg",
+    "category": "elbise",
+    "brand": "casual-edit",
+    "tag": "NIGHT OUT",
+    "code": "1493/193/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Asimetrik kesim gece elbisesi. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.2,
+    "inStock": true
+  },
+  {
+    "id": 94,
+    "slug": "yıkamalı-denim-ceket-94",
+    "title": "Yıkamalı denim ceket",
+    "price": 1390,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ceket",
+    "brand": "basic-essentials",
+    "tag": "NEW COLLECTION",
+    "code": "1494/194/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Yıkamalı denim ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.3,
+    "inStock": true
+  },
+  {
+    "id": 95,
+    "slug": "kare-yaka-fitilli-t-shirt-95",
+    "title": "Kare yaka fitilli t-shirt",
+    "price": 1590,
+    "image": "/images/latest/latest-10.jpg",
+    "category": "tisort",
+    "brand": "minimal-line",
+    "tag": "NIGHT OUT",
+    "code": "1495/195/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kare yaka fitilli t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.4,
+    "inStock": true
+  },
+  {
+    "id": 96,
+    "slug": "kısa-kesim-örgü-hırka-96",
+    "title": "Kısa kesim örgü hırka",
+    "price": 1790,
+    "image": "/images/latest/latest-01.jpg",
+    "category": "triko",
+    "brand": "limited-edition",
+    "tag": "NEW COLLECTION",
+    "code": "1496/196/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Kısa kesim örgü hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
+    ],
+    "rating": 4.5,
+    "inStock": true
+  },
+  {
+    "id": 97,
+    "slug": "fiyonk-yakalı-bluz-97",
+    "title": "Fiyonk yakalı bluz",
+    "price": 1990,
+    "oldPrice": 2390,
+    "badge": "İNDİRİM",
+    "image": "/images/latest/latest-06.jpg",
+    "category": "gomlek",
+    "brand": "stradivarius-studio",
+    "tag": "NIGHT OUT",
+    "code": "1497/197/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Fiyonk yakalı bluz. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
+    ],
+    "rating": 4.6,
+    "inStock": true
+  },
+  {
+    "id": 98,
+    "slug": "fırfırlı-kısa-etek-98",
+    "title": "Fırfırlı kısa etek",
+    "price": 2190,
+    "image": "/images/latest/latest-08.jpg",
+    "category": "etek",
+    "brand": "str-denim",
+    "tag": "NEW COLLECTION",
+    "code": "1498/198/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Fırfırlı kısa etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
+    ],
+    "rating": 4.7,
+    "inStock": true
+  },
+  {
+    "id": 99,
+    "slug": "ince-bantlı-topuklu-sandalet-99",
+    "title": "İnce bantlı topuklu sandalet",
+    "price": 2390,
+    "image": "/images/latest/latest-09.jpg",
+    "category": "ayakkabi",
+    "brand": "night-out",
+    "tag": "NIGHT OUT",
+    "code": "1499/199/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "İnce bantlı topuklu sandalet. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "gallery": [
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
+    ],
+    "rating": 4.8,
+    "inStock": true
+  },
+  {
+    "id": 100,
+    "slug": "güneş-gözlüğü-klasik-çerçeve-100",
+    "title": "Güneş gözlüğü klasik çerçeve",
+    "price": 2590,
+    "badge": "YENİ",
+    "image": "/images/latest/latest-10.jpg",
+    "category": "aksesuar",
+    "brand": "str-teen",
+    "tag": "NEW COLLECTION",
+    "code": "1500/200/712",
+    "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
+    "description": "Güneş gözlüğü klasik çerçeve. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
+    "materialLining": "%100 pamuk",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "gallery": [
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg",
+      "/images/latest/latest-09.jpg",
+      "/images/latest/latest-10.jpg",
+      "/images/latest/latest-01.jpg",
+      "/images/latest/latest-06.jpg",
+      "/images/latest/latest-08.jpg"
+    ],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
+    "colorVariants": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
+    ],
+    "rating": 4.9,
+    "inStock": false
   }
 ]

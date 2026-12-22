@@ -1,7 +1,62 @@
 [
-  { "id": "c1", "slug": "kadin-ceket", "name": "Ceket & Kaban", "image": "https://picsum.photos/seed/cat1/600/800", "description": "Mevsimlik ve kışlık kadın ceket modelleri." },
-  { "id": "c2", "slug": "pantolon", "name": "Pantolon & Jean", "image": "https://picsum.photos/seed/cat2/600/800", "description": "Yüksek bel, wide leg ve mom jean seçenekleri." },
-  { "id": "c3", "slug": "elbise", "name": "Elbise", "image": "https://picsum.photos/seed/cat3/600/800", "description": "Günlük ve özel gün elbiseleri." },
-  { "id": "c4", "slug": "triko", "name": "Triko & Kazak", "image": "https://picsum.photos/seed/cat4/600/800", "description": "Yumuşak dokulu kazak ve hırkalar." },
-  { "id": "c5", "slug": "ayakkabi", "name": "Ayakkabı & Bot", "image": "https://picsum.photos/seed/cat5/600/800", "description": "Bot, çizme ve günlük spor ayakkabılar." }
+  {
+    "id": 1,
+    "slug": "jean",
+    "name": "Jean",
+    "description": "Yeni sezon denim pantolonlar"
+  },
+  {
+    "id": 2,
+    "slug": "pantolon",
+    "name": "Pantolon",
+    "description": "Klasik ve rahat kesim pantolonlar"
+  },
+  {
+    "id": 3,
+    "slug": "elbise",
+    "name": "Elbise",
+    "description": "Günlük ve gece elbiseleri"
+  },
+  {
+    "id": 4,
+    "slug": "ceket",
+    "name": "Ceket",
+    "description": "Blazer, bomber ve suni kürk ceketler"
+  },
+  {
+    "id": 5,
+    "slug": "tisort",
+    "name": "Tişört",
+    "description": "Basic ve baskılı üstler"
+  },
+  {
+    "id": 6,
+    "slug": "triko",
+    "name": "Triko & Kazak",
+    "description": "Yumuşak dokulu kazak ve hırkalar"
+  },
+  {
+    "id": 7,
+    "slug": "gomlek",
+    "name": "Gömlek",
+    "description": "Oversize ve klasik gömlekler"
+  },
+  {
+    "id": 8,
+    "slug": "etek",
+    "name": "Etek",
+    "description": "Mini, midi ve pilili etekler"
+  },
+  {
+    "id": 9,
+    "slug": "ayakkabi",
+    "name": "Ayakkabı",
+    "description": "Bot, çizme ve günlük ayakkabılar"
+  },
+  {
+    "id": 10,
+    "slug": "aksesuar",
+    "name": "Aksesuar",
+    "description": "Çanta, kemer ve takılar"
+  }
 ]
