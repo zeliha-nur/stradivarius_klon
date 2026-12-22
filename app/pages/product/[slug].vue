@@ -45,7 +45,10 @@ const mockCatalog: DetailProduct[] = [
       '/images/latest/latest-06.jpg',
       '/images/latest/latest-01.jpg',
       '/images/latest/latest-08.jpg',
-      '/images/latest/latest-09.jpg'
+      '/images/latest/latest-09.jpg',
+      '/images/latest/latest-10.jpg',
+      '/images/latest/latest-06.jpg',
+      '/images/latest/latest-01.jpg'
     ],
     colors: ['#1e3a5f', '#f4f4f0', '#5a6246'],
     colorVariants: [
@@ -72,7 +75,10 @@ const mockCatalog: DetailProduct[] = [
       '/images/latest/latest-01.jpg',
       '/images/latest/latest-06.jpg',
       '/images/latest/latest-10.jpg',
-      '/images/latest/latest-08.jpg'
+      '/images/latest/latest-08.jpg',
+      '/images/latest/latest-09.jpg',
+      '/images/latest/latest-01.jpg',
+      '/images/latest/latest-06.jpg'
     ],
     colors: ['#5a7fa3', '#111111', '#6b705c'],
     colorVariants: [
@@ -98,7 +104,10 @@ const mockCatalog: DetailProduct[] = [
       '/images/latest/latest-10.jpg',
       '/images/latest/latest-09.jpg',
       '/images/latest/latest-06.jpg',
-      '/images/latest/latest-01.jpg'
+      '/images/latest/latest-01.jpg',
+      '/images/latest/latest-08.jpg',
+      '/images/latest/latest-10.jpg',
+      '/images/latest/latest-09.jpg'
     ],
     colors: ['#2b2b2b', '#8c7d6b'],
     colorVariants: [
@@ -125,7 +134,10 @@ const mockCatalog: DetailProduct[] = [
       '/images/latest/latest-08.jpg',
       '/images/latest/latest-06.jpg',
       '/images/latest/latest-01.jpg',
-      '/images/latest/latest-10.jpg'
+      '/images/latest/latest-10.jpg',
+      '/images/latest/latest-09.jpg',
+      '/images/latest/latest-08.jpg',
+      '/images/latest/latest-06.jpg'
     ],
     colors: ['#7c9bb5', '#111111'],
     colorVariants: [
@@ -152,15 +164,27 @@ const selectedColorIndex = ref(0)
 const isFavorite = ref(false)
 const isMiniCartOpen = ref(false)
 const lightboxImage = ref<string | null>(null)
+const galleryRef = ref<HTMLElement | null>(null)
 
 watch(slug, () => {
   selectedSize.value = null
   selectedColorIndex.value = 0
   lightboxImage.value = null
+  if (galleryRef.value) galleryRef.value.scrollLeft = 0
 })
 
+function handleGalleryWheel(e: WheelEvent) {
+  const el = galleryRef.value
+  if (!el) return
+  const atStart = el.scrollLeft <= 0 && e.deltaY < 0
+  const atEnd = el.scrollLeft + el.clientWidth >= el.scrollWidth - 2 && e.deltaY > 0
+  if (atStart || atEnd) return
+  e.preventDefault()
+  el.scrollLeft += e.deltaY
+}
+
 const completeLookProducts = computed(() =>
-  mockCatalog.filter((p) => p.id !== product.value.id).slice(0, 2)
+  mockCatalog.filter((p) => p.id !== product.value.id).slice(0, 4)
 )
 
 const mayLikeProducts = computed(() =>
@@ -199,39 +223,49 @@ useSeoMeta({
 
 <template>
   <section class="product-detail-page">
-    <!-- 1. ÜST 4'LÜ YAN YANA GALERİ -->
-    <div class="strip-gallery">
+    <!-- 1. ÜST 7 GÖRSELLİ YATAY KAYDIRMALI GALERİ (Ekranda 4 görünür) -->
+    <div class="gallery-outer">
       <button type="button" class="gallery-back-btn" aria-label="Geri" @click="$router.back()">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
           <polyline points="15 18 9 12 15 6" />
         </svg>
       </button>
 
-      <div
-        v-for="(img, idx) in product.gallery.slice(0, 4)"
-        :key="img + idx"
-        class="gallery-tile"
-        @click="lightboxImage = img"
-      >
-        <img :src="img" :alt="`${product.title} görsel ${idx + 1}`" class="tile-img" />
+      <div ref="galleryRef" class="strip-gallery" @wheel="handleGalleryWheel">
+        <div
+          v-for="(img, idx) in product.gallery"
+          :key="img + idx"
+          class="gallery-tile"
+          @click="lightboxImage = img"
+        >
+          <img :src="img" :alt="`${product.title} görsel ${idx + 1}`" class="tile-img" />
 
-        <template v-if="idx === Math.min(product.gallery.length, 4) - 1">
-          <span class="model-info-tag">{{ product.modelInfo }}</span>
+          <template v-if="idx === 3">
+            <span class="model-info-tag">{{ product.modelInfo }}</span>
+          </template>
+        </div>
+      </div>
 
-          <div class="tile-actions" @click.stop>
-            <a href="#complete-look" class="view-style-btn">STİLİ GÖRÜNTÜLE</a>
-            <button
-              type="button"
-              class="tile-fav-btn"
-              aria-label="Favorilere ekle"
-              @click="isFavorite = !isFavorite"
-            >
-              <svg width="18" height="18" viewBox="0 0 24 24" :fill="isFavorite ? '#111111' : 'currentColor'" stroke="currentColor" stroke-width="1.5">
-                <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
-              </svg>
-            </button>
-          </div>
-        </template>
+      <!-- Sağ alt sabit "STİLİ GÖRÜNTÜLE" + içi boş kalp -->
+      <div class="tile-actions">
+        <a href="#complete-look" class="view-style-btn">STİLİ GÖRÜNTÜLE</a>
+        <button
+          type="button"
+          class="tile-fav-btn"
+          aria-label="Favorilere ekle"
+          @click="isFavorite = !isFavorite"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            :fill="isFavorite ? '#111111' : 'none'"
+            stroke="#111111"
+            stroke-width="1.5"
+          >
+            <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
+          </svg>
+        </button>
       </div>
     </div>
 
@@ -390,7 +424,7 @@ useSeoMeta({
       </div>
     </div>
 
-    <!-- LIGHTBOX (Görsel Büyütme) -->
+    <!-- LIGHTBOX -->
     <div v-if="lightboxImage" class="lightbox-backdrop" @click="lightboxImage = null">
       <button type="button" class="lightbox-close" @click="lightboxImage = null">×</button>
       <div class="lightbox-thumbs" @click.stop>
@@ -424,16 +458,13 @@ useSeoMeta({
   background: #ffffff;
   color: #111111;
   padding-top: 72px;
-  padding-bottom: 110px;
+  padding-bottom: 120px;
   font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
 }
 
-/* 1. Üst 4'lü Galeri */
-.strip-gallery {
+/* 1. 7 Görselli Yatay Kaydırmalı Galeri (Ekranda 4 görünür) */
+.gallery-outer {
   position: relative;
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
   padding: 0 28px;
 }
 
@@ -441,11 +472,11 @@ useSeoMeta({
   position: absolute;
   top: 14px;
   left: 42px;
-  z-index: 5;
+  z-index: 6;
   width: 34px;
   height: 34px;
   border: 1px solid rgba(0, 0, 0, 0.12);
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.92);
   color: #111111;
   display: flex;
   align-items: center;
@@ -453,9 +484,24 @@ useSeoMeta({
   cursor: pointer;
 }
 
+.strip-gallery {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  height: calc(100vh - 180px);
+  min-height: 460px;
+}
+
+.strip-gallery::-webkit-scrollbar {
+  display: none;
+}
+
 .gallery-tile {
   position: relative;
-  aspect-ratio: 3 / 4.2;
+  flex: 0 0 calc((100% - 24px) / 4);
+  height: 100%;
   background: #f4f4f4;
   overflow: hidden;
   cursor: zoom-in;
@@ -484,29 +530,31 @@ useSeoMeta({
 
 .tile-actions {
   position: absolute;
-  right: 14px;
-  bottom: 14px;
+  right: 44px;
+  bottom: 18px;
+  z-index: 6;
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
 .view-style-btn {
-  background: #ffffff;
+  background: rgba(255, 255, 255, 0.9);
   color: #111111;
   text-decoration: none;
   font-size: 11px;
   font-weight: 600;
-  padding: 10px 14px;
-  border: 1px solid #e5e5e5;
+  letter-spacing: 0.02em;
+  padding: 11px 16px;
+  border-radius: 4px;
 }
 
 .tile-fav-btn {
-  width: 38px;
-  height: 38px;
-  background: #ffffff;
-  color: #111111;
-  border: 1px solid #e5e5e5;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 4px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -734,34 +782,29 @@ useSeoMeta({
   display: block;
 }
 
-/* 5. Görünümünüzü Tamamlayın & 6. İlgini Çekebilir */
-.complete-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px 14px;
-}
-
+.complete-grid,
 .may-like-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px 14px;
 }
 
-/* SABİT ALT BAR */
+/* SABİT ALT BAR (Tam görünür, hiçbir şey üstüne binmez) */
 .sticky-product-bar {
   position: fixed;
   left: 0;
   right: 0;
   bottom: 0;
-  z-index: 60;
+  z-index: 95;
+  height: 98px;
   display: grid;
-  grid-template-columns: 1.5fr 0.7fr 0.9fr 1.2fr;
+  grid-template-columns: 1.45fr 0.65fr 0.85fr 1.25fr;
   gap: 24px;
   align-items: center;
-  padding: 16px 36px;
+  padding: 14px 36px;
   background: #ffffff;
-  border-top: 1px solid #e5e5e5;
-  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.05);
+  border-top: 1px solid #ececec;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
 }
 
 .bar-product-title {
@@ -843,7 +886,7 @@ useSeoMeta({
 
 .sizes-row {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 10px;
 }
 
@@ -921,8 +964,8 @@ useSeoMeta({
 }
 
 @media (max-width: 1024px) {
-  .strip-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .gallery-tile {
+    flex: 0 0 calc((100% - 8px) / 2);
   }
   .details-grid,
   .stradilooks-grid {
@@ -931,14 +974,17 @@ useSeoMeta({
     padding-right: 24px;
   }
   .sticky-product-bar {
+    height: auto;
     grid-template-columns: 1fr 1fr;
     padding: 12px 16px;
   }
 }
 
 @media (max-width: 640px) {
-  .strip-gallery {
-    grid-template-columns: 1fr;
+  .gallery-tile {
+    flex: 0 0 100%;
+  }
+  .gallery-outer {
     padding: 0 12px;
   }
   .section-block,
