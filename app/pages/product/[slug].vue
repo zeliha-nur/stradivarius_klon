@@ -159,14 +159,6 @@ const mockCatalog: DetailProduct[] = [
   }
 ]
 
-const stradilooksPhotos = [
-  '/images/latest/latest-06.jpg',
-  '/images/latest/latest-01.jpg',
-  '/images/latest/latest-08.jpg',
-  '/images/latest/latest-09.jpg',
-  '/images/latest/latest-10.jpg'
-]
-
 const product = computed<DetailProduct>(() => {
   return mockCatalog.find((item) => item.slug === slug.value) ?? mockCatalog[0]!
 })
@@ -221,10 +213,6 @@ function handleGalleryWheel(e: WheelEvent) {
   e.preventDefault()
   el.scrollLeft += e.deltaY
 }
-
-const completeLookProducts = computed(() =>
-  mockCatalog.filter((p) => p.id !== product.value.id).slice(0, 4)
-)
 
 const mayLikeProducts = computed(() => [
   ...mockCatalog,
@@ -308,9 +296,8 @@ useSeoMeta({
         </div>
       </div>
 
-      <!-- Sağ alt sabit "STİLİ GÖRÜNTÜLE" + içi boş kalp -->
+      <!-- Sağ alt sabit favori kalp butonu -->
       <div class="tile-actions">
-        <a href="#complete-look" class="view-style-btn">STİLİ GÖRÜNTÜLE</a>
         <button
           type="button"
           class="tile-fav-btn"
@@ -628,47 +615,7 @@ useSeoMeta({
       </div>
     </div>
 
-    <!-- 4. #STRADILOOKS (FOTOĞRAF KOLAJI) -->
-    <div class="stradilooks-section">
-      <div class="stradilooks-header">
-        <h2 class="stradilooks-title">#STRADILOOKS</h2>
-        <p class="stradilooks-desc">
-          En sevdiğiniz Stradivarius giysilerini nasıl kombinleyeceğinizi öğrenmek ister misiniz?
-          Stilini @stradivarius olarak bizden bahsederek ya da <strong>#stradilooks</strong> etiketiyle paylaş.
-        </p>
-      </div>
-
-      <div class="stradilooks-grid">
-        <div class="looks-left">
-          <div class="looks-top-row">
-            <img :src="stradilooksPhotos[0]" alt="Stradilook 1" />
-            <img :src="stradilooksPhotos[1]" alt="Stradilook 2" />
-          </div>
-          <div class="looks-bottom-row">
-            <img :src="stradilooksPhotos[2]" alt="Stradilook 3" />
-            <img :src="stradilooksPhotos[3]" alt="Stradilook 4" />
-            <img :src="stradilooksPhotos[4]" alt="Stradilook 5" />
-          </div>
-        </div>
-        <div class="looks-right">
-          <img :src="product.gallery[1] || product.image" alt="Stradilook Büyük" />
-        </div>
-      </div>
-    </div>
-
-    <!-- 5. GÖRÜNÜMÜNÜZÜ TAMAMLAYIN -->
-    <div id="complete-look" class="section-block">
-      <h2 class="section-heading">GÖRÜNÜMÜNÜZÜ TAMAMLAYIN</h2>
-      <div class="complete-grid">
-        <MoleculesProductCard
-          v-for="item in completeLookProducts"
-          :key="item.id"
-          :product="item"
-        />
-      </div>
-    </div>
-
-    <!-- 6. İLGİNİ ÇEKEBİLİR -->
+    <!-- 4. İLGİNİ ÇEKEBİLİR -->
     <div class="section-block last-section">
       <h2 class="section-heading">İLGİNİ ÇEKEBİLİR</h2>
       <div class="may-like-grid">
@@ -901,17 +848,6 @@ useSeoMeta({
   gap: 8px;
 }
 
-.view-style-btn {
-  background: rgba(255, 255, 255, 0.9);
-  color: #111111;
-  text-decoration: none;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  padding: 11px 16px;
-  border-radius: 4px;
-}
-
 .tile-fav-btn {
   width: 40px;
   height: 40px;
@@ -1142,72 +1078,6 @@ useSeoMeta({
   color: #111111;
 }
 
-/* 4. #STRADILOOKS Kolajı */
-.stradilooks-section {
-  padding: 64px 48px 0;
-}
-
-.stradilooks-header {
-  display: flex;
-  align-items: center;
-  gap: 32px;
-  margin-bottom: 24px;
-  flex-wrap: wrap;
-}
-
-.stradilooks-title {
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-}
-
-.stradilooks-desc {
-  font-size: 12px;
-  color: #444444;
-  max-width: 420px;
-  line-height: 1.5;
-}
-
-.stradilooks-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 0.9fr;
-  gap: 10px;
-}
-
-.looks-left {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.looks-top-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-}
-
-.looks-bottom-row {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-}
-
-.looks-top-row img,
-.looks-bottom-row img {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  display: block;
-}
-
-.looks-right img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.complete-grid,
 .may-like-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1811,8 +1681,7 @@ useSeoMeta({
   .gallery-tile {
     flex: 0 0 calc((100% - 8px) / 2);
   }
-  .details-grid,
-  .stradilooks-grid {
+  .details-grid {
     grid-template-columns: 1fr;
     padding-left: 24px;
     padding-right: 24px;
@@ -1835,13 +1704,11 @@ useSeoMeta({
     padding: 0 12px;
   }
   .section-block,
-  .other-colors-section,
-  .stradilooks-section {
+  .other-colors-section {
     padding-left: 16px;
     padding-right: 16px;
   }
   .other-colors-grid,
-  .complete-grid,
   .may-like-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
