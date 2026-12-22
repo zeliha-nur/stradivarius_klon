@@ -217,6 +217,17 @@ function scrollToInfo() {
 
 const activeCareIndex = ref(0)
 const activeInfoPanel = ref<'store' | 'eco' | 'shipping' | null>(null)
+const ecoTab = ref<'composition' | 'certified'>('composition')
+const shippingTab = ref<'delivery' | 'returns'>('delivery')
+const selectedStoreSizes = ref<string[]>([])
+
+function toggleStoreSize(size: string) {
+  if (selectedStoreSizes.value.includes(size)) {
+    selectedStoreSizes.value = selectedStoreSizes.value.filter((s) => s !== size)
+  } else {
+    selectedStoreSizes.value.push(size)
+  }
+}
 
 const careItems = [
   { key: 'wash', label: '30°c de elde yikama' },
@@ -376,61 +387,196 @@ useSeoMeta({
       </div>
     </div>
 
-    <!-- SAĞDAN AÇILAN BİLGİ PANELİ (Stok / Çevresel / Gönderi) -->
-    <div v-if="activeInfoPanel" class="info-drawer-backdrop" @click="activeInfoPanel = null">
-      <div class="info-drawer-panel" @click.stop>
-        <div class="info-drawer-header">
-          <h3 v-if="activeInfoPanel === 'store'">MAĞAZA STOK DURUMU</h3>
-          <h3 v-else-if="activeInfoPanel === 'eco'">ÇEVRESEL ÖZELLİKLER</h3>
-          <h3 v-else>GÖNDERİLER VE İADELER</h3>
-          <button type="button" class="info-drawer-close" @click="activeInfoPanel = null">×</button>
-        </div>
-
-        <div v-if="activeInfoPanel === 'store'" class="info-drawer-body">
-          <p class="drawer-lead">Seçtiğiniz bedenin yakınınızdaki mağazalardaki stok durumunu kontrol edin.</p>
-          <input type="text" class="drawer-input" placeholder="Şehir veya mağaza ara..." />
-          <div class="drawer-store-item">
-            <strong>Yalova Star AVM</strong>
-            <span class="stock-ok">Stokta var</span>
+    <!-- ORTADA AÇILAN MODALLAR (Stok / Çevresel / Gönderi ve İade) -->
+    <div v-if="activeInfoPanel" class="center-modal-backdrop" @click="activeInfoPanel = null">
+      <!-- 1. MAĞAZA STOK DURUMU MODALI -->
+      <div v-if="activeInfoPanel === 'store'" class="center-modal store-modal" @click.stop>
+        <button type="button" class="center-modal-close" aria-label="Kapat" @click="activeInfoPanel = null">×</button>
+        <div class="store-modal-grid">
+          <div class="store-modal-left">
+            <div class="store-img-box">
+              <img :src="product.image" :alt="product.title" />
+            </div>
+            <p class="store-prod-title">{{ product.title }}</p>
+            <p class="store-prod-ref">SİYAH | REF. {{ product.code }}</p>
           </div>
-          <div class="drawer-store-item">
-            <strong>Bursa Korupark AVM</strong>
-            <span class="stock-ok">Stokta var</span>
-          </div>
-          <div class="drawer-store-item">
-            <strong>İzmir İstinyePark</strong>
-            <span class="stock-low">Son 2 ürün</span>
-          </div>
-        </div>
-
-        <div v-else-if="activeInfoPanel === 'eco'" class="info-drawer-body">
-          <p class="drawer-lead">Tedarik zincirimizi daha şeffaf ve sürdürülebilir hale getirmek için çalışıyoruz.</p>
-          <div class="drawer-block">
-            <strong>Dış Kumaş</strong>
-            <p>{{ product.materialOuter }}</p>
-          </div>
-          <div class="drawer-block">
-            <strong>Astar</strong>
-            <p>{{ product.materialLining }}</p>
-          </div>
-          <div class="drawer-block">
-            <strong>Üretim</strong>
-            <p>Sosyal ve çevresel standartlarımıza uygun sertifikalı tedarikçilerle üretilmiştir.</p>
+          <div class="store-modal-right">
+            <h3 class="modal-big-title">MAĞAZA STOK DURUMU</h3>
+            <p class="modal-sub-heading">BİR VEYA DAHA FAZLA BEDEN SEÇİN</p>
+            <div class="store-size-row">
+              <button
+                v-for="size in product.sizes"
+                :key="size"
+                type="button"
+                class="store-size-btn"
+                :class="{ active: selectedStoreSizes.includes(size) }"
+                @click="toggleStoreSize(size)"
+              >
+                {{ size }}
+              </button>
+            </div>
+            <p class="modal-sub-heading mt-store">EN YAKIN MAĞAZAYI ARA</p>
+            <div class="store-search-line">
+              <input type="text" placeholder="Adres veya posta kodu gir" />
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.6">
+                <circle cx="11" cy="11" r="7" />
+                <line x1="20" y1="20" x2="16.2" y2="16.2" />
+              </svg>
+            </div>
           </div>
         </div>
+      </div>
 
-        <div v-else class="info-drawer-body">
-          <div class="drawer-block">
-            <strong>Mağazaya Teslimat</strong>
-            <p class="free-ship-note">Ücretsiz (2-4 iş günü)</p>
+      <!-- 2. COMPOSITION, CARE AND ENVIRONMENTAL CHARACTERISTIC MODALI -->
+      <div v-else-if="activeInfoPanel === 'eco'" class="center-modal eco-modal" @click.stop>
+        <button type="button" class="center-modal-close" aria-label="Kapat" @click="activeInfoPanel = null">×</button>
+        <h3 class="modal-big-title eco-title">COMPOSİTİON, CARE AND ENVİRONMENTAL CHARACTERİSTİC</h3>
+        <div class="eco-modal-grid">
+          <div class="eco-tabs">
+            <button
+              type="button"
+              class="eco-tab-btn"
+              :class="{ active: ecoTab === 'composition' }"
+              @click="ecoTab = 'composition'"
+            >
+              MALZEME BİLEŞİMİ VE BAKIM
+            </button>
+            <button
+              type="button"
+              class="eco-tab-btn"
+              :class="{ active: ecoTab === 'certified' }"
+              @click="ecoTab = 'certified'"
+            >
+              CERTİFİED MATERİALS
+            </button>
           </div>
-          <div class="drawer-block">
-            <strong>Standart Ev Teslimatı</strong>
-            <p>2599 TL ve üzeri siparişlerde ücretsiz (3-5 iş günü).</p>
+
+          <div class="eco-content">
+            <template v-if="ecoTab === 'composition'">
+              <h4 class="eco-sec-title">BİLEŞİM</h4>
+              <div class="eco-comp-text">
+                <p><strong>Dış</strong></p>
+                <p>{{ product.materialOuter }}</p>
+                <p class="mt-sm"><strong>Astar</strong></p>
+                <p>{{ product.materialLining }}</p>
+              </div>
+
+              <h4 class="eco-sec-title mt-lg">BAKIM</h4>
+              <ul class="eco-care-list">
+                <li v-for="item in careItems" :key="item.key" class="eco-care-row">
+                  <svg v-if="item.key === 'wash'" width="22" height="20" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 5l3 13h16l3-13" />
+                    <path d="M4.5 9c1.5 1.5 3 1.5 4.5 0s3-1.5 4.5 0 3 1.5 4.5 0 3-1.5 4.5 0" />
+                    <line x1="6" y1="21" x2="22" y2="21" />
+                    <text x="14" y="16" text-anchor="middle" font-size="8" font-weight="600" fill="currentColor" stroke="none">30</text>
+                  </svg>
+                  <svg v-else-if="item.key === 'bleach'" width="22" height="20" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <polygon points="14,3 25,20 3,20" />
+                    <line x1="4" y1="4" x2="24" y2="21" />
+                    <line x1="24" y1="4" x2="4" y2="21" />
+                  </svg>
+                  <svg v-else-if="item.key === 'iron'" width="22" height="20" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M6 6h14l4 13H4c0-5 4-8 10-8h7" />
+                    <circle cx="13" cy="15" r="1.3" fill="currentColor" stroke="none" />
+                  </svg>
+                  <svg v-else-if="item.key === 'dry'" width="22" height="20" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="14" cy="12" r="8.5" />
+                    <line x1="4" y1="3" x2="24" y2="21" />
+                    <line x1="24" y1="3" x2="4" y2="21" />
+                  </svg>
+                  <svg v-else-if="item.key === 'tumble'" width="22" height="20" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="5" y="3" width="18" height="18" />
+                    <circle cx="14" cy="12" r="7.5" />
+                    <line x1="4" y1="3" x2="24" y2="21" />
+                    <line x1="24" y1="3" x2="4" y2="21" />
+                  </svg>
+                  <svg v-else width="22" height="20" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M16 4l6 4-8 12-7-4L15 4z" />
+                    <circle cx="17.5" cy="8.5" r="1.2" fill="currentColor" stroke="none" />
+                    <line x1="11" y1="12" x2="15.5" y2="14.5" />
+                    <line x1="9.5" y1="14.5" x2="14" y2="17" />
+                  </svg>
+                  <span>{{ item.label }}</span>
+                </li>
+              </ul>
+            </template>
+
+            <template v-else>
+              <h4 class="eco-sec-title">CERTİFİED MATERİALS</h4>
+              <p class="eco-comp-text">
+                Bu üründe kullanılan malzemeler, çevresel ve sosyal standartlara uygun sertifikalı tedarikçilerden temin edilmiştir.
+              </p>
+            </template>
           </div>
-          <div class="drawer-block">
-            <strong>İadeler</strong>
-            <p>Satın alma tarihinden itibaren 30 gün içinde mağazadan veya kargoyla ücretsiz iade.</p>
+        </div>
+      </div>
+
+      <!-- 3. GÖNDERİ & İADE MODALI -->
+      <div v-else class="center-modal ship-modal" @click.stop>
+        <button type="button" class="center-modal-close" aria-label="Kapat" @click="activeInfoPanel = null">×</button>
+        <div class="ship-modal-grid">
+          <div class="ship-modal-left">
+            <img :src="product.image" alt="Stradivarius Gönderi" />
+          </div>
+          <div class="ship-modal-right">
+            <div class="ship-tabs">
+              <button
+                type="button"
+                class="ship-tab-btn"
+                :class="{ active: shippingTab === 'delivery' }"
+                @click="shippingTab = 'delivery'"
+              >
+                GÖNDERİ
+              </button>
+              <button
+                type="button"
+                class="ship-tab-btn"
+                :class="{ active: shippingTab === 'returns' }"
+                @click="shippingTab = 'returns'"
+              >
+                İADE
+              </button>
+            </div>
+
+            <div class="ship-scroll-body">
+              <template v-if="shippingTab === 'delivery'">
+                <p class="ship-lead">Siparişlerini sana en uygun gönderi yöntemiyle teslim al.</p>
+                <div class="ship-row">
+                  <div><strong>Teslimat Noktası</strong><span>2 - 4 iş günü</span></div>
+                  <strong>80,00 TL</strong>
+                </div>
+                <div class="ship-row">
+                  <div><strong>YARIN</strong><span>16:00'a kadar verilen siparişleriniz ertesi gün teslim edilir.</span></div>
+                  <strong>129,00 TL</strong>
+                </div>
+                <div class="ship-row">
+                  <div><strong>Aynı gün teslimat (Sadece İstanbul)</strong><span>1 iş günü</span></div>
+                  <strong>169,00 TL</strong>
+                </div>
+                <div class="ship-row">
+                  <div><strong>Standart ev teslimat</strong><span>2-4 iş günü</span></div>
+                  <strong>89,00 TL</strong>
+                </div>
+                <div class="ship-row">
+                  <div><strong>Mağazadan teslimat</strong><span>2-4 iş günü</span></div>
+                  <strong>ÜCRETSİZ</strong>
+                </div>
+                <p class="ship-help">Daha fazla bilgiye <u>Yardım</u> bölümümüzden erişebilirsin.</p>
+              </template>
+
+              <template v-else>
+                <p class="ship-lead">Satın alma tarihinden itibaren 30 gün içinde ücretsiz iade hakkınız vardır.</p>
+                <div class="ship-row">
+                  <div><strong>Mağazaya iade</strong><span>Tüm Stradivarius mağazalarına ücretsiz teslim edebilirsiniz.</span></div>
+                  <strong>ÜCRETSİZ</strong>
+                </div>
+                <div class="ship-row">
+                  <div><strong>Teslimat noktasından iade</strong><span>Size en yakın teslimat noktasından ücretsiz iade.</span></div>
+                  <strong>ÜCRETSİZ</strong>
+                </div>
+                <p class="ship-help">Daha fazla bilgiye <u>Yardım</u> bölümümüzden erişebilirsin.</p>
+              </template>
+            </div>
           </div>
         </div>
       </div>
@@ -1259,5 +1405,298 @@ useSeoMeta({
   .may-like-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  
+}
+/* Ortada Açılan Modallar */
+.center-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 260;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.center-modal {
+  position: relative;
+  background: #ffffff;
+  color: #111111;
+  border-radius: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  max-height: 82vh;
+  overflow: hidden;
+  width: 100%;
+}
+
+.center-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  z-index: 5;
+  border: none;
+  background: transparent;
+  font-size: 26px;
+  line-height: 1;
+  color: #111111;
+  cursor: pointer;
+}
+
+.modal-big-title {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+/* 1. Mağaza Stok Modalı */
+.store-modal {
+  max-width: 780px;
+  padding: 40px;
+}
+
+.store-modal-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.store-img-box {
+  background: #f0f0f0;
+  aspect-ratio: 3 / 3.8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.store-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.store-prod-title {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.store-prod-ref {
+  font-size: 11px;
+  color: #777777;
+}
+
+.modal-sub-heading {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  margin: 22px 0 12px;
+}
+
+.mt-store {
+  margin-top: 32px;
+}
+
+.store-size-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.store-size-btn {
+  min-width: 68px;
+  padding: 10px 12px;
+  border: 1px solid #d4d4d4;
+  background: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.store-size-btn.active {
+  border-color: #111111;
+  background: #111111;
+  color: #ffffff;
+}
+
+.store-search-line {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #111111;
+  padding-bottom: 8px;
+}
+
+.store-search-line input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  background: transparent;
+}
+
+/* 2. Çevresel / Bakım Modalı */
+.eco-modal {
+  max-width: 820px;
+  padding: 40px 44px;
+  overflow-y: auto;
+}
+
+.eco-title {
+  max-width: 580px;
+  margin-bottom: 32px;
+}
+
+.eco-modal-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 32px;
+}
+
+.eco-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.eco-tab-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #b0b0b0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.eco-tab-btn.active {
+  color: #111111;
+}
+
+.eco-sec-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.eco-comp-text {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #222222;
+}
+
+.mt-sm {
+  margin-top: 8px;
+}
+
+.mt-lg {
+  margin-top: 28px;
+}
+
+.eco-care-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.eco-care-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #222222;
+}
+
+/* 3. Gönderi & İade Modalı */
+.ship-modal {
+  max-width: 760px;
+}
+
+.ship-modal-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  min-height: 460px;
+}
+
+.ship-modal-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ship-modal-right {
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  max-height: 82vh;
+}
+
+.ship-tabs {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.ship-tab-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #c2c2c2;
+  cursor: pointer;
+}
+
+.ship-tab-btn.active {
+  color: #111111;
+}
+
+.ship-scroll-body {
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.ship-lead {
+  font-size: 13px;
+  color: #222222;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.ship-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 12px;
+}
+
+.ship-row strong {
+  display: block;
+  color: #111111;
+  white-space: nowrap;
+}
+
+.ship-row span {
+  display: block;
+  color: #777777;
+  margin-top: 2px;
+}
+
+.ship-help {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #222222;
 }
 </style>
