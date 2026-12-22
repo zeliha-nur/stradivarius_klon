@@ -7,12 +7,22 @@ const cartStore = useCartStore()
 
 const slug = computed(() => String(route.params.slug || 'd92-straight-fit-genis-paca-jean'))
 
+interface ColorVariant {
+  name: string
+  hex: string
+  image: string
+}
+
 interface DetailProduct extends CatalogProduct {
   description: string
   code: string
+  tag?: string
   sizes: string[]
   gallery: string[]
-  colorNames: string[]
+  colorVariants: ColorVariant[]
+  modelInfo: string
+  materialOuter: string
+  materialLining: string
 }
 
 const mockCatalog: DetailProduct[] = [
@@ -24,12 +34,25 @@ const mockCatalog: DetailProduct[] = [
     image: '/images/latest/latest-06.jpg',
     category: 'jean',
     badge: 'YENİ',
+    tag: 'NIGHT OUT',
     code: '1492/320/712',
-    description: 'Orta bel, beş cepli, düz kesim ve geniş paçalı jean. Önü fermuar ve metal düğme kapamalı.',
+    modelInfo: 'MODELİN BOYU: 175 CM - MODELİN GİYDİĞİ BEDEN: 36',
+    description: 'Orta bel, beş cepli, düz kesim ve geniş paçalı jean. Önü fermuar ve metal düğme kapamalı. Çeşitli renk seçenekleri mevcuttur.',
+    materialOuter: '%65 polyester, %30 poliamit, %5 elastan',
+    materialLining: '%95 polyester, %5 elastan',
     sizes: ['32', '34', '36', '38', '40', '42'],
-    gallery: ['/images/latest/latest-06.jpg', '/images/latest/latest-01.jpg', '/images/latest/latest-08.jpg'],
-    colors: ['#1e3a5f', '#111111'],
-    colorNames: ['Koyu Mavi', 'Siyah']
+    gallery: [
+      '/images/latest/latest-06.jpg',
+      '/images/latest/latest-01.jpg',
+      '/images/latest/latest-08.jpg',
+      '/images/latest/latest-09.jpg'
+    ],
+    colors: ['#1e3a5f', '#f4f4f0', '#5a6246'],
+    colorVariants: [
+      { name: 'Koyu Mavi', hex: '#1e3a5f', image: '/images/latest/latest-06.jpg' },
+      { name: 'Ekru', hex: '#f4f4f0', image: '/images/latest/latest-01.jpg' },
+      { name: 'Haki', hex: '#5a6246', image: '/images/latest/latest-08.jpg' }
+    ]
   },
   {
     id: 2,
@@ -38,12 +61,25 @@ const mockCatalog: DetailProduct[] = [
     price: 2190,
     image: '/images/latest/latest-01.jpg',
     category: 'jean',
+    tag: 'NEW COLLECTION',
     code: '1480/110/400',
-    description: 'Yüksek bel, hafif yuvarlatılmış bacak kesimli barrel fit denim pantolon.',
+    modelInfo: 'MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36',
+    description: 'Yüksek bel, hafif yuvarlatılmış bacak kesimli barrel fit denim pantolon. Çeşitli renk seçenekleri mevcuttur.',
+    materialOuter: '%99 pamuk, %1 elastan',
+    materialLining: '%100 pamuk',
     sizes: ['32', '34', '36', '38', '40'],
-    gallery: ['/images/latest/latest-01.jpg', '/images/latest/latest-06.jpg'],
-    colors: ['#5a7fa3'],
-    colorNames: ['Orta Mavi']
+    gallery: [
+      '/images/latest/latest-01.jpg',
+      '/images/latest/latest-06.jpg',
+      '/images/latest/latest-10.jpg',
+      '/images/latest/latest-08.jpg'
+    ],
+    colors: ['#5a7fa3', '#111111', '#6b705c'],
+    colorVariants: [
+      { name: 'Orta Mavi', hex: '#5a7fa3', image: '/images/latest/latest-01.jpg' },
+      { name: 'Siyah', hex: '#111111', image: '/images/latest/latest-06.jpg' },
+      { name: 'Haki', hex: '#6b705c', image: '/images/latest/latest-10.jpg' }
+    ]
   },
   {
     id: 3,
@@ -53,11 +89,22 @@ const mockCatalog: DetailProduct[] = [
     image: '/images/latest/latest-10.jpg',
     category: 'pantolon',
     code: '4512/804/250',
+    modelInfo: 'MODELİN BOYU: 174 CM - MODELİN GİYDİĞİ BEDEN: S',
     description: 'Yüksek bel, kemer köprülü ve ayarlanabilir düğme detaylı düz kesim pantolon.',
+    materialOuter: '%64 polyester, %32 viskoz, %4 elastan',
+    materialLining: '%100 polyester',
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
-    gallery: ['/images/latest/latest-10.jpg', '/images/latest/latest-09.jpg'],
+    gallery: [
+      '/images/latest/latest-10.jpg',
+      '/images/latest/latest-09.jpg',
+      '/images/latest/latest-06.jpg',
+      '/images/latest/latest-01.jpg'
+    ],
     colors: ['#2b2b2b', '#8c7d6b'],
-    colorNames: ['Antrasit', 'Taş']
+    colorVariants: [
+      { name: 'Antrasit', hex: '#2b2b2b', image: '/images/latest/latest-10.jpg' },
+      { name: 'Taş', hex: '#8c7d6b', image: '/images/latest/latest-09.jpg' }
+    ]
   },
   {
     id: 4,
@@ -69,67 +116,79 @@ const mockCatalog: DetailProduct[] = [
     category: 'jean',
     badge: 'İNDİRİM',
     code: '1491/201/700',
+    modelInfo: 'MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 34',
     description: 'Düşük bel, rahat kalıp, geniş paça tasarım.',
+    materialOuter: '%100 pamuk',
+    materialLining: '%100 pamuk',
     sizes: ['32', '34', '36', '38', '40'],
-    gallery: ['/images/latest/latest-08.jpg', '/images/latest/latest-06.jpg'],
-    colors: ['#7c9bb5'],
-    colorNames: ['Açık Mavi']
+    gallery: [
+      '/images/latest/latest-08.jpg',
+      '/images/latest/latest-06.jpg',
+      '/images/latest/latest-01.jpg',
+      '/images/latest/latest-10.jpg'
+    ],
+    colors: ['#7c9bb5', '#111111'],
+    colorVariants: [
+      { name: 'Açık Mavi', hex: '#7c9bb5', image: '/images/latest/latest-08.jpg' },
+      { name: 'Siyah', hex: '#111111', image: '/images/latest/latest-06.jpg' }
+    ]
   }
+]
+
+const stradilooksPhotos = [
+  '/images/latest/latest-06.jpg',
+  '/images/latest/latest-01.jpg',
+  '/images/latest/latest-08.jpg',
+  '/images/latest/latest-09.jpg',
+  '/images/latest/latest-10.jpg'
 ]
 
 const product = computed<DetailProduct>(() => {
   return mockCatalog.find((item) => item.slug === slug.value) ?? mockCatalog[0]!
 })
 
-const selectedImage = ref(0)
 const selectedSize = ref<string | null>(null)
 const selectedColorIndex = ref(0)
 const isFavorite = ref(false)
-const sizeError = ref(false)
-const addedFeedback = ref(false)
-const openAccordion = ref<'desc' | 'shipping' | null>('desc')
 const isMiniCartOpen = ref(false)
+const lightboxImage = ref<string | null>(null)
 
 watch(slug, () => {
-  selectedImage.value = 0
   selectedSize.value = null
   selectedColorIndex.value = 0
-  sizeError.value = false
-  addedFeedback.value = false
+  lightboxImage.value = null
 })
 
-const similarProducts = computed(() =>
+const completeLookProducts = computed(() =>
+  mockCatalog.filter((p) => p.id !== product.value.id).slice(0, 2)
+)
+
+const mayLikeProducts = computed(() =>
   mockCatalog.filter((p) => p.id !== product.value.id).slice(0, 4)
 )
 
-function handleAddToCart() {
-  if (!selectedSize.value) {
-    sizeError.value = true
-    return
-  }
-  sizeError.value = false
+function selectSizeAndAdd(size: string) {
+  selectedSize.value = size
 
   cartStore.addItem?.({
     productId: String(product.value.id),
     title: product.value.title,
     price: product.value.price,
-    image: product.value.image,
-    color: product.value.colorNames[selectedColorIndex.value] ?? 'Standart',
-    size: selectedSize.value,
+    image: product.value.colorVariants[selectedColorIndex.value]?.image ?? product.value.image,
+    color: product.value.colorVariants[selectedColorIndex.value]?.name ?? 'Standart',
+    size,
     quantity: 1
   })
 
-  addedFeedback.value = true
   isMiniCartOpen.value = true
-  setTimeout(() => {
-    addedFeedback.value = false
-  }, 2000)
 }
 
-function selectSizeAndAdd(size: string) {
-  selectedSize.value = size
-  sizeError.value = false
-  handleAddToCart()
+function formatPrice(val: number): string {
+  return val.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' TL'
+}
+
+function scrollToInfo() {
+  document.getElementById('details-section')?.scrollIntoView({ behavior: 'smooth' })
 }
 
 useSeoMeta({
@@ -140,148 +199,216 @@ useSeoMeta({
 
 <template>
   <section class="product-detail-page">
-    <p class="breadcrumb">
-      <NuxtLink to="/">ANASAYFA</NuxtLink>
-      <span> / </span>
-      <NuxtLink :to="`/category/${product.category}`">{{ product.category.toUpperCase() }}</NuxtLink>
-      <span> / </span>
-      <span>{{ product.title.toUpperCase() }}</span>
-    </p>
+    <!-- 1. ÜST 4'LÜ YAN YANA GALERİ -->
+    <div class="strip-gallery">
+      <button type="button" class="gallery-back-btn" aria-label="Geri" @click="$router.back()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+      </button>
 
-    <div class="detail-grid">
-      <!-- Sol: Galeri -->
-      <div class="gallery-col">
-        <div class="thumbs-list">
-          <button
-            v-for="(img, idx) in product.gallery"
-            :key="img + idx"
-            type="button"
-            class="thumb-btn"
-            :class="{ active: selectedImage === idx }"
-            @click="selectedImage = idx"
-          >
-            <img :src="img" :alt="`${product.title} görsel ${idx + 1}`" />
-          </button>
-        </div>
+      <div
+        v-for="(img, idx) in product.gallery.slice(0, 4)"
+        :key="img + idx"
+        class="gallery-tile"
+        @click="lightboxImage = img"
+      >
+        <img :src="img" :alt="`${product.title} görsel ${idx + 1}`" class="tile-img" />
 
-        <div class="main-image-wrap">
-          <img
-            :src="product.gallery[selectedImage] || product.image"
-            :alt="product.title"
-            class="main-image"
-          />
-          <div v-if="product.badge" class="badge-pos">
-            <AtomsBaseBadge :label="product.badge" :variant="product.oldPrice ? 'red' : 'dark'" />
+        <template v-if="idx === Math.min(product.gallery.length, 4) - 1">
+          <span class="model-info-tag">{{ product.modelInfo }}</span>
+
+          <div class="tile-actions" @click.stop>
+            <a href="#complete-look" class="view-style-btn">STİLİ GÖRÜNTÜLE</a>
+            <button
+              type="button"
+              class="tile-fav-btn"
+              aria-label="Favorilere ekle"
+              @click="isFavorite = !isFavorite"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" :fill="isFavorite ? '#111111' : 'currentColor'" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
+              </svg>
+            </button>
           </div>
-        </div>
+        </template>
+      </div>
+    </div>
+
+    <!-- 2. ÜRÜN DETAYI & MALZEME BİLEŞİMİ -->
+    <div id="details-section" class="details-grid">
+      <div class="details-left">
+        <h2 class="details-title">{{ product.title.toUpperCase() }}</h2>
+        <p class="details-ref">SİYAH | Ref. {{ product.code }}</p>
+        <p class="details-desc">{{ product.description }}</p>
+        <p v-if="product.tag" class="details-tag">{{ product.tag }}</p>
+        <button type="button" class="details-link">MAĞAZA STOK DURUMU →</button>
       </div>
 
-      <!-- Sağ: Ürün Bilgisi ve Satın Alma -->
-      <div class="info-col">
-        <div class="title-row">
-          <h1 class="product-title">{{ product.title }}</h1>
-          <button
-            type="button"
-            class="fav-icon-btn"
-            aria-label="Favorilere ekle"
-            @click="isFavorite = !isFavorite"
-          >
-            <svg width="20" height="20" viewBox="0 0 24 24" :fill="isFavorite ? '#111111' : 'none'" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
-            </svg>
-          </button>
+      <div class="details-center">
+        <img :src="product.image" :alt="product.title" class="cutout-img" />
+      </div>
+
+      <div class="details-right">
+        <h3 class="care-heading">MALZEME BİLEŞİMİ VE BAKIM</h3>
+        <div class="care-block">
+          <p class="care-sub">Dış</p>
+          <p>{{ product.materialOuter }}</p>
+          <p class="care-sub">Astar</p>
+          <p>{{ product.materialLining }}</p>
         </div>
-
-        <AtomsBasePrice :price="product.price" :old-price="product.oldPrice" />
-        <p class="product-code">Ref. {{ product.code }}</p>
-
-        <!-- Renk Seçimi -->
-        <div v-if="product.colors?.length" class="selector-block">
-          <p class="selector-label">
-            RENK: <span>{{ product.colorNames[selectedColorIndex] || 'Standart' }}</span>
-          </p>
-          <div class="colors-row">
-            <button
-              v-for="(color, idx) in product.colors"
-              :key="color"
-              type="button"
-              class="color-dot"
-              :class="{ active: selectedColorIndex === idx }"
-              :style="{ backgroundColor: color }"
-              :aria-label="product.colorNames[idx]"
-              @click="selectedColorIndex = idx"
-            />
-          </div>
+        <div class="care-icons" aria-hidden="true">
+          <span>30°</span>
+          <span>⊗</span>
+          <span>⌧</span>
+          <span>⏚</span>
+          <span>⊘</span>
         </div>
+        <button type="button" class="care-text-link">ÇEVRESEL ÖZELLİKLER</button>
+        <h3 class="care-heading mt-block">GÖNDERİLER VE İADELER →</h3>
+        <p class="free-ship-note">Mağazaya ücretsiz gönderi</p>
+      </div>
+    </div>
 
-        <!-- Beden Seçimi -->
-        <div class="selector-block">
-          <p class="selector-label">BEDEN SEÇ</p>
-          <div class="sizes-grid">
-            <button
-              v-for="size in product.sizes"
-              :key="size"
-              type="button"
-              class="size-btn"
-              :class="{ active: selectedSize === size }"
-              @click="selectSizeAndAdd(size)"
-            >
-              {{ size }}
-            </button>
-          </div>
-          <p v-if="sizeError" class="size-error">Lütfen sepete eklemeden önce bir beden seçin.</p>
-        </div>
-
-        <button type="button" class="add-cart-btn" @click="handleAddToCart">
-          {{ addedFeedback ? 'SEPETE EKLENDİ ✓' : 'SEPETE EKLE' }}
+    <!-- 3. DİĞER RENKLER -->
+    <div class="section-block">
+      <h2 class="section-heading">DİĞER RENKLER</h2>
+      <div class="other-colors-row">
+        <button
+          v-for="(variant, idx) in product.colorVariants"
+          :key="variant.name"
+          type="button"
+          class="other-color-card"
+          :class="{ active: selectedColorIndex === idx }"
+          @click="selectedColorIndex = idx"
+        >
+          <img :src="variant.image" :alt="variant.name" />
+          <span>{{ variant.name.toUpperCase() }}</span>
         </button>
+      </div>
+    </div>
 
-        <!-- Akordeonlar -->
-        <div class="accordions">
-          <div class="accordion-item">
-            <button
-              type="button"
-              class="accordion-trigger"
-              @click="openAccordion = openAccordion === 'desc' ? null : 'desc'"
-            >
-              <span>ÜRÜN DETAYI</span>
-              <span>{{ openAccordion === 'desc' ? '−' : '+' }}</span>
-            </button>
-            <p v-if="openAccordion === 'desc'" class="accordion-body">
-              {{ product.description }}
-            </p>
-          </div>
+    <!-- 4. #STRADILOOKS (FOTOĞRAF KOLAJI) -->
+    <div class="stradilooks-section">
+      <div class="stradilooks-header">
+        <h2 class="stradilooks-title">#STRADILOOKS</h2>
+        <p class="stradilooks-desc">
+          En sevdiğiniz Stradivarius giysilerini nasıl kombinleyeceğinizi öğrenmek ister misiniz?
+          Stilini @stradivarius olarak bizden bahsederek ya da <strong>#stradilooks</strong> etiketiyle paylaş.
+        </p>
+      </div>
 
-          <div class="accordion-item">
-            <button
-              type="button"
-              class="accordion-trigger"
-              @click="openAccordion = openAccordion === 'shipping' ? null : 'shipping'"
-            >
-              <span>KARGO VE İADE</span>
-              <span>{{ openAccordion === 'shipping' ? '−' : '+' }}</span>
-            </button>
-            <p v-if="openAccordion === 'shipping'" class="accordion-body">
-              2599 TL ve üzeri siparişlerde ücretsiz kargo. Mağazaya teslimat ücretsizdir. 30 gün içinde ücretsiz iade.
-            </p>
+      <div class="stradilooks-grid">
+        <div class="looks-left">
+          <div class="looks-top-row">
+            <img :src="stradilooksPhotos[0]" alt="Stradilook 1" />
+            <img :src="stradilooksPhotos[1]" alt="Stradilook 2" />
           </div>
+          <div class="looks-bottom-row">
+            <img :src="stradilooksPhotos[2]" alt="Stradilook 3" />
+            <img :src="stradilooksPhotos[3]" alt="Stradilook 4" />
+            <img :src="stradilooksPhotos[4]" alt="Stradilook 5" />
+          </div>
+        </div>
+        <div class="looks-right">
+          <img :src="product.gallery[1] || product.image" alt="Stradilook Büyük" />
         </div>
       </div>
     </div>
 
-    <!-- Benzer Ürünler -->
-    <div v-if="similarProducts.length" class="similar-section">
-      <h2 class="similar-title">BENZER ÜRÜNLER</h2>
-      <div class="similar-grid">
+    <!-- 5. GÖRÜNÜMÜNÜZÜ TAMAMLAYIN -->
+    <div id="complete-look" class="section-block">
+      <h2 class="section-heading">GÖRÜNÜMÜNÜZÜ TAMAMLAYIN</h2>
+      <div class="complete-grid">
         <MoleculesProductCard
-          v-for="item in similarProducts"
+          v-for="item in completeLookProducts"
           :key="item.id"
           :product="item"
         />
       </div>
     </div>
 
-    <!-- Sağdan Açılan Mini Sepet -->
+    <!-- 6. İLGİNİ ÇEKEBİLİR -->
+    <div class="section-block last-section">
+      <h2 class="section-heading">İLGİNİ ÇEKEBİLİR</h2>
+      <div class="may-like-grid">
+        <MoleculesProductCard
+          v-for="item in mayLikeProducts"
+          :key="item.id"
+          :product="item"
+        />
+      </div>
+    </div>
+
+    <!-- SABİT ALT ÜRÜN BİLGİ & BEDEN BARI -->
+    <div class="sticky-product-bar">
+      <div class="info-left">
+        <h1 class="bar-product-title">{{ product.title.toUpperCase() }}</h1>
+        <button type="button" class="more-info-btn" @click="scrollToInfo">
+          Daha fazla bilgi ⌄
+        </button>
+      </div>
+
+      <div class="info-price">
+        <span v-if="product.oldPrice" class="old-price">{{ formatPrice(product.oldPrice) }}</span>
+        <span class="current-price">{{ formatPrice(product.price) }}</span>
+      </div>
+
+      <div class="info-color">
+        <p class="bar-label">RENK</p>
+        <div class="color-swatches">
+          <button
+            v-for="(variant, idx) in product.colorVariants"
+            :key="variant.name"
+            type="button"
+            class="swatch-btn"
+            :class="{ active: selectedColorIndex === idx }"
+            :style="{ backgroundColor: variant.hex }"
+            :aria-label="variant.name"
+            @click="selectedColorIndex = idx"
+          />
+        </div>
+      </div>
+
+      <div class="info-sizes">
+        <div class="sizes-header">
+          <p class="bar-label">BEDEN SEÇ</p>
+          <button type="button" class="measures-link" @click="scrollToInfo">ÖLÇÜLER</button>
+        </div>
+        <div class="sizes-row">
+          <button
+            v-for="size in product.sizes"
+            :key="size"
+            type="button"
+            class="size-chip"
+            :class="{ active: selectedSize === size }"
+            @click="selectSizeAndAdd(size)"
+          >
+            {{ size }}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIGHTBOX (Görsel Büyütme) -->
+    <div v-if="lightboxImage" class="lightbox-backdrop" @click="lightboxImage = null">
+      <button type="button" class="lightbox-close" @click="lightboxImage = null">×</button>
+      <div class="lightbox-thumbs" @click.stop>
+        <button
+          v-for="(img, idx) in product.gallery"
+          :key="img + idx"
+          type="button"
+          class="lb-thumb"
+          :class="{ active: lightboxImage === img }"
+          @click="lightboxImage = img"
+        >
+          <img :src="img" alt="Önizleme" />
+        </button>
+      </div>
+      <img :src="lightboxImage" alt="Büyük görsel" class="lightbox-main-img" @click.stop />
+    </div>
+
+    <!-- SAĞDAN AÇILAN MİNİ SEPET -->
     <OrganismsMiniCartDrawer
       :is-open="isMiniCartOpen"
       :added-image="product.image"
@@ -293,282 +420,535 @@ useSeoMeta({
 
 <style scoped>
 .product-detail-page {
-  min-height: 85vh;
+  min-height: 100vh;
   background: #ffffff;
   color: #111111;
-  padding: 100px 32px 72px;
+  padding-top: 72px;
+  padding-bottom: 110px;
   font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
 }
 
-.breadcrumb {
-  font-size: 11px;
-  color: #767676;
-  letter-spacing: 0.04em;
-  margin-bottom: 24px;
-}
-
-.breadcrumb a {
-  color: #767676;
-  text-decoration: none;
-}
-
-.breadcrumb a:hover {
-  text-decoration: underline;
-}
-
-.detail-grid {
-  display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: 48px;
-  align-items: flex-start;
-  margin-bottom: 72px;
-}
-
-.gallery-col {
-  display: grid;
-  grid-template-columns: 82px 1fr;
-  gap: 14px;
-}
-
-.thumbs-list {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.thumb-btn {
-  border: 1px solid transparent;
-  padding: 0;
-  background: #f4f4f4;
-  cursor: pointer;
-  overflow: hidden;
-  aspect-ratio: 3 / 4;
-}
-
-.thumb-btn.active {
-  border-color: #111111;
-}
-
-.thumb-btn img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.main-image-wrap {
+/* 1. Üst 4'lü Galeri */
+.strip-gallery {
   position: relative;
-  background: #f4f4f4;
-  aspect-ratio: 3 / 4;
-  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0 28px;
 }
 
-.main-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.badge-pos {
+.gallery-back-btn {
   position: absolute;
   top: 14px;
-  left: 14px;
-}
-
-.info-col {
-  position: sticky;
-  top: 100px;
-}
-
-.title-row {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 8px;
-}
-
-.product-title {
-  font-size: 22px;
-  font-weight: 600;
-  line-height: 1.25;
-}
-
-.fav-icon-btn {
-  border: none;
-  background: transparent;
+  left: 42px;
+  z-index: 5;
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: rgba(255, 255, 255, 0.9);
   color: #111111;
-  cursor: pointer;
-  padding: 4px;
-}
-
-.product-code {
-  font-size: 11px;
-  color: #888888;
-  margin-top: 6px;
-  margin-bottom: 24px;
-}
-
-.selector-block {
-  margin-bottom: 24px;
-}
-
-.selector-label {
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  margin-bottom: 10px;
-}
-
-.selector-label span {
-  font-weight: 400;
-  color: #555555;
-}
-
-.colors-row {
   display: flex;
-  gap: 10px;
-}
-
-.color-dot {
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  border: 2px solid transparent;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
-  outline: 1px solid #d4d4d4;
-  outline-offset: 2px;
 }
 
-.color-dot.active {
-  outline-color: #111111;
-  outline-width: 1.5px;
+.gallery-tile {
+  position: relative;
+  aspect-ratio: 3 / 4.2;
+  background: #f4f4f4;
+  overflow: hidden;
+  cursor: zoom-in;
 }
 
-.sizes-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+.tile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.model-info-tag {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.92);
+  color: #111111;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-align: center;
+  padding: 6px 8px;
+}
+
+.tile-actions {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  align-items: center;
   gap: 8px;
 }
 
-.size-btn {
-  border: 1px solid #d4d4d4;
+.view-style-btn {
   background: #ffffff;
   color: #111111;
-  padding: 11px 0;
-  font-size: 12px;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-.size-btn:hover {
-  border-color: #111111;
-}
-
-.size-btn.active {
-  background: #111111;
-  color: #ffffff;
-  border-color: #111111;
-}
-
-.size-error {
-  font-size: 12px;
-  color: #e60023;
-  margin-top: 8px;
-}
-
-.add-cart-btn {
-  width: 100%;
-  background: #111111;
-  color: #ffffff;
-  border: none;
-  padding: 15px;
-  font-size: 12px;
+  text-decoration: none;
+  font-size: 11px;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  cursor: pointer;
-  margin-bottom: 28px;
+  padding: 10px 14px;
+  border: 1px solid #e5e5e5;
 }
 
-.add-cart-btn:hover {
-  background: #2b2b2b;
-}
-
-.accordions {
-  border-top: 1px solid #ececec;
-}
-
-.accordion-item {
-  border-bottom: 1px solid #ececec;
-}
-
-.accordion-trigger {
-  width: 100%;
+.tile-fav-btn {
+  width: 38px;
+  height: 38px;
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #e5e5e5;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 16px 0;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* 2. Ürün Detay & Malzeme */
+.details-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 72px 64px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.details-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.details-ref {
+  font-size: 11px;
+  color: #888888;
+  margin-bottom: 24px;
+}
+
+.details-desc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #333333;
+  max-width: 360px;
+  margin-bottom: 14px;
+}
+
+.details-tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: #777777;
+  margin-bottom: 20px;
+}
+
+.details-link {
   border: none;
   background: transparent;
+  padding: 0;
   font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  font-weight: 700;
   cursor: pointer;
   color: #111111;
 }
 
-.accordion-body {
+.details-center {
+  display: flex;
+  justify-content: center;
+}
+
+.cutout-img {
+  width: 210px;
+  height: 270px;
+  object-fit: cover;
+  background: #f5f5f5;
+}
+
+.care-heading {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.care-block {
+  font-size: 12px;
+  color: #444444;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.care-sub {
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.care-icons {
+  display: flex;
+  gap: 12px;
   font-size: 13px;
   color: #555555;
-  line-height: 1.55;
-  padding-bottom: 16px;
+  margin-bottom: 16px;
 }
 
-.similar-section {
-  border-top: 1px solid #ececec;
-  padding-top: 40px;
+.care-text-link {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
 }
 
-.similar-title {
-  font-size: 18px;
+.mt-block {
+  margin-top: 28px;
+}
+
+.free-ship-note {
+  font-size: 12px;
+  color: #555555;
+  text-decoration: underline;
+}
+
+/* 3. Diğer Renkler */
+.section-block {
+  padding: 56px 48px 0;
+}
+
+.last-section {
+  padding-bottom: 56px;
+}
+
+.section-heading {
+  font-size: 20px;
   font-weight: 700;
   letter-spacing: 0.02em;
   margin-bottom: 24px;
 }
 
-.similar-grid {
+.other-colors-row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.other-color-card {
+  width: 150px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  padding: 0;
+}
+
+.other-color-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 8px;
+  border-bottom: 2px solid transparent;
+}
+
+.other-color-card.active img {
+  border-bottom-color: #111111;
+}
+
+.other-color-card span {
+  font-size: 11px;
+  font-weight: 600;
+  color: #111111;
+}
+
+/* 4. #STRADILOOKS Kolajı */
+.stradilooks-section {
+  padding: 64px 48px 0;
+}
+
+.stradilooks-header {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.stradilooks-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.stradilooks-desc {
+  font-size: 12px;
+  color: #444444;
+  max-width: 420px;
+  line-height: 1.5;
+}
+
+.stradilooks-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 10px;
+}
+
+.looks-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.looks-top-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.looks-bottom-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.looks-top-row img,
+.looks-bottom-row img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+}
+
+.looks-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 5. Görünümünüzü Tamamlayın & 6. İlgini Çekebilir */
+.complete-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px 14px;
+}
+
+.may-like-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px 14px;
 }
 
-@media (max-width: 960px) {
-  .detail-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-  .info-col {
-    position: static;
-  }
-  .similar-grid {
+/* SABİT ALT BAR */
+.sticky-product-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr 0.9fr 1.2fr;
+  gap: 24px;
+  align-items: center;
+  padding: 16px 36px;
+  background: #ffffff;
+  border-top: 1px solid #e5e5e5;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.bar-product-title {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+
+.more-info-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 12px;
+  color: #333333;
+  cursor: pointer;
+}
+
+.info-price {
+  display: flex;
+  flex-direction: column;
+}
+
+.current-price {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.old-price {
+  font-size: 12px;
+  color: #888888;
+  text-decoration: line-through;
+}
+
+.bar-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  margin-bottom: 8px;
+}
+
+.color-swatches {
+  display: flex;
+  gap: 10px;
+}
+
+.swatch-btn {
+  width: 18px;
+  height: 22px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  padding: 0;
+}
+
+.swatch-btn.active {
+  outline: 1.5px solid #111111;
+  outline-offset: 2px;
+}
+
+.sizes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.sizes-header .bar-label {
+  margin-bottom: 0;
+}
+
+.measures-link {
+  border: none;
+  background: transparent;
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.sizes-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.size-chip {
+  border: none;
+  background: transparent;
+  color: #111111;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 4px 6px;
+  cursor: pointer;
+  border-bottom: 1.5px solid transparent;
+}
+
+.size-chip:hover,
+.size-chip.active {
+  border-bottom-color: #111111;
+  font-weight: 700;
+}
+
+/* Lightbox */
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 28px;
+  border: none;
+  background: transparent;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.lightbox-thumbs {
+  position: absolute;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.lb-thumb {
+  width: 56px;
+  height: 74px;
+  padding: 0;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.lb-thumb.active {
+  border-color: #111111;
+}
+
+.lb-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lightbox-main-img {
+  max-height: 90vh;
+  max-width: 75vw;
+  object-fit: contain;
+}
+
+@media (max-width: 1024px) {
+  .strip-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .details-grid,
+  .stradilooks-grid {
+    grid-template-columns: 1fr;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .sticky-product-bar {
+    grid-template-columns: 1fr 1fr;
+    padding: 12px 16px;
   }
 }
 
 @media (max-width: 640px) {
-  .product-detail-page {
-    padding: 88px 16px 56px;
-  }
-  .gallery-col {
+  .strip-gallery {
     grid-template-columns: 1fr;
+    padding: 0 12px;
   }
-  .thumbs-list {
-    flex-direction: row;
-    order: 2;
+  .section-block,
+  .stradilooks-section {
+    padding-left: 16px;
+    padding-right: 16px;
   }
-  .thumb-btn {
-    width: 64px;
+  .complete-grid,
+  .may-like-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 </style>
