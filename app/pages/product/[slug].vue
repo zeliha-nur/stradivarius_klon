@@ -175,13 +175,40 @@ const selectedSize = ref<string | null>(null)
 const selectedColorIndex = ref(0)
 const isFavorite = ref(false)
 const isMiniCartOpen = ref(false)
-const lightboxImage = ref<string | null>(null)
+const lightboxIndex = ref<number | null>(null)
+const lightboxZoom = ref(1)
+const isLbSizeOpen = ref(false)
 const galleryRef = ref<HTMLElement | null>(null)
+
+const activeLightboxImage = computed(() => {
+  if (lightboxIndex.value === null) return null
+  return product.value.gallery[lightboxIndex.value] ?? null
+})
+
+function openLightbox(idx: number) {
+  lightboxIndex.value = idx
+  lightboxZoom.value = 1
+  isLbSizeOpen.value = false
+}
+
+function closeLightbox() {
+  lightboxIndex.value = null
+  lightboxZoom.value = 1
+  isLbSizeOpen.value = false
+}
+
+function zoomInLightbox() {
+  lightboxZoom.value = Math.min(2, Number((lightboxZoom.value + 0.25).toFixed(2)))
+}
+
+function zoomOutLightbox() {
+  lightboxZoom.value = Math.max(1, Number((lightboxZoom.value - 0.25).toFixed(2)))
+}
 
 watch(slug, () => {
   selectedSize.value = null
   selectedColorIndex.value = 0
-  lightboxImage.value = null
+  closeLightbox()
   if (galleryRef.value) galleryRef.value.scrollLeft = 0
 })
 
@@ -267,18 +294,17 @@ useSeoMeta({
         </svg>
       </button>
 
+      <!-- Görseller kaysa da sağ üstte SABİT duran model boy/beden bilgisi -->
+      <span class="model-info-fixed">{{ product.modelInfo }}</span>
+
       <div ref="galleryRef" class="strip-gallery" @wheel="handleGalleryWheel">
         <div
           v-for="(img, idx) in product.gallery"
           :key="img + idx"
           class="gallery-tile"
-          @click="lightboxImage = img"
+          @click="openLightbox(idx)"
         >
           <img :src="img" :alt="`${product.title} görsel ${idx + 1}`" class="tile-img" />
-
-          <template v-if="idx === 3">
-            <span class="model-info-tag">{{ product.modelInfo }}</span>
-          </template>
         </div>
       </div>
 
@@ -584,10 +610,10 @@ useSeoMeta({
       </div>
     </div>
 
-    <!-- 3. DİĞER RENKLER -->
+    <!-- 3. DİĞER RENKLER (Tam ekran 5'li grid) -->
     <div class="section-block other-colors-section">
       <h2 class="section-heading">DİĞER RENKLER</h2>
-      <div class="other-colors-row">
+      <div class="other-colors-grid">
         <button
           v-for="(variant, idx) in product.colorVariants"
           :key="variant.name"
@@ -704,22 +730,65 @@ useSeoMeta({
       </div>
     </div>
 
-    <!-- LIGHTBOX -->
-    <div v-if="lightboxImage" class="lightbox-backdrop" @click="lightboxImage = null">
-      <button type="button" class="lightbox-close" @click="lightboxImage = null">×</button>
+    <!-- LIGHTBOX (Solda küçük görseller + ortada büyük görsel + sağ altta zoom + alt bar) -->
+    <div v-if="activeLightboxImage" class="lightbox-backdrop" @click="closeLightbox">
+      <button type="button" class="lightbox-close" aria-label="Kapat" @click.stop="closeLightbox">×</button>
+
+      <!-- Sol dikey küçük görseller -->
       <div class="lightbox-thumbs" @click.stop>
         <button
           v-for="(img, idx) in product.gallery"
           :key="img + idx"
           type="button"
           class="lb-thumb"
-          :class="{ active: lightboxImage === img }"
-          @click="lightboxImage = img"
+          :class="{ active: lightboxIndex === idx }"
+          @click="lightboxIndex = idx; lightboxZoom = 1"
         >
-          <img :src="img" alt="Önizleme" />
+          <img :src="img" :alt="`Önizleme ${idx + 1}`" />
         </button>
       </div>
-      <img :src="lightboxImage" alt="Büyük görsel" class="lightbox-main-img" @click.stop />
+
+      <!-- Ortadaki büyük görsel -->
+      <div class="lightbox-stage" @click.stop>
+        <img
+          :src="activeLightboxImage"
+          :alt="product.title"
+          class="lightbox-main-img"
+          :style="{ transform: `scale(${lightboxZoom})` }"
+        />
+      </div>
+
+      <!-- Sağ alt - / + zoom kontrolleri -->
+      <div class="lightbox-zoom-controls" @click.stop>
+        <button type="button" class="zoom-btn" aria-label="Uzaklaştır" @click="zoomOutLightbox">−</button>
+        <span class="zoom-divider" />
+        <button type="button" class="zoom-btn" aria-label="Yakınlaştır" @click="zoomInLightbox">+</button>
+      </div>
+
+      <!-- Alt sabit bar (Ürün adı + fiyat + BEDEN SEÇ) -->
+      <div class="lightbox-bottom-bar" @click.stop>
+        <div class="lb-bottom-left">
+          <span class="lb-title">{{ product.title.toUpperCase() }}</span>
+          <span class="lb-price">{{ formatPrice(product.price) }}</span>
+        </div>
+
+        <div class="lb-size-wrap">
+          <button type="button" class="lb-size-trigger" @click="isLbSizeOpen = !isLbSizeOpen">
+            BEDEN SEÇ <span>⌄</span>
+          </button>
+          <div v-if="isLbSizeOpen" class="lb-size-menu">
+            <button
+              v-for="size in product.sizes"
+              :key="size"
+              type="button"
+              class="lb-size-option"
+              @click="selectSizeAndAdd(size); closeLightbox()"
+            >
+              {{ size }}
+            </button>
+          </div>
+        </div>
+      </div>
     </div>
 
     <!-- SAĞDAN AÇILAN MİNİ SEPET -->
@@ -764,6 +833,22 @@ useSeoMeta({
   cursor: pointer;
 }
 
+/* Görseller kaysa da sağ üstte sabit kalan model boy/beden bilgisi */
+.model-info-fixed {
+  position: absolute;
+  top: 12px;
+  right: 28px;
+  z-index: 6;
+  background: rgba(255, 255, 255, 0.92);
+  color: #111111;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-align: center;
+  padding: 6px 14px;
+  pointer-events: none;
+}
+
 .strip-gallery {
   display: flex;
   gap: 8px;
@@ -784,7 +869,14 @@ useSeoMeta({
   height: 100%;
   background: #f4f4f4;
   overflow: hidden;
-  cursor: zoom-in;
+  border: 2px solid transparent;
+  box-sizing: border-box;
+  transition: border-color 0.25s ease;
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Ccircle cx='16' cy='16' r='12' fill='rgba(255,255,255,0.35)' stroke='%23111111' stroke-width='2'/%3E%3Cline x1='25' y1='25' x2='33' y2='33' stroke='%23111111' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") 16 16, zoom-in;
+}
+
+.gallery-tile:hover {
+  border-color: #111111;
 }
 
 .tile-img {
@@ -792,20 +884,11 @@ useSeoMeta({
   height: 100%;
   object-fit: cover;
   display: block;
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
-.model-info-tag {
-  position: absolute;
-  top: 12px;
-  left: 0;
-  right: 0;
-  background: rgba(255, 255, 255, 0.92);
-  color: #111111;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  text-align: center;
-  padding: 6px 8px;
+.gallery-tile:hover .tile-img {
+  transform: scale(1.045);
 }
 
 .tile-actions {
@@ -990,7 +1073,7 @@ useSeoMeta({
   color: #00a6a6;
 }
 
-/* 3. Diğer Renkler (Tam Ekran) */
+/* 3. Diğer Renkler (Tam Ekran 5 Eşit Sütun) */
 .section-block {
   padding: 56px 48px 0;
 }
@@ -1000,7 +1083,7 @@ useSeoMeta({
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 48px 48px 64px;
+  padding: 48px 40px 64px;
   box-sizing: border-box;
 }
 
@@ -1015,14 +1098,15 @@ useSeoMeta({
   margin-bottom: 36px;
 }
 
-.other-colors-row {
-  display: flex;
-  gap: 24px;
-  flex-wrap: wrap;
+.other-colors-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
 }
 
 .other-color-card {
-  width: 240px;
+  width: 100%;
   border: none;
   background: transparent;
   text-align: left;
@@ -1034,11 +1118,11 @@ useSeoMeta({
 
 .other-color-card img {
   width: 100%;
-  aspect-ratio: 3 / 3.8;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
   display: block;
   margin-bottom: 14px;
-  border-bottom: 3px solid transparent;
+  border-bottom: 2px solid transparent;
   transition: border-color 0.2s ease;
 }
 
@@ -1052,7 +1136,7 @@ useSeoMeta({
 }
 
 .other-color-card span {
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.02em;
   color: #111111;
@@ -1248,44 +1332,56 @@ useSeoMeta({
   font-weight: 700;
 }
 
-/* Lightbox */
+/* Lightbox (Son Ekran Görüntüsüne Birebir) */
 .lightbox-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 200;
+  z-index: 300;
   background: #ffffff;
   display: flex;
-  align-items: center;
-  justify-content: center;
+  flex-direction: column;
 }
 
 .lightbox-close {
-  position: absolute;
-  top: 20px;
-  right: 28px;
+  position: fixed;
+  top: 22px;
+  right: 32px;
+  z-index: 310;
   border: none;
   background: transparent;
   font-size: 32px;
+  font-weight: 300;
+  color: #111111;
   cursor: pointer;
+  line-height: 1;
 }
 
 .lightbox-thumbs {
-  position: absolute;
-  left: 24px;
-  top: 50%;
-  transform: translateY(-50%);
+  position: fixed;
+  left: 32px;
+  top: 24px;
+  bottom: 92px;
+  z-index: 305;
   display: flex;
   flex-direction: column;
   gap: 10px;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.lightbox-thumbs::-webkit-scrollbar {
+  display: none;
 }
 
 .lb-thumb {
-  width: 56px;
-  height: 74px;
+  width: 58px;
+  height: 78px;
   padding: 0;
   border: 1.5px solid transparent;
+  background: #f4f4f4;
   cursor: pointer;
   overflow: hidden;
+  flex-shrink: 0;
 }
 
 .lb-thumb.active {
@@ -1296,12 +1392,126 @@ useSeoMeta({
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
+}
+
+.lightbox-stage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 20px 120px 92px;
 }
 
 .lightbox-main-img {
-  max-height: 90vh;
-  max-width: 75vw;
+  max-height: calc(100vh - 110px);
+  max-width: 100%;
   object-fit: contain;
+  transition: transform 0.25s ease;
+  transform-origin: center center;
+}
+
+.lightbox-zoom-controls {
+  position: fixed;
+  right: 32px;
+  bottom: 100px;
+  z-index: 310;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+}
+
+.zoom-btn {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  font-weight: 300;
+  color: #111111;
+  cursor: pointer;
+}
+
+.zoom-divider {
+  width: 20px;
+  height: 1px;
+  background: #dcdcdc;
+}
+
+.lightbox-bottom-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 310;
+  height: 76px;
+  background: #ffffff;
+  border-top: 1px solid #ececec;
+  padding: 0 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lb-bottom-left {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+}
+
+.lb-title {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.lb-price {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.lb-size-wrap {
+  position: relative;
+}
+
+.lb-size-trigger {
+  border: none;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #111111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lb-size-menu {
+  position: absolute;
+  right: 0;
+  bottom: 36px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  min-width: 120px;
+}
+
+.lb-size-option {
+  border: none;
+  background: #ffffff;
+  padding: 10px 16px;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.lb-size-option:hover {
+  background: #f5f5f5;
 }
 
 /* Ortada Açılan Modallar */
@@ -1607,6 +1817,9 @@ useSeoMeta({
     padding-left: 24px;
     padding-right: 24px;
   }
+  .other-colors-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
   .sticky-product-bar {
     height: auto;
     grid-template-columns: 1fr 1fr;
@@ -1622,10 +1835,12 @@ useSeoMeta({
     padding: 0 12px;
   }
   .section-block,
+  .other-colors-section,
   .stradilooks-section {
     padding-left: 16px;
     padding-right: 16px;
   }
+  .other-colors-grid,
   .complete-grid,
   .may-like-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
