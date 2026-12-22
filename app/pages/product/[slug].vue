@@ -48,13 +48,17 @@ const mockCatalog: DetailProduct[] = [
       '/images/latest/latest-09.jpg',
       '/images/latest/latest-10.jpg',
       '/images/latest/latest-06.jpg',
-      '/images/latest/latest-01.jpg'
+      '/images/latest/latest-01.jpg',
+      '/images/latest/latest-08.jpg',
+      '/images/latest/latest-09.jpg'
     ],
-    colors: ['#1e3a5f', '#f4f4f0', '#5a6246'],
+    colors: ['#9ab4c9', '#3b2b23', '#5a7fa3', '#162238', '#222222'],
     colorVariants: [
-      { name: 'Koyu Mavi', hex: '#1e3a5f', image: '/images/latest/latest-06.jpg' },
-      { name: 'Ekru', hex: '#f4f4f0', image: '/images/latest/latest-01.jpg' },
-      { name: 'Haki', hex: '#5a6246', image: '/images/latest/latest-08.jpg' }
+      { name: 'Açık Mavi', hex: '#9ab4c9', image: '/images/latest/latest-06.jpg' },
+      { name: 'Kahverengi', hex: '#3b2b23', image: '/images/latest/latest-01.jpg' },
+      { name: 'Orta Mavi', hex: '#5a7fa3', image: '/images/latest/latest-08.jpg' },
+      { name: 'Koyu Mavi', hex: '#162238', image: '/images/latest/latest-09.jpg' },
+      { name: 'Koyu Gri', hex: '#222222', image: '/images/latest/latest-10.jpg' }
     ]
   },
   {
@@ -78,28 +82,32 @@ const mockCatalog: DetailProduct[] = [
       '/images/latest/latest-08.jpg',
       '/images/latest/latest-09.jpg',
       '/images/latest/latest-01.jpg',
-      '/images/latest/latest-06.jpg'
+      '/images/latest/latest-06.jpg',
+      '/images/latest/latest-10.jpg',
+      '/images/latest/latest-08.jpg'
     ],
-    colors: ['#5a7fa3', '#111111', '#6b705c'],
+    colors: ['#9ab4c9', '#3b2b23', '#5a7fa3', '#162238', '#222222'],
     colorVariants: [
-      { name: 'Orta Mavi', hex: '#5a7fa3', image: '/images/latest/latest-01.jpg' },
-      { name: 'Siyah', hex: '#111111', image: '/images/latest/latest-06.jpg' },
-      { name: 'Haki', hex: '#6b705c', image: '/images/latest/latest-10.jpg' }
+      { name: 'Açık Mavi', hex: '#9ab4c9', image: '/images/latest/latest-01.jpg' },
+      { name: 'Kahverengi', hex: '#3b2b23', image: '/images/latest/latest-06.jpg' },
+      { name: 'Orta Mavi', hex: '#5a7fa3', image: '/images/latest/latest-08.jpg' },
+      { name: 'Koyu Mavi', hex: '#162238', image: '/images/latest/latest-09.jpg' },
+      { name: 'Koyu Gri', hex: '#222222', image: '/images/latest/latest-10.jpg' }
     ]
   },
   {
     id: 3,
-    slug: 'ayarlanabilir-dugmeli-kisa-paca-pantolon',
-    title: 'Ayarlanabilir düğmeli klasik pantolon',
-    price: 1890,
+    slug: 'capraz-belli-baggy-jean',
+    title: 'Çapraz belli baggy jean',
+    price: 2590,
     image: '/images/latest/latest-10.jpg',
-    category: 'pantolon',
+    category: 'jean',
     code: '4512/804/250',
     modelInfo: 'MODELİN BOYU: 174 CM - MODELİN GİYDİĞİ BEDEN: S',
-    description: 'Yüksek bel, kemer köprülü ve ayarlanabilir düğme detaylı düz kesim pantolon.',
-    materialOuter: '%64 polyester, %32 viskoz, %4 elastan',
-    materialLining: '%100 polyester',
-    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+    description: 'Çapraz bel detaylı, rahat kesim baggy denim pantolon.',
+    materialOuter: '%100 pamuk',
+    materialLining: '%100 pamuk',
+    sizes: ['32', '34', '36', '38', '40'],
     gallery: [
       '/images/latest/latest-10.jpg',
       '/images/latest/latest-09.jpg',
@@ -107,11 +115,13 @@ const mockCatalog: DetailProduct[] = [
       '/images/latest/latest-01.jpg',
       '/images/latest/latest-08.jpg',
       '/images/latest/latest-10.jpg',
-      '/images/latest/latest-09.jpg'
+      '/images/latest/latest-09.jpg',
+      '/images/latest/latest-06.jpg',
+      '/images/latest/latest-01.jpg'
     ],
     colors: ['#2b2b2b', '#8c7d6b'],
     colorVariants: [
-      { name: 'Antrasit', hex: '#2b2b2b', image: '/images/latest/latest-10.jpg' },
+      { name: 'Koyu Gri', hex: '#2b2b2b', image: '/images/latest/latest-10.jpg' },
       { name: 'Taş', hex: '#8c7d6b', image: '/images/latest/latest-09.jpg' }
     ]
   },
@@ -137,7 +147,9 @@ const mockCatalog: DetailProduct[] = [
       '/images/latest/latest-10.jpg',
       '/images/latest/latest-09.jpg',
       '/images/latest/latest-08.jpg',
-      '/images/latest/latest-06.jpg'
+      '/images/latest/latest-06.jpg',
+      '/images/latest/latest-01.jpg',
+      '/images/latest/latest-10.jpg'
     ],
     colors: ['#7c9bb5', '#111111'],
     colorVariants: [
@@ -187,9 +199,10 @@ const completeLookProducts = computed(() =>
   mockCatalog.filter((p) => p.id !== product.value.id).slice(0, 4)
 )
 
-const mayLikeProducts = computed(() =>
-  mockCatalog.filter((p) => p.id !== product.value.id).slice(0, 4)
-)
+const mayLikeProducts = computed(() => [
+  ...mockCatalog,
+  ...mockCatalog.map((item) => ({ ...item, id: item.id + 100 }))
+])
 
 function selectSizeAndAdd(size: string) {
   selectedSize.value = size
@@ -246,7 +259,7 @@ useSeoMeta({
 
 <template>
   <section class="product-detail-page">
-    <!-- 1. ÜST 7 GÖRSELLİ YATAY KAYDIRMALI GALERİ (Ekranda 4 görünür) -->
+    <!-- 1. ÜST 9 GÖRSELLİ YATAY KAYDIRMALI GALERİ (Ekranda 4 görünür) -->
     <div class="gallery-outer">
       <button type="button" class="gallery-back-btn" aria-label="Geri" @click="$router.back()">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -296,7 +309,7 @@ useSeoMeta({
     <div id="details-section" class="details-grid">
       <div class="details-left">
         <h2 class="details-title">{{ product.title.toUpperCase() }}</h2>
-        <p class="details-ref">SİYAH | REF. {{ product.code }}</p>
+        <p class="details-ref">AÇIK MAVİ | REF. {{ product.code }}</p>
         <p class="details-desc">{{ product.description }}</p>
         <p v-if="product.tag" class="details-tag">{{ product.tag }}</p>
         <button type="button" class="details-link" @click="activeInfoPanel = 'store'">
@@ -329,43 +342,32 @@ useSeoMeta({
             @mouseenter="activeCareIndex = idx"
             @click="activeCareIndex = idx"
           >
-            <!-- 30°c de elde yıkama -->
             <svg v-if="item.key === 'wash'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M3 5l3 13h16l3-13" />
               <path d="M4.5 9c1.5 1.5 3 1.5 4.5 0s3-1.5 4.5 0 3 1.5 4.5 0 3-1.5 4.5 0" />
               <line x1="6" y1="21" x2="22" y2="21" />
               <text x="14" y="16" text-anchor="middle" font-size="8" font-weight="600" fill="currentColor" stroke="none">30</text>
             </svg>
-
-            <!-- Beyazlatıcı kullanılmaz -->
             <svg v-else-if="item.key === 'bleach'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <polygon points="14,3 25,20 3,20" />
               <line x1="4" y1="4" x2="24" y2="21" />
               <line x1="24" y1="4" x2="4" y2="21" />
             </svg>
-
-            <!-- 110°c derecede ütüleme -->
             <svg v-else-if="item.key === 'iron'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M6 6h14l4 13H4c0-5 4-8 10-8h7" />
               <circle cx="13" cy="15" r="1.3" fill="currentColor" stroke="none" />
             </svg>
-
-            <!-- Kuru temizleme yapılamaz -->
             <svg v-else-if="item.key === 'dry'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <circle cx="14" cy="12" r="8.5" />
               <line x1="4" y1="3" x2="24" y2="21" />
               <line x1="24" y1="3" x2="4" y2="21" />
             </svg>
-
-            <!-- Merdaneli temizleme yapılamaz -->
             <svg v-else-if="item.key === 'tumble'" width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <rect x="5" y="3" width="18" height="18" />
               <circle cx="14" cy="12" r="7.5" />
               <line x1="4" y1="3" x2="24" y2="21" />
               <line x1="24" y1="3" x2="4" y2="21" />
             </svg>
-
-            <!-- Tersinden ütüleyin -->
             <svg v-else width="26" height="24" viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M16 4l6 4-8 12-7-4L15 4z" />
               <circle cx="17.5" cy="8.5" r="1.2" fill="currentColor" stroke="none" />
@@ -398,7 +400,7 @@ useSeoMeta({
               <img :src="product.image" :alt="product.title" />
             </div>
             <p class="store-prod-title">{{ product.title }}</p>
-            <p class="store-prod-ref">SİYAH | REF. {{ product.code }}</p>
+            <p class="store-prod-ref">AÇIK MAVİ | REF. {{ product.code }}</p>
           </div>
           <div class="store-modal-right">
             <h3 class="modal-big-title">MAĞAZA STOK DURUMU</h3>
@@ -583,7 +585,7 @@ useSeoMeta({
     </div>
 
     <!-- 3. DİĞER RENKLER -->
-    <div class="section-block">
+    <div class="section-block other-colors-section">
       <h2 class="section-heading">DİĞER RENKLER</h2>
       <div class="other-colors-row">
         <button
@@ -740,7 +742,7 @@ useSeoMeta({
   font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
 }
 
-/* 1. 7 Görselli Yatay Kaydırmalı Galeri (Ekranda 4 görünür) */
+/* 1. 9 Görselli Yatay Kaydırmalı Galeri (Ekranda 4 görünür) */
 .gallery-outer {
   position: relative;
   padding: 0 28px;
@@ -988,97 +990,18 @@ useSeoMeta({
   color: #00a6a6;
 }
 
-/* Sağdan Açılan Bilgi Paneli */
-.info-drawer-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 220;
-  background: rgba(0, 0, 0, 0.35);
-  display: flex;
-  justify-content: flex-end;
-}
-
-.info-drawer-panel {
-  width: 100%;
-  max-width: 420px;
-  height: 100%;
-  background: #ffffff;
-  padding: 28px 32px;
-  overflow-y: auto;
-}
-
-.info-drawer-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding-bottom: 18px;
-  margin-bottom: 24px;
-  border-bottom: 1px solid #ececec;
-}
-
-.info-drawer-header h3 {
-  font-size: 16px;
-  font-weight: 700;
-}
-
-.info-drawer-close {
-  border: none;
-  background: transparent;
-  font-size: 28px;
-  cursor: pointer;
-  line-height: 1;
-}
-
-.drawer-lead {
-  font-size: 13px;
-  color: #444444;
-  line-height: 1.5;
-  margin-bottom: 18px;
-}
-
-.drawer-input {
-  width: 100%;
-  border: 1px solid #d4d4d4;
-  padding: 10px 12px;
-  font-size: 13px;
-  margin-bottom: 20px;
-  box-sizing: border-box;
-}
-
-.drawer-store-item {
-  display: flex;
-  justify-content: space-between;
-  padding: 14px 0;
-  border-bottom: 1px solid #f0f0f0;
-  font-size: 13px;
-}
-
-.stock-ok {
-  color: #15803d;
-  font-weight: 600;
-}
-
-.stock-low {
-  color: #b45309;
-  font-weight: 600;
-}
-
-.drawer-block {
-  margin-bottom: 20px;
-  font-size: 13px;
-  line-height: 1.55;
-  color: #333333;
-}
-
-.drawer-block strong {
-  display: block;
-  margin-bottom: 4px;
-  color: #111111;
-}
-
-/* 3. Diğer Renkler */
+/* 3. Diğer Renkler (Tam Ekran) */
 .section-block {
   padding: 56px 48px 0;
+}
+
+.other-colors-section {
+  min-height: calc(100vh - 170px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 48px 64px;
+  box-sizing: border-box;
 }
 
 .last-section {
@@ -1086,10 +1009,10 @@ useSeoMeta({
 }
 
 .section-heading {
-  font-size: 20px;
+  font-size: 32px;
   font-weight: 700;
-  letter-spacing: 0.02em;
-  margin-bottom: 24px;
+  letter-spacing: 0.01em;
+  margin-bottom: 36px;
 }
 
 .other-colors-row {
@@ -1099,30 +1022,39 @@ useSeoMeta({
 }
 
 .other-color-card {
-  width: 150px;
+  width: 240px;
   border: none;
   background: transparent;
   text-align: left;
   cursor: pointer;
   padding: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .other-color-card img {
   width: 100%;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 3 / 3.8;
   object-fit: cover;
   display: block;
-  margin-bottom: 8px;
-  border-bottom: 2px solid transparent;
+  margin-bottom: 14px;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.2s ease;
 }
 
 .other-color-card.active img {
   border-bottom-color: #111111;
 }
 
+.other-color-card:hover span {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .other-color-card span {
-  font-size: 11px;
-  font-weight: 600;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
   color: #111111;
 }
 
@@ -1198,7 +1130,7 @@ useSeoMeta({
   gap: 24px 14px;
 }
 
-/* SABİT ALT BAR (Tam görünür, hiçbir şey üstüne binmez) */
+/* SABİT ALT BAR */
 .sticky-product-bar {
   position: fixed;
   left: 0;
@@ -1372,41 +1304,6 @@ useSeoMeta({
   object-fit: contain;
 }
 
-@media (max-width: 1024px) {
-  .gallery-tile {
-    flex: 0 0 calc((100% - 8px) / 2);
-  }
-  .details-grid,
-  .stradilooks-grid {
-    grid-template-columns: 1fr;
-    padding-left: 24px;
-    padding-right: 24px;
-  }
-  .sticky-product-bar {
-    height: auto;
-    grid-template-columns: 1fr 1fr;
-    padding: 12px 16px;
-  }
-}
-
-@media (max-width: 640px) {
-  .gallery-tile {
-    flex: 0 0 100%;
-  }
-  .gallery-outer {
-    padding: 0 12px;
-  }
-  .section-block,
-  .stradilooks-section {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-  .complete-grid,
-  .may-like-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  
-}
 /* Ortada Açılan Modallar */
 .center-modal-backdrop {
   position: fixed;
@@ -1698,5 +1595,40 @@ useSeoMeta({
   margin-top: 20px;
   font-size: 12px;
   color: #222222;
+}
+
+@media (max-width: 1024px) {
+  .gallery-tile {
+    flex: 0 0 calc((100% - 8px) / 2);
+  }
+  .details-grid,
+  .stradilooks-grid {
+    grid-template-columns: 1fr;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .sticky-product-bar {
+    height: auto;
+    grid-template-columns: 1fr 1fr;
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .gallery-tile {
+    flex: 0 0 100%;
+  }
+  .gallery-outer {
+    padding: 0 12px;
+  }
+  .section-block,
+  .stradilooks-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .complete-grid,
+  .may-like-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 </style>
