@@ -3,7 +3,8 @@ import { addDoc, collection } from 'firebase/firestore'
 import { useCartStore } from '~/stores/cart'
 
 definePageMeta({
-  layout: 'cart'
+  layout: 'cart',
+  middleware: ['auth', 'cart-not-empty']
 })
 
 useSeoMeta({
