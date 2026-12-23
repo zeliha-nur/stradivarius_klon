@@ -5,6 +5,8 @@ const cartStore = useCartStore()
 const { favorites } = useUserData()
 const route = useRoute()
 const isHomePage = computed(() => route.path === '/')
+const isCategoryPage = computed(() => route.path.startsWith('/category/'))
+const isSolidHeader = computed(() => !isHomePage.value && !isCategoryPage.value)
 
 const isMenuOpen = ref(false)
 const isSearchOpen = ref(false)
@@ -181,8 +183,8 @@ async function handleDrawerSearch() {
 
 <template>
   <div class="layout-default">
-    <!-- Ana sayfada şeffaf, diğer sayfalarda beyaz zeminli üst menü -->
-    <header class="site-header" :class="{ 'is-solid': !isHomePage }">
+    <!-- Ana sayfa ve kategori sayfalarında şeffaf, diğer sayfalarda beyaz zeminli üst menü -->
+    <header class="site-header" :class="{ 'is-solid': isSolidHeader }">
       <div class="header-left">
         <button class="menu-btn" aria-label="Menü" @click="isMenuOpen = true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -529,7 +531,7 @@ async function handleDrawerSearch() {
 </template>
 
 <style scoped>
-/* Ana sayfada şeffaf, beyaz yazı ve ikonlu üst menü */
+/* Ana sayfa ve kategori sayfalarında şeffaf, beyaz yazı ve ikonlu üst menü */
 .site-header {
   position: fixed;
   top: 0;
@@ -544,7 +546,7 @@ async function handleDrawerSearch() {
   color: #ffffff;
 }
 
-/* Ana sayfa dışındaki sayfalarda beyaz zemin + siyah yazı header */
+/* Diğer sayfalarda beyaz zemin + siyah yazı header */
 .site-header.is-solid {
   background: #ffffff;
   color: #111111;
