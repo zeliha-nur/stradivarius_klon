@@ -1,11 +1,14 @@
 <script setup lang="ts">
+import type { UserAddress } from '~/composables/useUserData'
+
 const { user, authReady, logout } = useAuth()
-const { favorites, profile, saveProfile } = useUserData()
+const { favorites, profile, addresses, saveProfile, saveAddress, deleteAddress } = useUserData()
 
-const activeSection = ref<'orders' | 'data' | 'addresses' | 'payments' | 'help' | 'contact'>('data')
+const activeSection = ref<'orders' | 'data' | 'addresses' | 'payments' | 'help' | 'contact'>('addresses')
 const orderTab = ref<'online' | 'store' | 'returns'>('online')
+const addressTab = ref<'all' | 'address' | 'store' | 'pickup'>('all')
 
-// Düzenleme durumları
+// Profil düzenleme durumları
 const editingPersonal = ref(false)
 const editingPhone = ref(false)
 const formFirstName = ref('')
@@ -13,9 +16,25 @@ const formLastName = ref('')
 const formPhone = ref('')
 const saving = ref(false)
 
+// Adres ekleme / düzenleme durumları
+const showAddressForm = ref(false)
+const editingAddressId = ref<string | undefined>(undefined)
+const addrTitle = ref('')
+const addrLine = ref('')
+const addrPostal = ref('')
+const addrCity = ref('')
+const addrType = ref<'address' | 'store' | 'pickup'>('address')
+const addrIsBilling = ref(false)
+const savingAddress = ref(false)
+
 const displayNameUpper = computed(() => {
   const name = profile.value.firstName || user.value?.displayName || 'KULLANICI'
   return name.toLocaleUpperCase('tr-TR')
+})
+
+const filteredAddresses = computed(() => {
+  if (addressTab.value === 'all') return addresses.value
+  return addresses.value.filter((a) => a.type === addressTab.value)
 })
 
 function openPersonalEdit() {
@@ -49,6 +68,57 @@ async function submitPhoneEdit() {
     editingPhone.value = false
   } finally {
     saving.value = false
+  }
+}
+
+function openNewAddressForm() {
+  editingAddressId.value = undefined
+  addrTitle.value = ''
+  addrLine.value = ''
+  addrPostal.value = ''
+  addrCity.value = ''
+  addrType.value = 'address'
+  addrIsBilling.value = addresses.value.length === 0
+  showAddressForm.value = true
+}
+
+function openEditAddressForm(addr: UserAddress) {
+  editingAddressId.value = addr.id
+  addrTitle.value = addr.title
+  addrLine.value = addr.addressLine
+  addrPostal.value = addr.postalCode
+  addrCity.value = addr.city
+  addrType.value = addr.type
+  addrIsBilling.value = addr.isBilling
+  showAddressForm.value = true
+}
+
+async function submitAddressForm() {
+  if (!addrLine.value.trim() || !addrCity.value.trim()) return
+  savingAddress.value = true
+  try {
+    await saveAddress({
+      id: editingAddressId.value,
+      title: addrTitle.value.trim() || 'Adres',
+      addressLine: addrLine.value.trim(),
+      postalCode: addrPostal.value.trim(),
+      city: addrCity.value.trim(),
+      type: addrType.value,
+      isBilling: addrIsBilling.value
+    })
+    showAddressForm.value = false
+  } finally {
+    savingAddress.value = false
+  }
+}
+
+async function handleDeleteAddress(id: string) {
+  savingAddress.value = true
+  try {
+    await deleteAddress(id)
+    showAddressForm.value = false
+  } finally {
+    savingAddress.value = false
   }
 }
 
@@ -200,7 +270,6 @@ useSeoMeta({
           <h1 class="content-title">VERİLERİM</h1>
 
           <div class="data-list">
-            <!-- E-POSTA -->
             <div class="data-row is-static">
               <div class="data-row-text">
                 <span class="data-label">E-POSTA</span>
@@ -211,7 +280,6 @@ useSeoMeta({
               </svg>
             </div>
 
-            <!-- ŞİFRE -->
             <div class="data-row is-static">
               <div class="data-row-text">
                 <span class="data-label">ŞİFRE</span>
@@ -222,7 +290,6 @@ useSeoMeta({
               </svg>
             </div>
 
-            <!-- TELEFON -->
             <div class="personal-info-section">
               <button
                 v-if="!editingPhone"
@@ -260,7 +327,6 @@ useSeoMeta({
               </form>
             </div>
 
-            <!-- KİŞİSEL BİLGİLER -->
             <div class="personal-info-section">
               <div class="personal-info-head">
                 <span class="data-label">KİŞİSEL BİLGİLER</span>
@@ -325,7 +391,6 @@ useSeoMeta({
               </form>
             </div>
 
-            <!-- BÜLTEN ABONELİĞİ -->
             <button type="button" class="data-row">
               <div class="data-row-text">
                 <span class="data-label">BÜLTEN ABONELİĞİ</span>
@@ -385,13 +450,156 @@ useSeoMeta({
           </div>
         </template>
 
-        <!-- Adresler -->
+        <!-- ADRESLER (Orijinal Stradivarius tasarımı + Firestore) -->
         <template v-else-if="activeSection === 'addresses'">
           <h1 class="content-title">ADRESLER</h1>
-          <div class="empty-orders">
-            <h2 class="empty-title">KAYITLI ADRESİNİZ YOK</h2>
-            <p class="empty-desc">Hızlı teslimat için yeni bir adres ekleyebilirsin.</p>
-            <button type="button" class="pill-btn">YENİ ADRES EKLE</button>
+
+          <div class="tabs address-tabs">
+            <button
+              type="button"
+              class="tab-btn"
+              :class="{ active: addressTab === 'all' }"
+              @click="addressTab = 'all'"
+            >
+              Tümü
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              :class="{ active: addressTab === 'address' }"
+              @click="addressTab = 'address'"
+            >
+              Adres
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              :class="{ active: addressTab === 'store' }"
+              @click="addressTab = 'store'"
+            >
+              Mağazalar
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              :class="{ active: addressTab === 'pickup' }"
+              @click="addressTab = 'pickup'"
+            >
+              Teslimat noktaları
+            </button>
+          </div>
+
+          <!-- Adres Ekleme / Düzenleme Formu -->
+          <form v-if="showAddressForm" class="address-form-card" @submit.prevent="submitAddressForm">
+            <h2 class="form-card-title">
+              {{ editingAddressId ? 'ADRESİ DÜZENLE' : 'YENİ ADRES EKLE' }}
+            </h2>
+
+            <div class="address-form-grid">
+              <div>
+                <label class="sub-label">Adres Başlığı (örn. Ev, Yurt)</label>
+                <input v-model="addrTitle" type="text" placeholder="Ev / Yurt" class="form-input" />
+              </div>
+
+              <div>
+                <label class="sub-label">Tür</label>
+                <select v-model="addrType" class="form-input">
+                  <option value="address">Adres</option>
+                  <option value="store">Mağaza</option>
+                  <option value="pickup">Teslimat Noktası</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="sub-label">Açık Adres *</label>
+              <textarea
+                v-model="addrLine"
+                rows="3"
+                required
+                placeholder="Mahalle, cadde, sokak, bina ve daire no"
+                class="form-input"
+              ></textarea>
+            </div>
+
+            <div class="address-form-grid">
+              <div>
+                <label class="sub-label">Posta Kodu</label>
+                <input v-model="addrPostal" type="text" placeholder="77200" class="form-input" />
+              </div>
+              <div>
+                <label class="sub-label">Şehir *</label>
+                <input v-model="addrCity" type="text" required placeholder="Yalova" class="form-input" />
+              </div>
+            </div>
+
+            <label class="billing-checkbox">
+              <input v-model="addrIsBilling" type="checkbox" />
+              <span>Fatura adresi olarak kullan</span>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="save-btn" :disabled="savingAddress">
+                {{ savingAddress ? 'KAYDEDİLİYOR...' : 'KAYDET' }}
+              </button>
+              <button type="button" class="cancel-btn" @click="showAddressForm = false">
+                İPTAL
+              </button>
+              <button
+                v-if="editingAddressId"
+                type="button"
+                class="delete-addr-btn"
+                :disabled="savingAddress"
+                @click="handleDeleteAddress(editingAddressId)"
+              >
+                SİL
+              </button>
+            </div>
+          </form>
+
+          <!-- Adres Kartları Listesi -->
+          <div v-if="filteredAddresses.length > 0" class="address-list">
+            <div v-for="addr in filteredAddresses" :key="addr.id" class="address-card">
+              <div class="address-card-left">
+                <svg class="address-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5z" />
+                  <path d="M9 21V12h6v9" />
+                </svg>
+                <div class="address-details">
+                  <p class="address-line">{{ addr.addressLine }}</p>
+                  <p class="address-city">
+                    {{ addr.postalCode ? `${addr.postalCode} ` : '' }}{{ addr.city }}
+                  </p>
+                  <span v-if="addr.isBilling" class="billing-badge">FATURA ADRESİ</span>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="edit-icon-btn"
+                aria-label="Adresi düzenle"
+                @click="openEditAddressForm(addr)"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 20h9" />
+                  <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div v-else-if="!showAddressForm" class="empty-addresses">
+            <p class="empty-desc">Bu kategoride henüz kayıtlı adresiniz yok.</p>
+          </div>
+
+          <!-- Alt Butonlar (Orijinaldeki gibi yan yana) -->
+          <div class="address-bottom-actions">
+            <button type="button" class="pill-btn action-pill" @click="openNewAddressForm">
+              ADRES EKLE
+            </button>
+            <button type="button" class="pill-btn-outline action-pill">
+              MAĞAZA ARA
+            </button>
           </div>
         </template>
 
@@ -665,6 +873,7 @@ useSeoMeta({
   font-size: 13px;
   color: #111111;
   box-sizing: border-box;
+  font-family: inherit;
 }
 
 .form-input:focus {
@@ -704,6 +913,17 @@ useSeoMeta({
   cursor: pointer;
 }
 
+.delete-addr-btn {
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: #b91c1c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
 .delete-account-box {
   margin-top: 28px;
   max-width: 680px;
@@ -732,12 +952,16 @@ useSeoMeta({
   text-decoration: underline;
 }
 
-/* Siparişler */
+/* Sekmeler */
 .tabs {
   display: flex;
   align-items: center;
   gap: 28px;
-  margin-bottom: 72px;
+  margin-bottom: 40px;
+}
+
+.address-tabs {
+  margin-bottom: 28px;
 }
 
 .tab-btn {
@@ -754,6 +978,117 @@ useSeoMeta({
 .tab-btn.active {
   color: #111111;
   border-bottom-color: #111111;
+}
+
+/* ADRESLER Kartları ve Formu */
+.address-form-card {
+  max-width: 640px;
+  padding: 24px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.address-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.billing-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #222222;
+  cursor: pointer;
+}
+
+.address-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 640px;
+}
+
+.address-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 22px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.address-card-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.address-icon {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.address-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.address-line {
+  font-size: 13px;
+  font-weight: 700;
+  color: #111111;
+  line-height: 1.4;
+}
+
+.address-city {
+  font-size: 12px;
+  color: #555555;
+}
+
+.billing-badge {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 3px 6px;
+  background: #eeeeee;
+  color: #222222;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  width: fit-content;
+}
+
+.empty-addresses {
+  padding: 24px 0 12px;
+  max-width: 640px;
+}
+
+.address-bottom-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+  max-width: 640px;
+}
+
+.action-pill {
+  margin-top: 0 !important;
+  flex: 1;
+  max-width: 240px;
 }
 
 .empty-orders {
@@ -799,6 +1134,25 @@ useSeoMeta({
   opacity: 0.85;
 }
 
+.pill-btn-outline {
+  width: 100%;
+  max-width: 240px;
+  border: 1px solid #111111;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #111111;
+  padding: 13px 28px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.pill-btn-outline:hover {
+  background: #f5f5f5;
+}
+
 .info-box {
   padding: 20px 24px;
   background: #f5f5f5;
@@ -816,8 +1170,16 @@ useSeoMeta({
     grid-template-columns: 1fr;
     gap: 36px;
   }
-  .tabs {
-    margin-bottom: 40px;
+  .address-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .address-bottom-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .action-pill,
+  .pill-btn-outline {
+    max-width: 100%;
   }
 }
 </style>
