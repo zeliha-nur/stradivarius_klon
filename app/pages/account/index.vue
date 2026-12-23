@@ -26,6 +26,7 @@ const addrCity = ref('')
 const addrType = ref<'address' | 'store' | 'pickup'>('address')
 const addrIsBilling = ref(false)
 const savingAddress = ref(false)
+const showContactModal = ref(false)
 
 const displayNameUpper = computed(() => {
   const name = profile.value.firstName || user.value?.displayName || 'KULLANICI'
@@ -241,8 +242,8 @@ useSeoMeta({
           <button
             type="button"
             class="nav-item"
-            :class="{ active: activeSection === 'contact' }"
-            @click="activeSection = 'contact'"
+            :class="{ active: showContactModal }"
+            @click="showContactModal = true"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
               <path d="M21 12a8 8 0 0 1-8 8H7l-4 2 1.2-3.6A8 8 0 1 1 21 12z" />
@@ -785,6 +786,47 @@ useSeoMeta({
           </div>
         </template>
       </main>
+    </div>
+
+    <!-- Temas Etmek Modal -->
+    <div v-if="showContactModal" class="contact-modal-backdrop" @click.self="showContactModal = false">
+      <div class="contact-modal-card">
+        <button
+          type="button"
+          class="contact-modal-close"
+          aria-label="Kapat"
+          @click="showContactModal = false"
+        >
+          ×
+        </button>
+
+        <h2 class="contact-modal-title">HERHANGİ BİR SORUNUZ VAR MI?</h2>
+
+        <div class="contact-modal-block">
+          <button type="button" class="contact-action-link">
+            <span>CANLI SOHBET İLE İLETİŞİME GEÇ</span>
+            <span>→</span>
+          </button>
+          <p class="contact-modal-text">Bugün</p>
+          <p class="contact-modal-text">10:00 - 18:45 itibarıyla açığız</p>
+        </div>
+
+        <div class="contact-modal-divider"></div>
+
+        <div class="contact-modal-block">
+          <button type="button" class="contact-action-link">
+            <span>WHATSAPP İLE İLETİŞİME GEÇ</span>
+            <span>→</span>
+          </button>
+          <p class="contact-modal-text tel-text">Tel. 5305520147</p>
+          <p class="contact-modal-text">Bugün</p>
+          <p class="contact-modal-text">10:00 - 18:45 itibarıyla açığız</p>
+          <p class="contact-modal-note">
+            WhatsApp kullanarak Gizlilik Politikamızı okuduğunu ve anladığını
+            <a href="#" class="privacy-link">kabul etmiş olursun</a>
+          </p>
+        </div>
+      </div>
     </div>
   </section>
 </template>
@@ -1482,6 +1524,99 @@ useSeoMeta({
   font-size: 11px;
   color: #666666;
   margin-top: 2px;
+}
+
+/* TEMAS ETMEK MODAL */
+.contact-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.contact-modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 44px 36px 36px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.16);
+}
+
+.contact-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 18px;
+  border: none;
+  background: transparent;
+  font-size: 26px;
+  line-height: 1;
+  color: #111111;
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
+.contact-modal-title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #111111;
+  margin-bottom: 26px;
+}
+
+.contact-modal-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.contact-action-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-bottom: 1.5px solid transparent;
+  background: transparent;
+  padding: 0 0 2px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #111111;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.contact-action-link:hover {
+  border-bottom-color: #111111;
+}
+
+.contact-modal-text {
+  font-size: 12px;
+  color: #222222;
+  line-height: 1.4;
+}
+
+.tel-text {
+  margin-bottom: 6px;
+}
+
+.contact-modal-divider {
+  height: 1px;
+  background: #ececec;
+  margin: 22px 0;
+}
+
+.contact-modal-note {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #666666;
+  line-height: 1.5;
 }
 
 @media (max-width: 1100px) {
