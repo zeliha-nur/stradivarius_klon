@@ -2,14 +2,27 @@
 const { user, authReady, logout } = useAuth()
 const { favorites } = useUserData()
 
-const activeSection = ref<'orders' | 'data' | 'addresses' | 'payments' | 'help' | 'contact'>('orders')
+const activeSection = ref<'orders' | 'data' | 'addresses' | 'payments' | 'help' | 'contact'>('data')
 const orderTab = ref<'online' | 'store' | 'returns'>('online')
 
-const displayName = computed(() => {
-  if (user.value?.displayName) return user.value.displayName
-  const emailName = user.value?.email?.split('@')[0] ?? 'Kullanıcı'
-  return emailName.charAt(0).toUpperCase() + emailName.slice(1)
+const firstName = computed(() => {
+  if (user.value?.displayName) {
+    const parts = user.value.displayName.trim().split(' ')
+    if (parts.length > 1) return parts.slice(0, -1).join(' ')
+    return parts[0]
+  }
+  return 'Zeliha Nur'
 })
+
+const lastName = computed(() => {
+  if (user.value?.displayName) {
+    const parts = user.value.displayName.trim().split(' ')
+    if (parts.length > 1) return parts[parts.length - 1]
+  }
+  return 'inanç'
+})
+
+const displayNameUpper = computed(() => (firstName.value ?? '').toLocaleUpperCase('tr-TR'))
 
 async function handleLogout() {
   await logout()
@@ -41,9 +54,10 @@ useSeoMeta({
         <!-- Üst Karşılama Kartı -->
         <div class="welcome-card">
           <div class="welcome-overlay"></div>
-          <p class="welcome-text">
-            Merhaba, <strong>{{ displayName }}</strong>
-          </p>
+          <div class="welcome-text-group">
+            <span class="welcome-sub">Merhaba!</span>
+            <strong class="welcome-name">{{ displayNameUpper }}</strong>
+          </div>
         </div>
 
         <nav class="side-nav">
@@ -58,7 +72,7 @@ useSeoMeta({
               <path d="M3 8l9 5 9-5" />
               <path d="M12 13v8" />
             </svg>
-            <span>Sipariş ve iadeler</span>
+            <span>Satın alımlar ve iadeler</span>
           </button>
 
           <button
@@ -108,7 +122,7 @@ useSeoMeta({
               </svg>
               <span v-if="favorites.length > 0" class="fav-count-mini">{{ favorites.length }}</span>
             </span>
-            <span>Wishlist</span>
+            <span>İstek listesi</span>
           </NuxtLink>
 
           <div class="nav-divider"></div>
@@ -143,8 +157,9 @@ useSeoMeta({
 
           <button type="button" class="nav-item" @click="handleLogout">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-              <path d="M12 3v9" />
-              <path d="M6.8 6.8a8 8 0 1 0 10.4 0" />
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <polyline points="16 17 21 12 16 7" />
+              <line x1="21" y1="12" x2="9" y2="12" />
             </svg>
             <span>Oturumu kapat</span>
           </button>
@@ -153,8 +168,90 @@ useSeoMeta({
 
       <!-- Sağ İçerik Alanı -->
       <main class="account-content">
-        <!-- Sipariş ve iadeler -->
-        <template v-if="activeSection === 'orders'">
+        <!-- Verilerim (Orijinal Stradivarius tasarımı) -->
+        <template v-if="activeSection === 'data'">
+          <h1 class="content-title">VERİLERİM</h1>
+
+          <div class="data-list">
+            <!-- E-POSTA -->
+            <button type="button" class="data-row">
+              <div class="data-row-text">
+                <span class="data-label">E-POSTA</span>
+                <span class="data-value">{{ user.email }}</span>
+              </div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+
+            <!-- ŞİFRE -->
+            <button type="button" class="data-row">
+              <div class="data-row-text">
+                <span class="data-label">ŞİFRE</span>
+                <span class="data-value">****************</span>
+              </div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+
+            <!-- TELEFON -->
+            <button type="button" class="data-row">
+              <div class="data-row-text">
+                <span class="data-label">TELEFON</span>
+                <span class="data-value">+90 5383713789</span>
+              </div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+
+            <!-- KİŞİSEL BİLGİLER -->
+            <div class="personal-info-section">
+              <div class="personal-info-head">
+                <span class="data-label">KİŞİSEL BİLGİLER</span>
+                <button type="button" class="edit-icon-btn" aria-label="Düzenle">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M12 20h9" />
+                    <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z" />
+                  </svg>
+                </button>
+              </div>
+              <div class="personal-info-grid">
+                <div>
+                  <span class="sub-label">İsim</span>
+                  <p class="sub-value">{{ firstName }}</p>
+                </div>
+                <div>
+                  <span class="sub-label">Soyadları</span>
+                  <p class="sub-value">{{ lastName }}</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- BÜLTEN ABONELİĞİ -->
+            <button type="button" class="data-row">
+              <div class="data-row-text">
+                <span class="data-label">BÜLTEN ABONELİĞİ</span>
+              </div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Hesabınızı silin -->
+          <div class="delete-account-box">
+            <button type="button" class="delete-link">Hesabınızı silin</button>
+            <p class="delete-desc">
+              En STRADIVARIUS olarak gizliliğinizi çok ciddiye alıyoruz ve kişisel verilerinizin korunmasına kararlıyız. Verilerinizi nasıl koruduğumuz ve kullandığımız hakkında daha fazla bilgi edinmek için
+              <a href="#" class="privacy-link">Gizlilik Politikamızı</a> inceleyin.
+            </p>
+          </div>
+        </template>
+
+        <!-- Satın alımlar ve iadeler -->
+        <template v-else-if="activeSection === 'orders'">
           <h1 class="content-title">SİPARİŞ VE İADELER</h1>
 
           <div class="tabs">
@@ -190,15 +287,6 @@ useSeoMeta({
               Siparişini bulamıyorsan, alışverişi misafir olarak yapmış olabilirsin.
             </p>
             <button type="button" class="pill-btn">SİPARİŞİ BUL</button>
-          </div>
-        </template>
-
-        <!-- Verilerim -->
-        <template v-else-if="activeSection === 'data'">
-          <h1 class="content-title">VERİLERİM</h1>
-          <div class="info-box">
-            <p><strong>Ad Soyad:</strong> {{ displayName }}</p>
-            <p><strong>E-posta:</strong> {{ user.email }}</p>
           </div>
         </template>
 
@@ -277,26 +365,34 @@ useSeoMeta({
   background: url('/images/hesap_görsel.webp') center / cover no-repeat;
   display: flex;
   align-items: flex-end;
-  padding: 18px 20px;
+  padding: 20px;
   margin-bottom: 18px;
 }
 
 .welcome-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.72), transparent 60%);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.78), transparent 60%);
 }
 
-.welcome-text {
+.welcome-text-group {
   position: relative;
   z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
   color: #ffffff;
-  font-size: 16px;
+}
+
+.welcome-sub {
+  font-size: 15px;
   font-weight: 400;
 }
 
-.welcome-text strong {
+.welcome-name {
+  font-size: 22px;
   font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 .side-nav {
@@ -361,6 +457,113 @@ useSeoMeta({
   margin-bottom: 24px;
 }
 
+/* VERİLERİM Listesi */
+.data-list {
+  display: flex;
+  flex-direction: column;
+  max-width: 680px;
+}
+
+.data-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px 0;
+  border: none;
+  border-bottom: 1px solid #e5e5e5;
+  background: transparent;
+  color: #111111;
+  text-align: left;
+  cursor: pointer;
+}
+
+.data-row-text {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.data-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #111111;
+}
+
+.data-value {
+  font-size: 13px;
+  color: #222222;
+}
+
+.personal-info-section {
+  padding: 22px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.personal-info-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.edit-icon-btn {
+  border: none;
+  background: transparent;
+  color: #111111;
+  cursor: pointer;
+  padding: 2px;
+}
+
+.personal-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.sub-label {
+  display: block;
+  font-size: 12px;
+  color: #666666;
+  margin-bottom: 4px;
+}
+
+.sub-value {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111111;
+}
+
+.delete-account-box {
+  margin-top: 28px;
+  max-width: 680px;
+}
+
+.delete-link {
+  border: none;
+  background: transparent;
+  padding: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #111111;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.delete-desc {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #666666;
+}
+
+.privacy-link {
+  color: #111111;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Siparişler */
 .tabs {
   display: flex;
   align-items: center;
