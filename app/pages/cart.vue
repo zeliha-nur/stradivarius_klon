@@ -6,7 +6,8 @@ definePageMeta({
 })
 
 useSeoMeta({
-  title: 'Sepetim | Stradivarius'
+  title: 'Sepetim | Stradivarius',
+  description: 'Alışveriş sepetinizdeki ürünleri inceleyin, adet güncelleyin ve siparişinizi güvenle tamamlayın.'
 })
 
 const cartStore = useCartStore()
@@ -102,7 +103,7 @@ function removeItem(productId: string, size: string, color: string) {
                 <h2 class="item-title">{{ item.title }}</h2>
                 <div class="item-actions">
                   <button type="button" class="action-icon" aria-label="Favorilere taşı">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
                       <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
                     </svg>
                   </button>
@@ -112,7 +113,7 @@ function removeItem(productId: string, size: string, color: string) {
                     aria-label="Ürünü sil"
                     @click="removeItem(item.productId, item.size, item.color)"
                   >
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
                       <polyline points="3 6 5 6 21 6" />
                       <path d="M8 6V4h8v2M19 6l-1 14H6L5 6" />
                     </svg>
@@ -132,7 +133,7 @@ function removeItem(productId: string, size: string, color: string) {
                 <button
                   type="button"
                   class="qty-btn"
-                  aria-label="Azalt"
+                  aria-label="Adedi azalt"
                   @click="decreaseQty(item.productId, item.size, item.color)"
                 >
                   −
@@ -141,7 +142,7 @@ function removeItem(productId: string, size: string, color: string) {
                 <button
                   type="button"
                   class="qty-btn"
-                  aria-label="Artır"
+                  aria-label="Adedi artır"
                   @click="increaseQty(item.productId, item.size, item.color)"
                 >
                   +
@@ -188,7 +189,14 @@ function removeItem(productId: string, size: string, color: string) {
                 <strong>Tebrikler!</strong> Siparişiniz ücretsiz kargoya uygundur.
               </template>
             </p>
-            <div class="progress-track">
+            <div
+              class="progress-track"
+              role="progressbar"
+              :aria-valuenow="Math.round(shippingProgress)"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-label="Ücretsiz kargo ilerleme durumu"
+            >
               <div class="progress-fill" :style="{ width: `${shippingProgress}%` }" />
             </div>
           </div>
