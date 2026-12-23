@@ -2,6 +2,11 @@
 import { useCartStore } from '~/stores/cart'
 import type { ApiProduct } from '~/composables/useProducts'
 
+definePageMeta({
+  layout: 'account',
+  middleware: 'auth'
+})
+
 const { user, authReady } = useAuth()
 const { favorites, loading: favLoading, toggleFavorite } = useUserData()
 const { fetchProducts } = useProducts()
