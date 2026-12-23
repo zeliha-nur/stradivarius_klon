@@ -1,6 +1,11 @@
 <script setup lang="ts">
 import type { UserAddress } from '~/composables/useUserData'
 
+definePageMeta({
+  layout: 'account',
+  middleware: 'auth'
+})
+
 const { user, authReady, logout } = useAuth()
 const { favorites, profile, addresses, saveProfile, saveAddress, deleteAddress } = useUserData()
 
