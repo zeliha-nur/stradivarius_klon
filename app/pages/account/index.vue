@@ -134,7 +134,8 @@ async function handleLogout() {
 }
 
 useSeoMeta({
-  title: 'Hesabım | Stradivarius'
+  title: 'Hesabım | Stradivarius',
+  description: 'Siparişlerinizi, kişisel verilerinizi, kayıtlı adreslerinizi ve istek listenizi Stradivarius hesabınızdan yönetin.'
 })
 </script>
 
@@ -163,14 +164,14 @@ useSeoMeta({
           </div>
         </div>
 
-        <nav class="side-nav">
+        <nav class="side-nav" aria-label="Hesap menüsü">
           <button
             type="button"
             class="nav-item"
             :class="{ active: activeSection === 'orders' }"
             @click="activeSection = 'orders'"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <path d="M21 8l-9-5-9 5v8l9 5 9-5V8z" />
               <path d="M3 8l9 5 9-5" />
               <path d="M12 13v8" />
@@ -184,7 +185,7 @@ useSeoMeta({
             :class="{ active: activeSection === 'data' }"
             @click="activeSection = 'data'"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <circle cx="12" cy="8" r="4" />
               <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
             </svg>
@@ -197,7 +198,7 @@ useSeoMeta({
             :class="{ active: activeSection === 'addresses' }"
             @click="activeSection = 'addresses'"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <path d="M9 18l-6 3V6l6-3 6 3 6-3v15l-6 3-6-3z" />
               <path d="M9 3v15" />
               <path d="M15 6v15" />
@@ -211,7 +212,7 @@ useSeoMeta({
             :class="{ active: activeSection === 'payments' }"
             @click="activeSection = 'payments'"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <rect x="2" y="5" width="20" height="14" rx="2" />
               <path d="M2 10h20" />
             </svg>
@@ -220,7 +221,7 @@ useSeoMeta({
 
           <NuxtLink to="/account/favorites" class="nav-item">
             <span class="nav-heart-wrap">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
                 <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
               </svg>
               <span v-if="favorites.length > 0" class="fav-count-mini">{{ favorites.length }}</span>
@@ -236,7 +237,7 @@ useSeoMeta({
             :class="{ active: activeSection === 'help' }"
             @click="activeSection = 'help'"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <circle cx="12" cy="12" r="9" />
               <path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 2-2.5 2-2.5 4" />
               <circle cx="12" cy="17" r="0.6" fill="currentColor" />
@@ -250,7 +251,7 @@ useSeoMeta({
             :class="{ active: showContactModal }"
             @click="showContactModal = true"
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <path d="M21 12a8 8 0 0 1-8 8H7l-4 2 1.2-3.6A8 8 0 1 1 21 12z" />
             </svg>
             <span>Temas etmek</span>
@@ -259,7 +260,7 @@ useSeoMeta({
           <div class="nav-divider"></div>
 
           <button type="button" class="nav-item" @click="handleLogout">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
               <polyline points="16 17 21 12 16 7" />
               <line x1="21" y1="12" x2="9" y2="12" />
@@ -281,7 +282,7 @@ useSeoMeta({
                 <span class="data-label">E-POSTA</span>
                 <span class="data-value">{{ user.email }}</span>
               </div>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                 <polyline points="9 18 15 12 9 6" />
               </svg>
             </div>
@@ -291,7 +292,7 @@ useSeoMeta({
                 <span class="data-label">ŞİFRE</span>
                 <span class="data-value">****************</span>
               </div>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                 <polyline points="9 18 15 12 9 6" />
               </svg>
             </div>
@@ -309,7 +310,7 @@ useSeoMeta({
                     {{ profile.phone || 'Telefon numarası ekle' }}
                   </span>
                 </div>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                   <polyline points="9 18 15 12 9 6" />
                 </svg>
               </button>
@@ -320,6 +321,7 @@ useSeoMeta({
                   v-model="formPhone"
                   type="tel"
                   placeholder="+90 5xx xxx xx xx"
+                  aria-label="Telefon numarası"
                   class="form-input"
                 />
                 <div class="form-actions">
@@ -340,10 +342,10 @@ useSeoMeta({
                   v-if="!editingPersonal"
                   type="button"
                   class="edit-icon-btn"
-                  aria-label="Düzenle"
+                  aria-label="Kişisel bilgileri düzenle"
                   @click="openPersonalEdit"
                 >
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                     <path d="M12 20h9" />
                     <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z" />
                   </svg>
@@ -373,6 +375,7 @@ useSeoMeta({
                       v-model="formFirstName"
                       type="text"
                       placeholder="Adınız"
+                      aria-label="Adınız"
                       class="form-input"
                     />
                   </div>
@@ -382,6 +385,7 @@ useSeoMeta({
                       v-model="formLastName"
                       type="text"
                       placeholder="Soyadınız"
+                      aria-label="Soyadınız"
                       class="form-input"
                     />
                   </div>
@@ -401,7 +405,7 @@ useSeoMeta({
               <div class="data-row-text">
                 <span class="data-label">BÜLTEN ABONELİĞİ</span>
               </div>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                 <polyline points="9 18 15 12 9 6" />
               </svg>
             </button>
@@ -504,12 +508,12 @@ useSeoMeta({
             <div class="address-form-grid">
               <div>
                 <label class="sub-label">Adres Başlığı (örn. Ev, Yurt)</label>
-                <input v-model="addrTitle" type="text" placeholder="Ev / Yurt" class="form-input" />
+                <input v-model="addrTitle" type="text" placeholder="Ev / Yurt" aria-label="Adres başlığı" class="form-input" />
               </div>
 
               <div>
                 <label class="sub-label">Tür</label>
-                <select v-model="addrType" class="form-input">
+                <select v-model="addrType" class="form-input" aria-label="Adres türü">
                   <option value="address">Adres</option>
                   <option value="store">Mağaza</option>
                   <option value="pickup">Teslimat Noktası</option>
@@ -524,6 +528,7 @@ useSeoMeta({
                 rows="3"
                 required
                 placeholder="Mahalle, cadde, sokak, bina ve daire no"
+                aria-label="Açık adres"
                 class="form-input"
               ></textarea>
             </div>
@@ -531,11 +536,11 @@ useSeoMeta({
             <div class="address-form-grid">
               <div>
                 <label class="sub-label">Posta Kodu</label>
-                <input v-model="addrPostal" type="text" placeholder="77200" class="form-input" />
+                <input v-model="addrPostal" type="text" placeholder="77200" aria-label="Posta kodu" class="form-input" />
               </div>
               <div>
                 <label class="sub-label">Şehir *</label>
-                <input v-model="addrCity" type="text" required placeholder="Yalova" class="form-input" />
+                <input v-model="addrCity" type="text" required placeholder="Yalova" aria-label="Şehir" class="form-input" />
               </div>
             </div>
 
@@ -567,7 +572,7 @@ useSeoMeta({
           <div v-if="filteredAddresses.length > 0" class="address-list">
             <div v-for="addr in filteredAddresses" :key="addr.id" class="address-card">
               <div class="address-card-left">
-                <svg class="address-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <svg class="address-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
                   <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5z" />
                   <path d="M9 21V12h6v9" />
                 </svg>
@@ -586,7 +591,7 @@ useSeoMeta({
                 aria-label="Adresi düzenle"
                 @click="openEditAddressForm(addr)"
               >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                   <path d="M12 20h9" />
                   <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z" />
                 </svg>
@@ -633,13 +638,13 @@ useSeoMeta({
               <div class="faq-list">
                 <button type="button" class="faq-row" @click="activeSection = 'orders'">
                   <span>SİPARİŞ TAKİBİ</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                     <polyline points="9 18 15 12 9 6" />
                   </svg>
                 </button>
                 <button type="button" class="faq-row">
                   <span>GERİ ÖDEMEYİ NE ZAMAN VE NASIL ALACAĞIM?</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                     <polyline points="9 18 15 12 9 6" />
                   </svg>
                 </button>
@@ -651,7 +656,7 @@ useSeoMeta({
               <h2 class="help-section-title">TÜM YARDIM KONULARI</h2>
               <div class="help-topics-grid">
                 <div class="topic-card">
-                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                     <path d="M6 8h12l-1 12H7L6 8z" />
                     <path d="M9 8V6a3 3 0 0 1 6 0v2" />
                   </svg>
@@ -665,7 +670,7 @@ useSeoMeta({
                 </div>
 
                 <div class="topic-card">
-                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                     <rect x="2" y="7" width="13" height="9" />
                     <path d="M15 10h4l3 3v3h-7v-6z" />
                     <circle cx="7" cy="18" r="2" />
@@ -679,7 +684,7 @@ useSeoMeta({
                 </div>
 
                 <div class="topic-card">
-                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                     <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
                     <path d="M3 3v5h5" />
                   </svg>
@@ -693,7 +698,7 @@ useSeoMeta({
                 </div>
 
                 <div class="topic-card">
-                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                     <rect x="2" y="5" width="20" height="14" rx="2" />
                     <path d="M16 12h4" />
                   </svg>
@@ -707,7 +712,7 @@ useSeoMeta({
                 </div>
 
                 <div class="topic-card">
-                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                     <rect x="3" y="8" width="18" height="4" />
                     <path d="M5 12v8h14v-8" />
                     <path d="M12 8v12" />
@@ -723,7 +728,7 @@ useSeoMeta({
                 </div>
 
                 <div class="topic-card">
-                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                     <path d="M12 2v20" />
                     <path d="M12 5c4 0 5 3 5 5 0 3-5 4-5 7" />
                     <circle cx="12" cy="14" r="3" />
@@ -738,7 +743,7 @@ useSeoMeta({
                 </div>
 
                 <div class="topic-card">
-                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                     <circle cx="12" cy="8" r="4" />
                     <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
                   </svg>
@@ -760,7 +765,7 @@ useSeoMeta({
                 <div class="contact-col">
                   <button type="button" class="contact-link-btn">
                     <span>CANLI SOHBET İLE İLETİŞİME GEÇ</span>
-                    <span>→</span>
+                    <span aria-hidden="true">→</span>
                   </button>
                   <p class="contact-hours">Bugün şu saatler arasında hizmetinizdeyiz: 10:00 - 18:45</p>
                 </div>
@@ -768,7 +773,7 @@ useSeoMeta({
                 <div class="contact-col">
                   <button type="button" class="contact-link-btn">
                     <span>WHATSAPP İLE İLETİŞİME GEÇ</span>
-                    <span>→</span>
+                    <span aria-hidden="true">→</span>
                   </button>
                   <p class="contact-hours">Tel. 5305520147</p>
                   <p class="contact-hours">Bugün şu saatler arasında hizmetinizdeyiz: 10:00 - 18:45</p>
@@ -795,7 +800,7 @@ useSeoMeta({
 
     <!-- Temas Etmek Modal -->
     <div v-if="showContactModal" class="contact-modal-backdrop" @click.self="showContactModal = false">
-      <div class="contact-modal-card">
+      <div class="contact-modal-card" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
         <button
           type="button"
           class="contact-modal-close"
@@ -805,12 +810,12 @@ useSeoMeta({
           ×
         </button>
 
-        <h2 class="contact-modal-title">HERHANGİ BİR SORUNUZ VAR MI?</h2>
+        <h2 id="contact-modal-title" class="contact-modal-title">HERHANGİ BİR SORUNUZ VAR MI?</h2>
 
         <div class="contact-modal-block">
           <button type="button" class="contact-action-link">
             <span>CANLI SOHBET İLE İLETİŞİME GEÇ</span>
-            <span>→</span>
+            <span aria-hidden="true">→</span>
           </button>
           <p class="contact-modal-text">Bugün</p>
           <p class="contact-modal-text">10:00 - 18:45 itibarıyla açığız</p>
@@ -821,7 +826,7 @@ useSeoMeta({
         <div class="contact-modal-block">
           <button type="button" class="contact-action-link">
             <span>WHATSAPP İLE İLETİŞİME GEÇ</span>
-            <span>→</span>
+            <span aria-hidden="true">→</span>
           </button>
           <p class="contact-modal-text tel-text">Tel. 5305520147</p>
           <p class="contact-modal-text">Bugün</p>
