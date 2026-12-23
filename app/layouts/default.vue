@@ -95,8 +95,8 @@ const cartStore = useCartStore()
 }
 
 .menu-btn {
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
   border: 1px solid #111111;
   background: transparent;
   color: #111111;
@@ -110,38 +110,39 @@ const cartStore = useCartStore()
 .header-logo {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 22px;
+  font-size: 28px;
   letter-spacing: 0.08em;
   color: #111111;
   text-decoration: none;
 }
 
 .header-emblem {
-  width: 18px;
-  height: 28px;
-}
-
-.header-right {
-  display: flex;
-  align-items: center;
-  gap: 16px;
+  width: 24px;
+  height: 36px;
+  color: #111111;
 }
 
 .search-box {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  padding: 7px 14px;
+  gap: 28px;
+  padding: 9px 16px;
   background: #f4f4f4;
   border: none;
-  font-size: 12px;
+  font-size: 13px;
   color: #111111;
-  min-width: 185px;
+  min-width: 220px;
   cursor: pointer;
   text-decoration: none;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
 .icon-btn {
@@ -169,7 +170,7 @@ const cartStore = useCartStore()
 
 .account-main {
   width: 100%;
-  padding-top: 72px;
+  padding-top: 76px;
 }
 
 @media (max-width: 768px) {
