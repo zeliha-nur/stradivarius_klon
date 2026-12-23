@@ -77,7 +77,8 @@ function formatPrice(val: number): string {
 }
 
 useSeoMeta({
-  title: 'Favorileriniz | Stradivarius'
+  title: 'Favorileriniz | Stradivarius',
+  description: 'Favori Stradivarius ürünlerinizi görüntüleyin, model veya ürün görünümünde inceleyin ve hızlıca sepete ekleyin.'
 })
 </script>
 
@@ -97,11 +98,12 @@ useSeoMeta({
         </p>
       </div>
 
-      <div class="view-toggle">
+      <div class="view-toggle" role="group" aria-label="Görünüm modu">
         <button
           type="button"
           class="toggle-btn"
           :class="{ active: viewMode === 'model' }"
+          :aria-pressed="viewMode === 'model'"
           @click="viewMode = 'model'"
         >
           MODEL
@@ -110,6 +112,7 @@ useSeoMeta({
           type="button"
           class="toggle-btn"
           :class="{ active: viewMode === 'product' }"
+          :aria-pressed="viewMode === 'product'"
           @click="viewMode = 'product'"
         >
           ÜRÜN
@@ -154,7 +157,7 @@ useSeoMeta({
             aria-label="Favorilerden çıkar"
             @click="toggleFavorite(item.id)"
           >
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#111111" stroke="#111111" stroke-width="1.5">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#111111" stroke="#111111" stroke-width="1.5" aria-hidden="true">
               <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
             </svg>
           </button>
@@ -168,7 +171,7 @@ useSeoMeta({
               aria-label="Sepete ekle"
               @click="handleAddToCart(item)"
             >
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                 <path d="M6 7h12l1 13H5L6 7z" />
                 <path d="M9 7a3 3 0 0 1 6 0" />
               </svg>
@@ -189,7 +192,7 @@ useSeoMeta({
               class="add-to-cart-btn"
               @click="handleAddToCart(item)"
             >
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                 <path d="M6 7h12l1 13H5L6 7z" />
                 <path d="M9 7a3 3 0 0 1 6 0" />
               </svg>
