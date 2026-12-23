@@ -17,6 +17,16 @@ export interface UserProfile {
   phone: string
 }
 
+export interface UserAddress {
+  id: string
+  title: string
+  addressLine: string
+  postalCode: string
+  city: string
+  type: 'address' | 'store' | 'pickup'
+  isBilling: boolean
+}
+
 export const useUserData = () => {
   const { $firebaseDb } = useNuxtApp()
   const { user } = useAuth()
@@ -28,6 +38,7 @@ export const useUserData = () => {
     lastName: '',
     phone: ''
   }))
+  const addresses = useState<UserAddress[]>('user-addresses', () => [])
   const loading = useState<boolean>('user-data-loading', () => false)
   const initializedForUid = useState<string | null>('user-data-uid', () => null)
 
@@ -36,7 +47,7 @@ export const useUserData = () => {
     return doc($firebaseDb, 'users', user.value.uid)
   }
 
-  // Firestore'dan kullanıcının sepet, favori ve profil bilgilerini yükle
+  // Firestore'dan kullanıcının sepet, favori, profil ve adres bilgilerini yükle
   async function loadUserData() {
     const docRef = getUserDocRef()
     if (!docRef) return
@@ -48,6 +59,7 @@ export const useUserData = () => {
         const data = snap.data()
         cart.value = Array.isArray(data.cart) ? data.cart : []
         favorites.value = Array.isArray(data.favorites) ? data.favorites : []
+        addresses.value = Array.isArray(data.addresses) ? data.addresses : []
         profile.value = {
           firstName: data.profile?.firstName ?? '',
           lastName: data.profile?.lastName ?? '',
@@ -56,6 +68,7 @@ export const useUserData = () => {
       } else {
         cart.value = []
         favorites.value = []
+        addresses.value = []
         profile.value = { firstName: '', lastName: '', phone: '' }
       }
       initializedForUid.value = user.value?.uid ?? null
@@ -66,7 +79,7 @@ export const useUserData = () => {
     }
   }
 
-  // Sadece profil bilgilerini Firestore'a kaydet (sepet ve favorileri ezmez)
+  // Profil kaydet
   async function saveProfile(newProfile: Partial<UserProfile>) {
     const docRef = getUserDocRef()
     if (!docRef) return
@@ -88,7 +101,57 @@ export const useUserData = () => {
     )
   }
 
-  // Sadece sepeti Firestore'a kaydet (favorileri ezmez)
+  // Adres listesini Firestore'a kaydet
+  async function saveAddressesToDb() {
+    const docRef = getUserDocRef()
+    if (!docRef) return
+
+    await setDoc(
+      docRef,
+      {
+        addresses: addresses.value,
+        updatedAt: new Date().toISOString()
+      },
+      { merge: true }
+    )
+  }
+
+  // Yeni adres ekle veya mevcut adresi güncelle
+  async function saveAddress(addr: Omit<UserAddress, 'id'> & { id?: string }) {
+    const existingIdx = addr.id
+      ? addresses.value.findIndex((a) => a.id === addr.id)
+      : -1
+
+    let nextAddresses = [...addresses.value]
+
+    // Eğer yeni kayıt fatura adresi ise diğerlerinin fatura işaretini kaldır
+    if (addr.isBilling) {
+      nextAddresses = nextAddresses.map((a) => ({ ...a, isBilling: false }))
+    }
+
+    if (existingIdx > -1) {
+      nextAddresses[existingIdx] = {
+        ...addr,
+        id: addr.id!
+      }
+    } else {
+      nextAddresses.push({
+        ...addr,
+        id: `addr_${Date.now()}`
+      })
+    }
+
+    addresses.value = nextAddresses
+    await saveAddressesToDb()
+  }
+
+  // Adres sil
+  async function deleteAddress(id: string) {
+    addresses.value = addresses.value.filter((a) => a.id !== id)
+    await saveAddressesToDb()
+  }
+
+  // Sepet kaydet
   async function saveCart() {
     const docRef = getUserDocRef()
     if (!docRef) return
@@ -103,7 +166,7 @@ export const useUserData = () => {
     )
   }
 
-  // Sadece favorileri Firestore'a kaydet (sepeti ezmez)
+  // Favori kaydet
   async function saveFavorites() {
     const docRef = getUserDocRef()
     if (!docRef) return
@@ -118,7 +181,6 @@ export const useUserData = () => {
     )
   }
 
-  // Sepete ekle
   async function addToCart(item: CartItem) {
     const existing = cart.value.find(
       (i) => i.id === item.id && i.size === item.size && i.color === item.color
@@ -131,7 +193,6 @@ export const useUserData = () => {
     await saveCart()
   }
 
-  // Sepetten çıkar
   async function removeFromCart(id: string | number, size?: string, color?: string) {
     cart.value = cart.value.filter(
       (i) => !(i.id === id && i.size === size && i.color === color)
@@ -139,7 +200,6 @@ export const useUserData = () => {
     await saveCart()
   }
 
-  // Favori ekle / çıkar
   async function toggleFavorite(productId: string | number) {
     const idStr = String(productId)
     const exists = favorites.value.some((id) => String(id) === idStr)
@@ -168,7 +228,6 @@ export const useUserData = () => {
     cart.value.reduce((sum, item) => sum + item.price * item.quantity, 0)
   )
 
-  // Kullanıcı giriş yaptığında verileri sadece BİR KEZ çek, çıkışta temizle
   if (import.meta.client) {
     watch(
       () => user.value?.uid,
@@ -179,6 +238,7 @@ export const useUserData = () => {
           initializedForUid.value = null
           cart.value = []
           favorites.value = []
+          addresses.value = []
           profile.value = { firstName: '', lastName: '', phone: '' }
         }
       },
@@ -190,11 +250,14 @@ export const useUserData = () => {
     cart,
     favorites,
     profile,
+    addresses,
     loading,
     cartCount,
     cartTotal,
     loadUserData,
     saveProfile,
+    saveAddress,
+    deleteAddress,
     addToCart,
     removeFromCart,
     toggleFavorite,
