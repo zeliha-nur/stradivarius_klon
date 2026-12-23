@@ -2,7 +2,7 @@
 import type { UserAddress } from '~/composables/useUserData'
 
 definePageMeta({
-  layout: 'account',
+  layout: 'default',
   middleware: 'auth'
 })
 
