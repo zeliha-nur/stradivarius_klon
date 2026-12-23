@@ -54,8 +54,8 @@ async function handleContinue() {
       await login(trimmed, password.value)
     }
     await navigateTo(redirectPath.value)
-  } catch (err: any) {
-    const codeErr = err?.code || ''
+  } catch (err: unknown) {
+    const codeErr = err && typeof err === 'object' && 'code' in err ? String((err as { code?: unknown }).code) : ''
     if (codeErr === 'auth/user-not-found' || codeErr === 'auth/invalid-credential') {
       emailError.value = 'E-posta veya şifre hatalı. Yeni hesap açmak için aşağıdan "Hesap Oluştur"a geçebilirsin.'
     } else if (codeErr === 'auth/email-already-in-use') {
