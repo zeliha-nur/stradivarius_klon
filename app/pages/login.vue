@@ -5,7 +5,8 @@ definePageMeta({
 })
 
 useSeoMeta({
-  title: 'Oturum Açın veya Kaydolun | Stradivarius'
+  title: 'Oturum Açın veya Kaydolun | Stradivarius',
+  description: 'Stradivarius hesabınıza giriş yapın veya yeni hesap oluşturarak siparişlerinizi ve favorilerinizi kolayca yönetin.'
 })
 
 const route = useRoute()
@@ -114,6 +115,7 @@ onUnmounted(() => {
             v-model="email"
             type="email"
             placeholder="E-posta*"
+            aria-label="E-posta adresi"
             class="underline-input"
             autocomplete="email"
           />
@@ -124,15 +126,16 @@ onUnmounted(() => {
             v-model="password"
             type="password"
             placeholder="Şifre* (en az 6 karakter)"
+            aria-label="Şifre"
             class="underline-input"
             autocomplete="current-password"
           />
-          <p v-if="emailError" class="field-error">{{ emailError }}</p>
+          <p v-if="emailError" class="field-error" role="alert">{{ emailError }}</p>
         </div>
 
         <button type="submit" class="btn-primary-arrow" :disabled="loading">
           <span>{{ loading ? 'İŞLENİYOR...' : isRegisterMode ? 'KAYIT OL' : 'DEVAM ET' }}</span>
-          <span>→</span>
+          <span aria-hidden="true">→</span>
         </button>
 
         <button
@@ -156,16 +159,16 @@ onUnmounted(() => {
         </p>
 
         <div class="social-buttons">
-          <button type="button" class="social-item" @click="continueAsGuest">
-            <span class="social-icon">▦</span>
+          <button type="button" class="social-item" aria-label="QR ile giriş yap" @click="continueAsGuest">
+            <span class="social-icon" aria-hidden="true">▦</span>
             <span>QR</span>
           </button>
-          <button type="button" class="social-item" @click="continueAsGuest">
-            <span class="social-icon google-g">G</span>
+          <button type="button" class="social-item" aria-label="Google ile giriş yap" @click="continueAsGuest">
+            <span class="social-icon google-g" aria-hidden="true">G</span>
             <span>Google</span>
           </button>
-          <button type="button" class="social-item" @click="continueAsGuest">
-            <span class="social-icon"></span>
+          <button type="button" class="social-item" aria-label="Apple ile giriş yap" @click="continueAsGuest">
+            <span class="social-icon" aria-hidden="true"></span>
             <span>Apple</span>
           </button>
         </div>
@@ -188,6 +191,7 @@ onUnmounted(() => {
           v-model="code[idx]"
           type="text"
           maxlength="1"
+          :aria-label="`Doğrulama kodu ${idx + 1}. hane`"
           class="otp-input"
           @input="(e) => onCodeInput(idx, e)"
         />
