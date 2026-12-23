@@ -3,7 +3,7 @@ import { useCartStore } from '~/stores/cart'
 import type { ApiProduct } from '~/composables/useProducts'
 
 definePageMeta({
-  layout: 'account',
+  layout: 'default',
   middleware: 'auth'
 })
 
@@ -15,6 +15,7 @@ const cartStore = useCartStore()
 const allProducts = ref<ApiProduct[]>([])
 const productsLoading = ref(true)
 const viewMode = ref<'model' | 'product'>('model')
+const showBoardsBanner = ref(true)
 const isMiniCartOpen = ref(false)
 const lastAdded = ref<{ image: string; title: string }>({ image: '', title: '' })
 
@@ -47,7 +48,6 @@ function getDisplayImage(item: ApiProduct): string {
   return item.image || item.gallery?.[1] || item.gallery?.[0] || ''
 }
 
-// Orijinal sitedeki asimetrik (uzun / kısa) masonry boyları için
 function getCardSizeClass(idx: number): string {
   const pattern = ['is-tall', 'is-short', 'is-tall', 'is-short', 'is-short', 'is-tall', 'is-short', 'is-tall']
   return pattern[idx % pattern.length] ?? 'is-tall'
@@ -84,9 +84,25 @@ useSeoMeta({
 
 <template>
   <section class="favorites-page">
-    <!-- Üst "+ YENİ PANO" çubuğu -->
-    <div class="top-board-bar">
-      <button type="button" class="new-board-btn">+ YENİ PANO</button>
+    <!-- Üst PANOLARINIZ YENİ Bandı -->
+    <div v-if="showBoardsBanner" class="boards-banner">
+      <button
+        type="button"
+        class="banner-close"
+        aria-label="Kapat"
+        @click="showBoardsBanner = false"
+      >
+        ×
+      </button>
+
+      <div class="boards-inner">
+        <div class="boards-title-row">
+          <h2 class="boards-title">PANOLARINIZ</h2>
+          <span class="new-badge">YENİ</span>
+        </div>
+        <p class="boards-desc">Bayıldığın ürünleri kaydet ve panolarda düzenle</p>
+        <button type="button" class="new-board-btn">+ YENİ PANO</button>
+      </div>
     </div>
 
     <!-- Başlık + MODEL / ÜRÜN geçişi -->
@@ -217,15 +233,66 @@ useSeoMeta({
 <style scoped>
 .favorites-page {
   min-height: 80vh;
-  padding: 84px 0 80px;
+  padding: 72px 0 80px;
   background: #ffffff;
   color: #111111;
   font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
 }
 
-.top-board-bar {
-  padding: 16px 40px 24px;
-  border-bottom: 1px solid #f0f0f0;
+/* Panolarınız YENİ Bandı */
+.boards-banner {
+  position: relative;
+  background: #f5f5f5;
+  padding: 28px 64px 30px;
+}
+
+.banner-close {
+  position: absolute;
+  top: 18px;
+  right: 48px;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  line-height: 1;
+  color: #111111;
+  cursor: pointer;
+}
+
+.boards-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.boards-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.boards-title {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+
+.new-badge {
+  background: #a5d8ff;
+  color: #111111;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 5px;
+  letter-spacing: 0.04em;
+}
+
+.boards-desc {
+  font-size: 13px;
+  color: #222222;
+  margin: 0 0 6px;
 }
 
 .new-board-btn {
@@ -233,8 +300,8 @@ useSeoMeta({
   color: #ffffff;
   border: none;
   border-radius: 999px;
-  padding: 8px 16px;
-  font-size: 11px;
+  padding: 9px 18px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.04em;
   cursor: pointer;
@@ -244,19 +311,22 @@ useSeoMeta({
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  padding: 28px 40px 18px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 36px 64px 18px;
 }
 
 .favorites-title {
-  font-size: 20px;
-  font-weight: 600;
+  font-size: 18px;
+  font-weight: 700;
   letter-spacing: 0.02em;
+  margin: 0;
 }
 
 .favorites-count {
   font-size: 11px;
   font-weight: 600;
-  color: #555555;
+  color: #111111;
   margin-top: 10px;
   letter-spacing: 0.03em;
 }
@@ -305,9 +375,11 @@ useSeoMeta({
 
 /* Masonry (Pinterest tarzı) 4 Sütun */
 .favorites-masonry {
+  max-width: 1440px;
+  margin: 0 auto;
   column-count: 4;
   column-gap: 4px;
-  padding: 0 40px;
+  padding: 0 64px;
 }
 
 .fav-card {
@@ -471,7 +543,7 @@ useSeoMeta({
     column-count: 2;
     padding: 0 16px;
   }
-  .top-board-bar,
+  .boards-banner,
   .favorites-header {
     padding-left: 16px;
     padding-right: 16px;
