@@ -1,75 +1,24 @@
-# Nuxt Minimal Starter
+# Stradivarius E-Ticaret Klonu (Nuxt 3 + Firebase)
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Web Programlama dersi dönem projesi kapsamında geliştirilmiş, Nuxt 3 (Vue 3, TypeScript, Pinia) ve Firebase Firestore tabanlı modern e-ticaret arayüzü klonu.
 
-## Setup
+## Özellikler
 
-Make sure to install dependencies:
+- **Firebase Auth & Firestore Entegrasyonu:** Kullanıcı giriş/kayıt işlemleri ve 5 ayrı kök koleksiyon (`users`, `orders`, `addresses`, `favorites`, `carts`).
+- **4 Layout Yapısı:** `default`, `auth`, `cart`, `account`.
+- **3 Route Middleware:**
+  - `auth`: Giriş gerektiren hesap ve ödeme sayfalarını korur.
+  - `guest`: Giriş yapmış kullanıcıyı `/login` sayfasından `/account` sayfasına yönlendirir.
+  - `cart-not-empty`: Sepet boşken `/checkout` sayfasına erişimi engeller.
+- **Hibrit Render Stratejisi (`routeRules`):**
+  - **SSR:** `/`, `/category/**`, `/product/**`, `/search`, `/brand/**`, `/campaigns`
+  - **SSG (Prerender):** `/about`, `/faq`, `/contact`, `/privacy`, `/returns`, `/terms`
+  - **CSR:** `/cart`, `/checkout`, `/account/**`
+- **Özel Hata Sayfası:** `app/error.vue` (404 ve genel hata yönetimi).
+- **Durum Yönetimi:** Pinia (`stores/cart.ts`) ve `useState` tabanlı composable'lar (`useAuth`, `useUserData`, `useProducts`).
 
-```bash
-# npm
-npm install
+## Kurulum ve Çalıştırma
 
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+1. Bağımlılıkları yükleyin:
+   ```bash
+   npm install
