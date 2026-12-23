@@ -9,7 +9,7 @@ definePageMeta({
 const { user, authReady, logout } = useAuth()
 const { favorites, profile, addresses, saveProfile, saveAddress, deleteAddress } = useUserData()
 
-const activeSection = ref<'orders' | 'data' | 'addresses' | 'payments' | 'help' | 'contact'>('help')
+const activeSection = ref<'orders' | 'data' | 'addresses' | 'payments' | 'help' | 'contact'>('orders')
 const orderTab = ref<'online' | 'store' | 'returns'>('online')
 const addressTab = ref<'all' | 'address' | 'store' | 'pickup'>('all')
 
