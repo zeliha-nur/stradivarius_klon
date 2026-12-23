@@ -11,12 +11,23 @@ export interface CartItem {
   quantity: number
 }
 
+export interface UserProfile {
+  firstName: string
+  lastName: string
+  phone: string
+}
+
 export const useUserData = () => {
   const { $firebaseDb } = useNuxtApp()
   const { user } = useAuth()
 
   const cart = useState<CartItem[]>('user-cart', () => [])
   const favorites = useState<Array<string | number>>('user-favorites', () => [])
+  const profile = useState<UserProfile>('user-profile', () => ({
+    firstName: '',
+    lastName: '',
+    phone: ''
+  }))
   const loading = useState<boolean>('user-data-loading', () => false)
   const initializedForUid = useState<string | null>('user-data-uid', () => null)
 
@@ -25,7 +36,7 @@ export const useUserData = () => {
     return doc($firebaseDb, 'users', user.value.uid)
   }
 
-  // Firestore'dan kullanıcının sepet ve favorilerini yükle
+  // Firestore'dan kullanıcının sepet, favori ve profil bilgilerini yükle
   async function loadUserData() {
     const docRef = getUserDocRef()
     if (!docRef) return
@@ -37,9 +48,15 @@ export const useUserData = () => {
         const data = snap.data()
         cart.value = Array.isArray(data.cart) ? data.cart : []
         favorites.value = Array.isArray(data.favorites) ? data.favorites : []
+        profile.value = {
+          firstName: data.profile?.firstName ?? '',
+          lastName: data.profile?.lastName ?? '',
+          phone: data.profile?.phone ?? ''
+        }
       } else {
         cart.value = []
         favorites.value = []
+        profile.value = { firstName: '', lastName: '', phone: '' }
       }
       initializedForUid.value = user.value?.uid ?? null
     } catch (err) {
@@ -47,6 +64,28 @@ export const useUserData = () => {
     } finally {
       loading.value = false
     }
+  }
+
+  // Sadece profil bilgilerini Firestore'a kaydet (sepet ve favorileri ezmez)
+  async function saveProfile(newProfile: Partial<UserProfile>) {
+    const docRef = getUserDocRef()
+    if (!docRef) return
+
+    const updated: UserProfile = {
+      firstName: (newProfile.firstName ?? profile.value.firstName).trim(),
+      lastName: (newProfile.lastName ?? profile.value.lastName).trim(),
+      phone: (newProfile.phone ?? profile.value.phone).trim()
+    }
+
+    profile.value = updated
+    await setDoc(
+      docRef,
+      {
+        profile: updated,
+        updatedAt: new Date().toISOString()
+      },
+      { merge: true }
+    )
   }
 
   // Sadece sepeti Firestore'a kaydet (favorileri ezmez)
@@ -140,6 +179,7 @@ export const useUserData = () => {
           initializedForUid.value = null
           cart.value = []
           favorites.value = []
+          profile.value = { firstName: '', lastName: '', phone: '' }
         }
       },
       { immediate: true }
@@ -149,10 +189,12 @@ export const useUserData = () => {
   return {
     cart,
     favorites,
+    profile,
     loading,
     cartCount,
     cartTotal,
     loadUserData,
+    saveProfile,
     addToCart,
     removeFromCart,
     toggleFavorite,
