@@ -8,7 +8,8 @@ definePageMeta({
 })
 
 useSeoMeta({
-  title: 'Ödeme | Stradivarius'
+  title: 'Ödeme | Stradivarius',
+  description: 'Teslimat adresi, kargo seçeneği ve ödeme yönteminizi belirleyerek Stradivarius siparişinizi güvenle tamamlayın.'
 })
 
 const cartStore = useCartStore()
@@ -147,8 +148,13 @@ async function confirmPayment() {
           <h1 class="stage-title">NEREYE TESLİM EDİLMESİNİ İSTERSİNİZ?</h1>
 
           <div class="map-search-box">
-            <span>⌕</span>
-            <input v-model="searchCity" type="text" placeholder="Adres veya posta kodu girin" />
+            <span aria-hidden="true">⌕</span>
+            <input
+              v-model="searchCity"
+              type="text"
+              placeholder="Adres veya posta kodu girin"
+              aria-label="Adres veya posta kodu ara"
+            />
           </div>
 
           <p class="group-label">EVE TESLİMAT</p>
@@ -177,22 +183,46 @@ async function confirmPayment() {
           </div>
 
           <form class="address-form" @submit.prevent="submitAddress">
-            <input v-model="addressForm.street" type="text" placeholder="Sokak adı ve numarası*" class="line-input full" />
+            <input
+              v-model="addressForm.street"
+              type="text"
+              placeholder="Sokak adı ve numarası*"
+              aria-label="Sokak adı ve numarası"
+              class="line-input full"
+            />
             <div class="two-col">
-              <input v-model="addressForm.detail" type="text" placeholder="Zemin, kapı veya diğer" class="line-input" />
-              <input v-model="addressForm.postalCode" type="text" placeholder="Posta kodu*" class="line-input" />
+              <input
+                v-model="addressForm.detail"
+                type="text"
+                placeholder="Zemin, kapı veya diğer"
+                aria-label="Daire veya kapı detayı"
+                class="line-input"
+              />
+              <input
+                v-model="addressForm.postalCode"
+                type="text"
+                placeholder="Posta kodu*"
+                aria-label="Posta kodu"
+                class="line-input"
+              />
             </div>
             <div class="two-col">
-              <select v-model="addressForm.city" class="line-input">
+              <select v-model="addressForm.city" class="line-input" aria-label="Şehir seçin">
                 <option value="Yalova">Yalova</option>
                 <option value="Aydın">Aydın</option>
                 <option value="İstanbul">İstanbul</option>
                 <option value="Ankara">Ankara</option>
                 <option value="İzmir">İzmir</option>
               </select>
-              <input v-model="addressForm.district" type="text" placeholder="Bölge / İlçe*" class="line-input" />
+              <input
+                v-model="addressForm.district"
+                type="text"
+                placeholder="Bölge / İlçe*"
+                aria-label="Bölge veya ilçe"
+                class="line-input"
+              />
             </div>
-            <p v-if="addressError" class="err-text">{{ addressError }}</p>
+            <p v-if="addressError" class="err-text" role="alert">{{ addressError }}</p>
             <p class="req-note">* Zorunlu alanlar</p>
             <button type="submit" class="black-btn">BURAYA GÖNDER</button>
           </form>
@@ -268,6 +298,7 @@ async function confirmPayment() {
             type="button"
             class="pay-card"
             :class="{ active: selectedPayment === m.id }"
+            :aria-pressed="selectedPayment === m.id"
             @click="selectedPayment = m.id; paymentError = ''"
           >
             {{ m.label }}
@@ -276,13 +307,37 @@ async function confirmPayment() {
 
         <div v-if="selectedPayment" class="card-details">
           <h2 class="sec-label">ENTER YOUR CARD DETAILS</h2>
-          <input v-model="cardForm.number" type="text" placeholder="Kart numarası*" class="line-input full" />
-          <input v-model="cardForm.holder" type="text" placeholder="Kart sahibi*" class="line-input full" />
+          <input
+            v-model="cardForm.number"
+            type="text"
+            placeholder="Kart numarası*"
+            aria-label="Kart numarası"
+            class="line-input full"
+          />
+          <input
+            v-model="cardForm.holder"
+            type="text"
+            placeholder="Kart sahibi*"
+            aria-label="Kart sahibi adı"
+            class="line-input full"
+          />
           <div class="two-col">
-            <input v-model="cardForm.expiry" type="text" placeholder="Son kullanma tarihi (AA/YY)*" class="line-input" />
-            <input v-model="cardForm.cvv" type="text" placeholder="CVV numarası*" class="line-input" />
+            <input
+              v-model="cardForm.expiry"
+              type="text"
+              placeholder="Son kullanma tarihi (AA/YY)*"
+              aria-label="Son kullanma tarihi"
+              class="line-input"
+            />
+            <input
+              v-model="cardForm.cvv"
+              type="text"
+              placeholder="CVV numarası*"
+              aria-label="CVV güvenlik kodu"
+              class="line-input"
+            />
           </div>
-          <p v-if="paymentError" class="err-text">{{ paymentError }}</p>
+          <p v-if="paymentError" class="err-text" role="alert">{{ paymentError }}</p>
         </div>
       </div>
 
@@ -307,7 +362,7 @@ async function confirmPayment() {
 
     <!-- ADIM 5: SİPARİŞ ONAYI -->
     <div v-else class="success-box">
-      <div class="success-check">✓</div>
+      <div class="success-check" aria-hidden="true">✓</div>
       <h1 class="page-title">SİPARİŞİNİZ ALINDI</h1>
       <p class="success-sub">Sipariş numaranız: <strong>{{ orderNumber }}</strong></p>
       <NuxtLink to="/" class="black-btn success-btn">ALIŞVERİŞE DEVAM ET</NuxtLink>
@@ -315,25 +370,40 @@ async function confirmPayment() {
 
     <!-- GİZLİLİK POLİTİKASI MODALI -->
     <div v-if="showPrivacyModal" class="modal-backdrop" @click="showPrivacyModal = false">
-      <div class="modal-card" @click.stop>
-        <button type="button" class="modal-close" @click="showPrivacyModal = false">×</button>
-        <h2 class="modal-title">GİZLİLİK POLİTİKASI</h2>
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" @click.stop>
+        <button type="button" class="modal-close" aria-label="Kapat" @click="showPrivacyModal = false">×</button>
+        <h2 id="privacy-modal-title" class="modal-title">GİZLİLİK POLİTİKASI</h2>
 
         <div class="modal-acc">
-          <button type="button" class="acc-btn" @click="openPolicy = openPolicy === 'terms' ? null : 'terms'">
-            <span>ALIŞVERİŞ KURAL VE KOŞULLARI</span><span>{{ openPolicy === 'terms' ? '−' : '+' }}</span>
+          <button
+            type="button"
+            class="acc-btn"
+            :aria-expanded="openPolicy === 'terms'"
+            @click="openPolicy = openPolicy === 'terms' ? null : 'terms'"
+          >
+            <span>ALIŞVERİŞ KURAL VE KOŞULLARI</span><span aria-hidden="true">{{ openPolicy === 'terms' ? '−' : '+' }}</span>
           </button>
           <p v-if="openPolicy === 'terms'" class="acc-body">Eğitim amaçlı simülasyon siparişidir; gerçek ödeme alınmaz.</p>
         </div>
         <div class="modal-acc">
-          <button type="button" class="acc-btn" @click="openPolicy = openPolicy === 'cancel' ? null : 'cancel'">
-            <span>İPTAL POLİTİKASI</span><span>{{ openPolicy === 'cancel' ? '−' : '+' }}</span>
+          <button
+            type="button"
+            class="acc-btn"
+            :aria-expanded="openPolicy === 'cancel'"
+            @click="openPolicy = openPolicy === 'cancel' ? null : 'cancel'"
+          >
+            <span>İPTAL POLİTİKASI</span><span aria-hidden="true">{{ openPolicy === 'cancel' ? '−' : '+' }}</span>
           </button>
           <p v-if="openPolicy === 'cancel'" class="acc-body">30 gün içinde ücretsiz iptal ve iade hakkınız bulunur.</p>
         </div>
         <div class="modal-acc">
-          <button type="button" class="acc-btn" @click="openPolicy = openPolicy === 'distance' ? null : 'distance'">
-            <span>UZAKTAN SATIŞ SÖZLEŞMESİ</span><span>{{ openPolicy === 'distance' ? '−' : '+' }}</span>
+          <button
+            type="button"
+            class="acc-btn"
+            :aria-expanded="openPolicy === 'distance'"
+            @click="openPolicy = openPolicy === 'distance' ? null : 'distance'"
+          >
+            <span>UZAKTAN SATIŞ SÖZLEŞMESİ</span><span aria-hidden="true">{{ openPolicy === 'distance' ? '−' : '+' }}</span>
           </button>
           <p v-if="openPolicy === 'distance'" class="acc-body">Tüm koşullar tüketici mevzuatına uygun şekilde simüle edilir.</p>
         </div>
