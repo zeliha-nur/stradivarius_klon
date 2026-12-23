@@ -274,7 +274,7 @@ useSeoMeta({
   height: 220px;
   border-radius: 6px;
   overflow: hidden;
-  background: linear-gradient(135deg, #0b0b0b 0%, #26211c 50%, #090909 100%);
+  background: url('/images/hesap_görsel.webp') center / cover no-repeat;
   display: flex;
   align-items: flex-end;
   padding: 18px 20px;
