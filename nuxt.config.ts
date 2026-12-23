@@ -2,6 +2,24 @@ export default defineNuxtConfig({
   compatibilityDate: '2025-01-01',
   devtools: { enabled: true },
   modules: ['@pinia/nuxt'],
+  app: {
+    head: {
+      htmlAttrs: { lang: 'tr' },
+      title: 'Stradivarius | Yeni Sezon Kadın Giyim, Ayakkabı ve Aksesuar',
+      meta: [
+        {
+          name: 'description',
+          content: 'Stradivarius yeni sezon kadın giyim, elbise, jean, ayakkabı ve aksesuar koleksiyonunu keşfedin.'
+        }
+      ],
+      link: [
+        {
+          rel: 'stylesheet',
+          href: 'https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap'
+        }
+      ]
+    }
+  },
   typescript: {
     strict: true,
     typeCheck: true
