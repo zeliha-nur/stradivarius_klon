@@ -47,30 +47,80 @@ export const useUserData = () => {
     return doc($firebaseDb, 'users', user.value.uid)
   }
 
-  // Firestore'dan kullanıcının sepet, favori, profil ve adres bilgilerini yükle
+  const getCollectionDocRef = (collectionName: 'carts' | 'favorites' | 'addresses') => {
+    if (!user.value || !$firebaseDb) return null
+    return doc($firebaseDb, collectionName, user.value.uid)
+  }
+
+  // Firestore'dan users, carts, favorites ve addresses koleksiyonlarını yükle
   async function loadUserData() {
-    const docRef = getUserDocRef()
-    if (!docRef) return
+    const userDocRef = getUserDocRef()
+    const cartDocRef = getCollectionDocRef('carts')
+    const favDocRef = getCollectionDocRef('favorites')
+    const addrDocRef = getCollectionDocRef('addresses')
+
+    if (!userDocRef || !cartDocRef || !favDocRef || !addrDocRef) return
 
     loading.value = true
     try {
-      const snap = await getDoc(docRef)
-      if (snap.exists()) {
-        const data = snap.data()
-        cart.value = Array.isArray(data.cart) ? data.cart : []
-        favorites.value = Array.isArray(data.favorites) ? data.favorites : []
-        addresses.value = Array.isArray(data.addresses) ? data.addresses : []
-        profile.value = {
-          firstName: data.profile?.firstName ?? '',
-          lastName: data.profile?.lastName ?? '',
-          phone: data.profile?.phone ?? ''
-        }
+      const [userSnap, cartSnap, favSnap, addrSnap] = await Promise.all([
+        getDoc(userDocRef),
+        getDoc(cartDocRef),
+        getDoc(favDocRef),
+        getDoc(addrDocRef)
+      ])
+
+      const userData = userSnap.exists() ? userSnap.data() : {}
+
+      // Profil
+      profile.value = {
+        firstName: userData.profile?.firstName ?? '',
+        lastName: userData.profile?.lastName ?? '',
+        phone: userData.profile?.phone ?? ''
+      }
+
+      // Sepet: Önce carts koleksiyonuna bak, yoksa users içinden taşı
+      if (cartSnap.exists() && Array.isArray(cartSnap.data().items)) {
+        cart.value = cartSnap.data().items
+      } else if (Array.isArray(userData.cart)) {
+        cart.value = userData.cart
+        await setDoc(cartDocRef, {
+          userId: user.value!.uid,
+          items: cart.value,
+          updatedAt: new Date().toISOString()
+        }, { merge: true })
       } else {
         cart.value = []
-        favorites.value = []
-        addresses.value = []
-        profile.value = { firstName: '', lastName: '', phone: '' }
       }
+
+      // Favoriler: Önce favorites koleksiyonuna bak, yoksa users içinden taşı
+      if (favSnap.exists() && Array.isArray(favSnap.data().items)) {
+        favorites.value = favSnap.data().items
+      } else if (Array.isArray(userData.favorites)) {
+        favorites.value = userData.favorites
+        await setDoc(favDocRef, {
+          userId: user.value!.uid,
+          items: favorites.value,
+          updatedAt: new Date().toISOString()
+        }, { merge: true })
+      } else {
+        favorites.value = []
+      }
+
+      // Adresler: Önce addresses koleksiyonuna bak, yoksa users içinden taşı
+      if (addrSnap.exists() && Array.isArray(addrSnap.data().items)) {
+        addresses.value = addrSnap.data().items
+      } else if (Array.isArray(userData.addresses)) {
+        addresses.value = userData.addresses
+        await setDoc(addrDocRef, {
+          userId: user.value!.uid,
+          items: addresses.value,
+          updatedAt: new Date().toISOString()
+        }, { merge: true })
+      } else {
+        addresses.value = []
+      }
+
       initializedForUid.value = user.value?.uid ?? null
     } catch (err) {
       console.error('loadUserData error:', err)
@@ -101,15 +151,16 @@ export const useUserData = () => {
     )
   }
 
-  // Adres listesini Firestore'a kaydet
+  // Adres listesini addresses kök koleksiyonuna kaydet
   async function saveAddressesToDb() {
-    const docRef = getUserDocRef()
-    if (!docRef) return
+    const addrDocRef = getCollectionDocRef('addresses')
+    if (!addrDocRef) return
 
     await setDoc(
-      docRef,
+      addrDocRef,
       {
-        addresses: addresses.value,
+        userId: user.value!.uid,
+        items: addresses.value,
         updatedAt: new Date().toISOString()
       },
       { merge: true }
@@ -151,30 +202,32 @@ export const useUserData = () => {
     await saveAddressesToDb()
   }
 
-  // Sepet kaydet
+  // Sepet kaydet (carts kök koleksiyonu)
   async function saveCart() {
-    const docRef = getUserDocRef()
-    if (!docRef) return
+    const cartDocRef = getCollectionDocRef('carts')
+    if (!cartDocRef) return
 
     await setDoc(
-      docRef,
+      cartDocRef,
       {
-        cart: cart.value,
+        userId: user.value!.uid,
+        items: cart.value,
         updatedAt: new Date().toISOString()
       },
       { merge: true }
     )
   }
 
-  // Favori kaydet
+  // Favori kaydet (favorites kök koleksiyonu)
   async function saveFavorites() {
-    const docRef = getUserDocRef()
-    if (!docRef) return
+    const favDocRef = getCollectionDocRef('favorites')
+    if (!favDocRef) return
 
     await setDoc(
-      docRef,
+      favDocRef,
       {
-        favorites: favorites.value,
+        userId: user.value!.uid,
+        items: favorites.value,
         updatedAt: new Date().toISOString()
       },
       { merge: true }
