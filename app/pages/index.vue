@@ -45,7 +45,7 @@ const looks = [
 
 // SANA ÖZEL SON YENİLİKLER (10 Ürün - Yatay Sürüklemeli)
 const latestItems = [
-  { id: 1, slug: 'd80-barrel-fit-jean', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg', colors: [], extraColors: 0, sizes: ['32', '34', '36', '38', '40'] },
+  { id: 1, slug: 'd80-barrel-fit-jean-1', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg', colors: [], extraColors: 0, sizes: ['32', '34', '36', '38', '40'] },
   { id: 2, slug: 'dik-yakali-balon-ceket', title: 'Dik yakalı balon ceket', price: '2.190,00 TL', image: '/images/latest/latest-02.jpg', colors: ['#7d8c99'], extraColors: 7, sizes: ['XS', 'S', 'M', 'L'] },
   { id: 3, slug: 'deri-topuklu-bot', title: 'Deri topuklu bot', price: '3.990,00 TL', image: '/images/latest/latest-03.jpg', colors: [], extraColors: 0, sizes: ['36', '37', '38', '39', '40'] },
   { id: 4, slug: 'uzun-kollu-henley-tshirt', title: 'Uzun kollu henley t-shirt', price: '1.290,00 TL', image: '/images/latest/latest-04.jpg', colors: [], extraColors: 0, sizes: ['XS', 'S', 'M', 'L'] },

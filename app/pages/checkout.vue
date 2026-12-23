@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { addDoc, collection } from 'firebase/firestore'
 import { useCartStore } from '~/stores/cart'
 
 definePageMeta({
@@ -10,11 +11,14 @@ useSeoMeta({
 })
 
 const cartStore = useCartStore()
+const { $firebaseDb } = useNuxtApp()
+const { user } = useAuth()
 
 const step = ref<'delivery' | 'address' | 'summary' | 'payment' | 'success'>('delivery')
 const searchCity = ref('Yalova')
 const showPrivacyModal = ref(false)
 const openPolicy = ref<'terms' | 'cancel' | 'distance' | null>(null)
+const savingOrder = ref(false)
 
 interface ShippingOption {
   id: string
@@ -39,7 +43,7 @@ const addressForm = reactive({
   postalCode: '',
   city: 'Yalova',
   district: '',
-  email: 'zelihanur0919@gmail.com',
+  email: user.value?.email || 'zelihanur0919@gmail.com',
   phone: '+90 538 371 37 89'
 })
 const addressError = ref('')
@@ -84,7 +88,7 @@ function submitAddress() {
   step.value = 'summary'
 }
 
-function confirmPayment() {
+async function confirmPayment() {
   if (!selectedPayment.value) {
     paymentError.value = 'Lütfen bir ödeme yöntemi seçin.'
     return
@@ -93,10 +97,35 @@ function confirmPayment() {
     paymentError.value = 'Lütfen tüm kart bilgilerini eksiksiz doldurun.'
     return
   }
+
   paymentError.value = ''
-  orderNumber.value = `STR-${Math.floor(100000 + Math.random() * 900000)}`
-  cartStore.items.splice(0, cartStore.items.length)
-  step.value = 'success'
+  savingOrder.value = true
+  const generatedOrderNumber = `STR-${Math.floor(100000 + Math.random() * 900000)}`
+
+  try {
+    await addDoc(collection($firebaseDb, 'orders'), {
+      orderNumber: generatedOrderNumber,
+      userId: user.value?.uid || 'guest',
+      userEmail: user.value?.email || addressForm.email,
+      items: cartStore.items.map((item) => ({ ...item })),
+      shipping: { ...selectedShipping.value },
+      address: { ...addressForm },
+      paymentMethod: selectedPayment.value,
+      itemsTotal: itemsTotal.value,
+      grandTotal: grandTotal.value,
+      status: 'Hazırlanıyor',
+      createdAt: new Date().toISOString()
+    })
+
+    orderNumber.value = generatedOrderNumber
+    cartStore.clearCart()
+    step.value = 'success'
+  } catch (err) {
+    console.error('Sipariş kaydedilirken hata:', err)
+    paymentError.value = 'Sipariş kaydedilemedi. Lütfen tekrar deneyin.'
+  } finally {
+    savingOrder.value = false
+  }
 }
 </script>
 
@@ -269,8 +298,8 @@ function confirmPayment() {
           <strong>TOPLAM</strong>
           <strong>{{ formatPrice(grandTotal) }}</strong>
         </div>
-        <button type="button" class="black-btn" @click="confirmPayment">
-          ÖDEMEYİ ONAYLA
+        <button type="button" class="black-btn" :disabled="savingOrder" @click="confirmPayment">
+          {{ savingOrder ? 'İŞLENİYOR...' : 'ÖDEMEYİ ONAYLA' }}
         </button>
       </aside>
     </div>
@@ -471,6 +500,11 @@ function confirmPayment() {
   text-decoration: none;
   text-align: center;
   display: inline-block;
+}
+
+.black-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
 }
 
 .two-col-layout {

@@ -124,7 +124,7 @@ function handleMenuItemClick(item: MenuItem, e: MouseEvent) {
 const recommendedItems = [
   { id: 1, slug: 'd92-straight-fit-genis-paca-jean', title: 'D92 Straight fit geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-06.jpg' },
   { id: 2, slug: 'ayarlanabilir-dugmeli-kisa-paca-pantolon', title: 'Ayarlanabilir düğmeli klasik pantolon', price: '1.890,00 TL', image: '/images/latest/latest-10.jpg' },
-  { id: 3, slug: 'd80-barrel-fit-jean', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg' },
+  { id: 3, slug: 'd80-barrel-fit-jean-1', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg' },
   { id: 4, slug: 'd92-straight-fit-genis-paca-jean-2', title: 'D92 Straight fit geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-08.jpg' },
   { id: 5, slug: 'd80-barrel-fit-jean-2', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg' },
   { id: 6, slug: 'd91-dusuk-bel-genis-paca-jean', title: 'D91 düşük bel geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-06.jpg' },

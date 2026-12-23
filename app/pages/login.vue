@@ -8,11 +8,17 @@ useSeoMeta({
 })
 
 const route = useRoute()
-const redirectPath = computed(() => String(route.query.redirect || '/checkout'))
+const redirectPath = computed(() => String(route.query.redirect || '/'))
+
+const { login, register } = useAuth()
 
 const step = ref<'email' | 'code'>('email')
 const email = ref('')
+const password = ref('')
+const isRegisterMode = ref(false)
 const emailError = ref('')
+const loading = ref(false)
+
 const code = ref<string[]>(['', '', '', '', '', ''])
 const timer = ref(60)
 let intervalId: ReturnType<typeof setInterval> | null = null
@@ -24,15 +30,42 @@ const maskedEmail = computed(() => {
   return `${name?.[0] || 'z'}*****@${domain}`
 })
 
-function handleContinue() {
+async function handleContinue() {
   emailError.value = ''
   const trimmed = email.value.trim()
+
   if (!trimmed || !trimmed.includes('@')) {
     emailError.value = 'Lütfen geçerli bir e-posta adresi girin.'
     return
   }
-  step.value = 'code'
-  startTimer()
+
+  if (!password.value || password.value.length < 6) {
+    emailError.value = 'Lütfen en az 6 karakterli bir şifre girin.'
+    return
+  }
+
+  loading.value = true
+  try {
+    if (isRegisterMode.value) {
+      await register(trimmed, password.value)
+    } else {
+      await login(trimmed, password.value)
+    }
+    await navigateTo(redirectPath.value)
+  } catch (err: any) {
+    const codeErr = err?.code || ''
+    if (codeErr === 'auth/user-not-found' || codeErr === 'auth/invalid-credential') {
+      emailError.value = 'E-posta veya şifre hatalı. Yeni hesap açmak için aşağıdan "Hesap Oluştur"a geçebilirsin.'
+    } else if (codeErr === 'auth/email-already-in-use') {
+      emailError.value = 'Bu e-posta zaten kayıtlı. Giriş yapmayı deneyin.'
+    } else if (codeErr === 'auth/weak-password') {
+      emailError.value = 'Şifre en az 6 karakter olmalıdır.'
+    } else {
+      emailError.value = 'Giriş yapılamadı. Lütfen bilgilerinizi kontrol edin.'
+    }
+  } finally {
+    loading.value = false
+  }
 }
 
 function startTimer() {
@@ -68,9 +101,11 @@ onUnmounted(() => {
 
 <template>
   <div class="auth-box">
-    <!-- ADIM 1: E-POSTA -->
+    <!-- ADIM 1: E-POSTA & ŞİFRE -->
     <template v-if="step === 'email'">
-      <h1 class="auth-title">OTURUM AÇIN VEYA KAYDOLUN</h1>
+      <h1 class="auth-title">
+        {{ isRegisterMode ? 'HESAP OLUŞTURUN' : 'OTURUM AÇIN VEYA KAYDOLUN' }}
+      </h1>
 
       <form class="auth-form" @submit.prevent="handleContinue">
         <div class="field-wrap">
@@ -79,16 +114,35 @@ onUnmounted(() => {
             type="email"
             placeholder="E-posta*"
             class="underline-input"
+            autocomplete="email"
+          />
+        </div>
+
+        <div class="field-wrap">
+          <input
+            v-model="password"
+            type="password"
+            placeholder="Şifre* (en az 6 karakter)"
+            class="underline-input"
+            autocomplete="current-password"
           />
           <p v-if="emailError" class="field-error">{{ emailError }}</p>
         </div>
 
-        <button type="submit" class="btn-primary-arrow">
-          <span>DEVAM ET</span>
+        <button type="submit" class="btn-primary-arrow" :disabled="loading">
+          <span>{{ loading ? 'İŞLENİYOR...' : isRegisterMode ? 'KAYIT OL' : 'DEVAM ET' }}</span>
           <span>→</span>
         </button>
 
-        <button type="button" class="btn-outline" @click="continueAsGuest">
+        <button
+          type="button"
+          class="btn-outline"
+          @click="isRegisterMode = !isRegisterMode; emailError = ''"
+        >
+          {{ isRegisterMode ? 'ZATEN HESABIM VAR, GİRİŞ YAP' : 'YENİ HESAP OLUŞTUR' }}
+        </button>
+
+        <button type="button" class="btn-outline" style="margin-top: -22px;" @click="continueAsGuest">
           MİSAFİR OLARAK DEVAM EDİN
         </button>
       </form>
@@ -142,7 +196,7 @@ onUnmounted(() => {
         <strong>{{ timer }}</strong> saniye içinde yeni kod iste.
       </p>
 
-      <button type="button" class="password-link" @click="continueAsGuest">
+      <button type="button" class="password-link" @click="step = 'email'">
         Şifre ile giriş yapın
       </button>
     </template>
@@ -197,6 +251,11 @@ onUnmounted(() => {
   letter-spacing: 0.04em;
   cursor: pointer;
   margin-bottom: 12px;
+}
+
+.btn-primary-arrow:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
 }
 
 .btn-outline {

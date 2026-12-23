@@ -5,6 +5,7 @@ import type { ApiProduct } from '~/composables/useProducts'
 const route = useRoute()
 const cartStore = useCartStore()
 const { fetchProductBySlug, fetchProducts } = useProducts()
+const { isFavorite: isDbFavorite, toggleFavorite: toggleDbFavorite } = useUserData()
 
 const slug = computed(() => String(route.params.slug || 'd80-barrel-fit-jean-1'))
 
@@ -52,7 +53,7 @@ const mayLikeProducts = computed(() => {
 
 const selectedSize = ref<string | null>(null)
 const selectedColorIndex = ref(0)
-const isFavorite = ref(false)
+const isFavorite = computed(() => isDbFavorite(product.value.id))
 const isMiniCartOpen = ref(false)
 const lightboxIndex = ref<number | null>(null)
 const lightboxZoom = ref(1)
@@ -202,7 +203,7 @@ useSeoMeta({
             type="button"
             class="tile-fav-btn"
             aria-label="Favorilere ekle"
-            @click="isFavorite = !isFavorite"
+            @click="toggleDbFavorite(product.id)"
           >
             <svg
               width="18"

@@ -23,6 +23,17 @@ const props = withDefaults(defineProps<Props>(), {
 const emit = defineEmits<{
   toggleFavorite: [id: number]
 }>()
+
+const { isFavorite: isDbFavorite, toggleFavorite: toggleDbFavorite } = useUserData()
+
+const activeFavorite = computed(() =>
+  props.isFavorite || isDbFavorite(props.product.id)
+)
+
+function handleToggleFavorite() {
+  toggleDbFavorite(props.product.id)
+  emit('toggleFavorite', props.product.id)
+}
 </script>
 
 <template>
@@ -41,15 +52,15 @@ const emit = defineEmits<{
         <button
           type="button"
           class="fav-btn"
-          :class="{ 'is-active': props.isFavorite }"
+          :class="{ 'is-active': activeFavorite }"
           aria-label="Favorilere ekle"
-          @click.prevent="emit('toggleFavorite', product.id)"
+          @click.prevent="handleToggleFavorite"
         >
           <svg
             width="16"
             height="16"
             viewBox="0 0 24 24"
-            :fill="props.isFavorite ? '#111111' : 'none'"
+            :fill="activeFavorite ? '#111111' : 'none'"
             stroke="currentColor"
             stroke-width="1.5"
           >

@@ -10,7 +10,12 @@ useSeoMeta({
 })
 
 const cartStore = useCartStore()
+const { isLoggedIn } = useAuth()
 const FREE_SHIPPING_LIMIT = 2599
+
+const checkoutTarget = computed(() =>
+  isLoggedIn.value ? '/checkout' : '/login?redirect=/checkout'
+)
 
 const subtotal = computed(() =>
   cartStore.items.reduce((sum, item) => sum + item.price * item.quantity, 0)
@@ -48,10 +53,7 @@ function increaseQty(productId: string, size: string, color: string) {
 }
 
 function removeItem(productId: string, size: string, color: string) {
-  const idx = cartStore.items.findIndex(
-    (i) => i.productId === productId && i.size === size && i.color === color
-  )
-  if (idx !== -1) cartStore.items.splice(idx, 1)
+  cartStore.removeItem(productId, color, size)
 }
 </script>
 
@@ -68,7 +70,7 @@ function removeItem(productId: string, size: string, color: string) {
           <li>✓ Favorilerini istek listesine kaydet</li>
           <li>✓ Daha hızlı alışveriş ve sipariş takip imkanı</li>
         </ul>
-        <NuxtLink to="/account" class="promo-btn">
+        <NuxtLink to="/login" class="promo-btn">
           GİRİŞ YAP VEYA KAYDOL
         </NuxtLink>
       </div>
@@ -171,7 +173,7 @@ function removeItem(productId: string, size: string, color: string) {
               <strong class="total-amount">{{ formatPrice(subtotal) }}</strong>
             </div>
 
-            <NuxtLink to="/login?redirect=/checkout" class="checkout-btn">
+            <NuxtLink :to="checkoutTarget" class="checkout-btn">
               SİPARİŞİ İŞLEME KOY
             </NuxtLink>
           </div>

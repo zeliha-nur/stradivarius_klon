@@ -22,11 +22,11 @@ const emit = defineEmits<{
 
 const suggestedItems: SuggestedItem[] = [
   { id: 101, slug: 'd92-straight-fit-genis-paca-jean', title: 'Korse tarzı üst', price: 1390, image: '/images/latest/latest-06.jpg', tag: 'Night Out' },
-  { id: 102, slug: 'd80-barrel-fit-jean', title: 'Yan yırtmaçlı şort etek', price: 1390, image: '/images/latest/latest-01.jpg', tag: 'Night Out' },
+  { id: 102, slug: 'd80-barrel-fit-jean-1', title: 'Yan yırtmaçlı şort etek', price: 1390, image: '/images/latest/latest-01.jpg', tag: 'Night Out' },
   { id: 103, slug: 'ayarlanabilir-dugmeli-kisa-paca-pantolon', title: 'Bağcıklı korse', price: 1890, image: '/images/latest/latest-10.jpg', tag: 'Night Out' },
   { id: 104, slug: 'd91-dusuk-bel-genis-paca-jean', title: 'Dantel askılı body', price: 1090, image: '/images/latest/latest-08.jpg', tag: 'Party' },
   { id: 105, slug: 'd92-straight-fit-genis-paca-jean', title: 'Saten korse üst', price: 1390, image: '/images/latest/latest-09.jpg', tag: 'Night Out' },
-  { id: 106, slug: 'd80-barrel-fit-jean', title: 'Drape detaylı bluz', price: 1290, image: '/images/latest/latest-06.jpg', tag: 'Night Out' }
+  { id: 106, slug: 'd80-barrel-fit-jean-1', title: 'Drape detaylı bluz', price: 1290, image: '/images/latest/latest-06.jpg', tag: 'Night Out' }
 ]
 
 function formatPrice(val: number): string {
