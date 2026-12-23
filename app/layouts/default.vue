@@ -2,6 +2,7 @@
 import { useCartStore } from '../stores/cart'
 
 const cartStore = useCartStore()
+const { favorites } = useUserData()
 const route = useRoute()
 const isHomePage = computed(() => route.path === '/')
 
@@ -218,17 +219,20 @@ async function handleDrawerSearch() {
         </NuxtLink>
 
         <NuxtLink to="/account/favorites" class="icon-btn" aria-label="Favoriler">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
             <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
           </svg>
+          <span v-if="favorites.length > 0" class="icon-inner-count is-heart">
+            {{ favorites.length }}
+          </span>
         </NuxtLink>
 
-        <NuxtLink to="/cart" class="icon-btn cart-icon" aria-label="Sepet">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <NuxtLink to="/cart" class="icon-btn" aria-label="Sepet">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
             <path d="M6 8h12l-1 12H7L6 8z" />
             <path d="M9 8V6a3 3 0 0 1 6 0v2" />
           </svg>
-          <span v-if="cartStore.totalItems > 0" class="cart-badge">
+          <span v-if="cartStore.totalItems > 0" class="icon-inner-count is-bag">
             {{ cartStore.totalItems }}
           </span>
         </NuxtLink>
@@ -264,16 +268,19 @@ async function handleDrawerSearch() {
               </svg>
             </NuxtLink>
             <NuxtLink to="/account/favorites" class="overlay-icon-btn" aria-label="Favoriler" @click="closeSearchOverlay">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                 <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
               </svg>
+              <span v-if="favorites.length > 0" class="icon-inner-count is-heart">
+                {{ favorites.length }}
+              </span>
             </NuxtLink>
-            <NuxtLink to="/cart" class="overlay-icon-btn cart-icon" aria-label="Sepet" @click="closeSearchOverlay">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <NuxtLink to="/cart" class="overlay-icon-btn" aria-label="Sepet" @click="closeSearchOverlay">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
                 <path d="M6 8h12l-1 12H7L6 8z" />
                 <path d="M9 8V6a3 3 0 0 1 6 0v2" />
               </svg>
-              <span v-if="cartStore.totalItems > 0" class="overlay-cart-badge">
+              <span v-if="cartStore.totalItems > 0" class="icon-inner-count is-bag">
                 {{ cartStore.totalItems }}
               </span>
             </NuxtLink>
@@ -559,11 +566,6 @@ async function handleDrawerSearch() {
   color: #111111;
 }
 
-.site-header.is-solid .cart-badge {
-  background: #111111;
-  color: #ffffff;
-}
-
 .header-left {
   display: flex;
   align-items: center;
@@ -620,25 +622,30 @@ async function handleDrawerSearch() {
 
 .icon-btn {
   position: relative;
-  display: flex;
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
   color: #ffffff;
 }
 
-.cart-badge {
+/* Kalp ve Sepet ikonlarının tam ortasındaki sayı */
+.icon-inner-count {
   position: absolute;
-  top: -6px;
-  right: -8px;
-  background: #ffffff;
-  color: #111111;
-  font-size: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
   font-weight: 700;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  line-height: 1;
+  color: currentColor;
+  pointer-events: none;
+}
+
+.icon-inner-count.is-heart {
+  top: 7px;
+}
+
+.icon-inner-count.is-bag {
+  top: 10px;
 }
 
 /* Tam Genişlik Üstten Açılan Arama Paneli (Search Overlay) */
@@ -702,25 +709,10 @@ async function handleDrawerSearch() {
 
 .overlay-icon-btn {
   position: relative;
-  display: flex;
-  align-items: center;
-  color: #111111;
-}
-
-.overlay-cart-badge {
-  position: absolute;
-  top: -6px;
-  right: -8px;
-  background: #111111;
-  color: #ffffff;
-  font-size: 10px;
-  font-weight: 700;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
+  color: #111111;
 }
 
 .recommended-section {
