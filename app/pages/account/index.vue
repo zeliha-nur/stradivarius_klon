@@ -1,28 +1,56 @@
 <script setup lang="ts">
 const { user, authReady, logout } = useAuth()
-const { favorites } = useUserData()
+const { favorites, profile, saveProfile } = useUserData()
 
 const activeSection = ref<'orders' | 'data' | 'addresses' | 'payments' | 'help' | 'contact'>('data')
 const orderTab = ref<'online' | 'store' | 'returns'>('online')
 
-const firstName = computed(() => {
-  if (user.value?.displayName) {
-    const parts = user.value.displayName.trim().split(' ')
-    if (parts.length > 1) return parts.slice(0, -1).join(' ')
-    return parts[0]
-  }
-  return 'Zeliha Nur'
+// Düzenleme durumları
+const editingPersonal = ref(false)
+const editingPhone = ref(false)
+const formFirstName = ref('')
+const formLastName = ref('')
+const formPhone = ref('')
+const saving = ref(false)
+
+const displayNameUpper = computed(() => {
+  const name = profile.value.firstName || user.value?.displayName || 'KULLANICI'
+  return name.toLocaleUpperCase('tr-TR')
 })
 
-const lastName = computed(() => {
-  if (user.value?.displayName) {
-    const parts = user.value.displayName.trim().split(' ')
-    if (parts.length > 1) return parts[parts.length - 1]
-  }
-  return 'inanç'
-})
+function openPersonalEdit() {
+  formFirstName.value = profile.value.firstName
+  formLastName.value = profile.value.lastName
+  editingPersonal.value = true
+}
 
-const displayNameUpper = computed(() => (firstName.value ?? '').toLocaleUpperCase('tr-TR'))
+async function submitPersonalEdit() {
+  saving.value = true
+  try {
+    await saveProfile({
+      firstName: formFirstName.value,
+      lastName: formLastName.value
+    })
+    editingPersonal.value = false
+  } finally {
+    saving.value = false
+  }
+}
+
+function openPhoneEdit() {
+  formPhone.value = profile.value.phone
+  editingPhone.value = true
+}
+
+async function submitPhoneEdit() {
+  saving.value = true
+  try {
+    await saveProfile({ phone: formPhone.value })
+    editingPhone.value = false
+  } finally {
+    saving.value = false
+  }
+}
 
 async function handleLogout() {
   await logout()
@@ -51,7 +79,6 @@ useSeoMeta({
     <div v-else class="account-layout">
       <!-- Sol Menü -->
       <aside class="account-sidebar">
-        <!-- Üst Karşılama Kartı -->
         <div class="welcome-card">
           <div class="welcome-overlay"></div>
           <div class="welcome-text-group">
@@ -168,13 +195,13 @@ useSeoMeta({
 
       <!-- Sağ İçerik Alanı -->
       <main class="account-content">
-        <!-- Verilerim (Orijinal Stradivarius tasarımı) -->
+        <!-- Verilerim -->
         <template v-if="activeSection === 'data'">
           <h1 class="content-title">VERİLERİM</h1>
 
           <div class="data-list">
             <!-- E-POSTA -->
-            <button type="button" class="data-row">
+            <div class="data-row is-static">
               <div class="data-row-text">
                 <span class="data-label">E-POSTA</span>
                 <span class="data-value">{{ user.email }}</span>
@@ -182,10 +209,10 @@ useSeoMeta({
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
                 <polyline points="9 18 15 12 9 6" />
               </svg>
-            </button>
+            </div>
 
             <!-- ŞİFRE -->
-            <button type="button" class="data-row">
+            <div class="data-row is-static">
               <div class="data-row-text">
                 <span class="data-label">ŞİFRE</span>
                 <span class="data-value">****************</span>
@@ -193,40 +220,109 @@ useSeoMeta({
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
                 <polyline points="9 18 15 12 9 6" />
               </svg>
-            </button>
+            </div>
 
             <!-- TELEFON -->
-            <button type="button" class="data-row">
-              <div class="data-row-text">
+            <div class="personal-info-section">
+              <button
+                v-if="!editingPhone"
+                type="button"
+                class="phone-trigger"
+                @click="openPhoneEdit"
+              >
+                <div class="data-row-text">
+                  <span class="data-label">TELEFON</span>
+                  <span class="data-value" :class="{ 'is-empty': !profile.phone }">
+                    {{ profile.phone || 'Telefon numarası ekle' }}
+                  </span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+
+              <form v-else class="edit-form" @submit.prevent="submitPhoneEdit">
                 <span class="data-label">TELEFON</span>
-                <span class="data-value">+90 5383713789</span>
-              </div>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-                <polyline points="9 18 15 12 9 6" />
-              </svg>
-            </button>
+                <input
+                  v-model="formPhone"
+                  type="tel"
+                  placeholder="+90 5xx xxx xx xx"
+                  class="form-input"
+                />
+                <div class="form-actions">
+                  <button type="submit" class="save-btn" :disabled="saving">
+                    {{ saving ? 'KAYDEDİLİYOR...' : 'KAYDET' }}
+                  </button>
+                  <button type="button" class="cancel-btn" @click="editingPhone = false">
+                    İPTAL
+                  </button>
+                </div>
+              </form>
+            </div>
 
             <!-- KİŞİSEL BİLGİLER -->
             <div class="personal-info-section">
               <div class="personal-info-head">
                 <span class="data-label">KİŞİSEL BİLGİLER</span>
-                <button type="button" class="edit-icon-btn" aria-label="Düzenle">
+                <button
+                  v-if="!editingPersonal"
+                  type="button"
+                  class="edit-icon-btn"
+                  aria-label="Düzenle"
+                  @click="openPersonalEdit"
+                >
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
                     <path d="M12 20h9" />
                     <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z" />
                   </svg>
                 </button>
               </div>
-              <div class="personal-info-grid">
+
+              <div v-if="!editingPersonal" class="personal-info-grid">
                 <div>
                   <span class="sub-label">İsim</span>
-                  <p class="sub-value">{{ firstName }}</p>
+                  <p class="sub-value" :class="{ 'is-empty': !profile.firstName }">
+                    {{ profile.firstName || 'Eklenmedi' }}
+                  </p>
                 </div>
                 <div>
                   <span class="sub-label">Soyadları</span>
-                  <p class="sub-value">{{ lastName }}</p>
+                  <p class="sub-value" :class="{ 'is-empty': !profile.lastName }">
+                    {{ profile.lastName || 'Eklenmedi' }}
+                  </p>
                 </div>
               </div>
+
+              <form v-else class="edit-form" @submit.prevent="submitPersonalEdit">
+                <div class="personal-info-grid">
+                  <div>
+                    <label class="sub-label">İsim</label>
+                    <input
+                      v-model="formFirstName"
+                      type="text"
+                      placeholder="Adınız"
+                      class="form-input"
+                    />
+                  </div>
+                  <div>
+                    <label class="sub-label">Soyadları</label>
+                    <input
+                      v-model="formLastName"
+                      type="text"
+                      placeholder="Soyadınız"
+                      class="form-input"
+                    />
+                  </div>
+                </div>
+                <div class="form-actions">
+                  <button type="submit" class="save-btn" :disabled="saving">
+                    {{ saving ? 'KAYDEDİLİYOR...' : 'KAYDET' }}
+                  </button>
+                  <button type="button" class="cancel-btn" @click="editingPersonal = false">
+                    İPTAL
+                  </button>
+                </div>
+              </form>
             </div>
 
             <!-- BÜLTEN ABONELİĞİ -->
@@ -240,7 +336,6 @@ useSeoMeta({
             </button>
           </div>
 
-          <!-- Hesabınızı silin -->
           <div class="delete-account-box">
             <button type="button" class="delete-link">Hesabınızı silin</button>
             <p class="delete-desc">
@@ -478,6 +573,23 @@ useSeoMeta({
   cursor: pointer;
 }
 
+.data-row.is-static {
+  cursor: default;
+}
+
+.phone-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #111111;
+  text-align: left;
+  cursor: pointer;
+}
+
 .data-row-text {
   display: flex;
   flex-direction: column;
@@ -494,6 +606,11 @@ useSeoMeta({
 .data-value {
   font-size: 13px;
   color: #222222;
+}
+
+.is-empty {
+  color: #888888 !important;
+  font-weight: 400 !important;
 }
 
 .personal-info-section {
@@ -533,6 +650,58 @@ useSeoMeta({
   font-size: 13px;
   font-weight: 600;
   color: #111111;
+}
+
+.edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cccccc;
+  font-size: 13px;
+  color: #111111;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #111111;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.save-btn {
+  border: none;
+  background: #111111;
+  color: #ffffff;
+  padding: 10px 22px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+
+.save-btn:disabled {
+  opacity: 0.6;
+}
+
+.cancel-btn {
+  border: 1px solid #111111;
+  background: transparent;
+  color: #111111;
+  padding: 9px 18px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
 }
 
 .delete-account-box {
