@@ -4,7 +4,7 @@ import type { UserAddress } from '~/composables/useUserData'
 const { user, authReady, logout } = useAuth()
 const { favorites, profile, addresses, saveProfile, saveAddress, deleteAddress } = useUserData()
 
-const activeSection = ref<'orders' | 'data' | 'addresses' | 'payments' | 'help' | 'contact'>('addresses')
+const activeSection = ref<'orders' | 'data' | 'addresses' | 'payments' | 'help' | 'contact'>('help')
 const orderTab = ref<'online' | 'store' | 'returns'>('online')
 const addressTab = ref<'all' | 'address' | 'store' | 'pickup'>('all')
 
@@ -592,7 +592,7 @@ useSeoMeta({
             <p class="empty-desc">Bu kategoride henüz kayıtlı adresiniz yok.</p>
           </div>
 
-          <!-- Alt Butonlar (Orijinaldeki gibi yan yana) -->
+          <!-- Alt Butonlar -->
           <div class="address-bottom-actions">
             <button type="button" class="pill-btn action-pill" @click="openNewAddressForm">
               ADRES EKLE
@@ -612,11 +612,168 @@ useSeoMeta({
           </div>
         </template>
 
-        <!-- Yardım -->
+        <!-- Yardım (Orijinal Stradivarius tasarımı) -->
         <template v-else-if="activeSection === 'help'">
-          <h1 class="content-title">YARDIM</h1>
-          <div class="info-box">
-            <p>Kargo, iade ve sipariş süreçleri hakkında sıkça sorulan sorulara buradan ulaşabilirsin.</p>
+          <div class="help-page-wrap">
+            <!-- Üst Banner -->
+            <div class="help-hero-banner">
+              <div class="help-hero-overlay"></div>
+              <h1 class="help-hero-title">YARDIM VE İLETİŞİM TÜRKİYE</h1>
+            </div>
+
+            <!-- Sık Sorulan Sorular -->
+            <section class="help-section">
+              <h2 class="help-section-title">SIK SORULAN SORULAR</h2>
+              <div class="faq-list">
+                <button type="button" class="faq-row" @click="activeSection = 'orders'">
+                  <span>SİPARİŞ TAKİBİ</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </button>
+                <button type="button" class="faq-row">
+                  <span>GERİ ÖDEMEYİ NE ZAMAN VE NASIL ALACAĞIM?</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </button>
+              </div>
+            </section>
+
+            <!-- Tüm Yardım Konuları -->
+            <section class="help-section">
+              <h2 class="help-section-title">TÜM YARDIM KONULARI</h2>
+              <div class="help-topics-grid">
+                <div class="topic-card">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                    <path d="M6 8h12l-1 12H7L6 8z" />
+                    <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+                  </svg>
+                  <h3 class="topic-title">SİPARİŞ</h3>
+                  <ul class="topic-links">
+                    <li>SİPARİŞ TAKİBİ</li>
+                    <li>SİPARİŞ SORUNLARI</li>
+                    <li>HESABIMA MİSAFİR OLARAK SİPARİŞ EKLEME</li>
+                  </ul>
+                  <button type="button" class="topic-more-btn">DAHA FAZLA GÖR</button>
+                </div>
+
+                <div class="topic-card">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                    <rect x="2" y="7" width="13" height="9" />
+                    <path d="M15 10h4l3 3v3h-7v-6z" />
+                    <circle cx="7" cy="18" r="2" />
+                    <circle cx="18" cy="18" r="2" />
+                  </svg>
+                  <h3 class="topic-title">GÖNDERİ</h3>
+                  <ul class="topic-links">
+                    <li>SEÇENEKLER, SÜRELER VE GÖNDERİ ÜCRETLERİ</li>
+                    <li>BÖLÜNMÜŞ SİPARİŞ NEDİR?</li>
+                  </ul>
+                </div>
+
+                <div class="topic-card">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                    <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+                    <path d="M3 3v5h5" />
+                  </svg>
+                  <h3 class="topic-title">İADE, GERİ ÖDEME VE DEĞİŞİM</h3>
+                  <ul class="topic-links">
+                    <li>ÜRÜN İADESİ NASIL YAPILIR?</li>
+                    <li>HEDİYE ÇEKİ İLE ALINAN ÜRÜN İADESİ NASIL YAPILIR?</li>
+                    <li>GERİ ÖDEMEYİ NE ZAMAN VE NASIL ALACAĞIM?</li>
+                  </ul>
+                  <button type="button" class="topic-more-btn">DAHA FAZLA GÖR</button>
+                </div>
+
+                <div class="topic-card">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                    <rect x="2" y="5" width="20" height="14" rx="2" />
+                    <path d="M16 12h4" />
+                  </svg>
+                  <h3 class="topic-title">ÖDEME, FİŞ VE FATURA</h3>
+                  <ul class="topic-links">
+                    <li>ÖDEME YÖNTEMLERİ</li>
+                    <li>ÖDEME GÜVENLİĞİ</li>
+                    <li>ÖDEME ESNASINDA SORUN YAŞADIM</li>
+                  </ul>
+                  <button type="button" class="topic-more-btn">DAHA FAZLA GÖR</button>
+                </div>
+
+                <div class="topic-card">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                    <rect x="3" y="8" width="18" height="4" />
+                    <path d="M5 12v8h14v-8" />
+                    <path d="M12 8v12" />
+                    <path d="M12 8c-1.5-3-5-3-5-1s3.5 1 5 1z" />
+                    <path d="M12 8c1.5-3 5-3 5-1s-3.5 1-5 1z" />
+                  </svg>
+                  <h3 class="topic-title">HEDİYE SEÇENEKLERİ</h3>
+                  <ul class="topic-links">
+                    <li>HEDİYE ÇEKİ</li>
+                    <li>HEDİYE KARTI</li>
+                    <li>HEDİYE PAKETİ</li>
+                  </ul>
+                </div>
+
+                <div class="topic-card">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                    <path d="M12 2v20" />
+                    <path d="M12 5c4 0 5 3 5 5 0 3-5 4-5 7" />
+                    <circle cx="12" cy="14" r="3" />
+                  </svg>
+                  <h3 class="topic-title">STRADİVARİUS'TAN ALIŞVERİŞ</h3>
+                  <ul class="topic-links">
+                    <li>MAĞAZA BULMA MOTORU</li>
+                    <li>BEDEN REHBERİ</li>
+                    <li>HEDİYE KARTI İLE ALIŞVERİŞ</li>
+                  </ul>
+                  <button type="button" class="topic-more-btn">DAHA FAZLA GÖR</button>
+                </div>
+
+                <div class="topic-card">
+                  <svg class="topic-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                  </svg>
+                  <h3 class="topic-title">HESABIM</h3>
+                  <ul class="topic-links">
+                    <li>HESAP OLUŞTUR YA DA OTURUM AÇ</li>
+                    <li>STRADIVARIUS KİMLİĞİ</li>
+                    <li>HESAP YÖNETİMİ</li>
+                  </ul>
+                  <button type="button" class="topic-more-btn">DAHA FAZLA GÖR</button>
+                </div>
+              </div>
+            </section>
+
+            <!-- İletişim -->
+            <section class="help-section">
+              <h2 class="help-section-title">TÜRKİYE MÜŞTERİ HİZMETLERİ İLE İLETİŞİME GEÇİN</h2>
+              <div class="help-contact-grid">
+                <div class="contact-col">
+                  <button type="button" class="contact-link-btn">
+                    <span>CANLI SOHBET İLE İLETİŞİME GEÇ</span>
+                    <span>→</span>
+                  </button>
+                  <p class="contact-hours">Bugün şu saatler arasında hizmetinizdeyiz: 10:00 - 18:45</p>
+                </div>
+
+                <div class="contact-col">
+                  <button type="button" class="contact-link-btn">
+                    <span>WHATSAPP İLE İLETİŞİME GEÇ</span>
+                    <span>→</span>
+                  </button>
+                  <p class="contact-hours">Tel. 5305520147</p>
+                  <p class="contact-hours">Bugün şu saatler arasında hizmetinizdeyiz: 10:00 - 18:45</p>
+                  <p class="contact-note">
+                    WhatsApp'ı kullanarak
+                    <a href="#" class="privacy-link">Gizlilik Politikamızı</a>
+                    okuduğunuzu ve anladığınızı onaylarsınız.
+                  </p>
+                </div>
+              </div>
+            </section>
           </div>
         </template>
 
@@ -1162,6 +1319,177 @@ useSeoMeta({
   font-size: 13px;
 }
 
+/* YARDIM SAYFASI */
+.help-page-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.help-hero-banner {
+  position: relative;
+  height: 190px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #7b7b7b url('/images/hesap_görsel.webp') center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 0 36px;
+}
+
+.help-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(120, 120, 120, 0.55);
+}
+
+.help-hero-title {
+  position: relative;
+  z-index: 1;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #111111;
+}
+
+.help-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.help-section-title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #111111;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.faq-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 16px 0;
+  border: none;
+  border-bottom: 1px solid #ececec;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 500;
+  color: #111111;
+  text-align: left;
+  cursor: pointer;
+}
+
+.help-topics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.topic-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 22px 18px;
+  border: 1px solid #ececec;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.topic-icon {
+  color: #111111;
+  margin-bottom: 4px;
+}
+
+.topic-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.topic-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 11px;
+  color: #222222;
+  line-height: 1.4;
+}
+
+.topic-links li {
+  cursor: pointer;
+}
+
+.topic-links li:hover {
+  text-decoration: underline;
+}
+
+.topic-more-btn {
+  margin-top: auto;
+  padding: 0;
+  border: none;
+  border-bottom: 1.5px solid #111111;
+  background: transparent;
+  font-size: 10px;
+  font-weight: 700;
+  color: #111111;
+  cursor: pointer;
+}
+
+.help-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  padding-top: 8px;
+}
+
+.contact-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 700;
+  color: #111111;
+  cursor: pointer;
+  margin-bottom: 4px;
+}
+
+.contact-hours {
+  font-size: 12px;
+  color: #222222;
+}
+
+.contact-note {
+  font-size: 11px;
+  color: #666666;
+  margin-top: 2px;
+}
+
+@media (max-width: 1100px) {
+  .help-topics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 900px) {
   .account-page {
     padding: 88px 20px 60px;
@@ -1180,6 +1508,13 @@ useSeoMeta({
   .action-pill,
   .pill-btn-outline {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .help-topics-grid,
+  .help-contact-grid {
+    grid-template-columns: 1fr;
   }
 }
 </style>
