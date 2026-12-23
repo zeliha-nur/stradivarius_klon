@@ -1,5 +1,6 @@
 <template>
   <div class="account-layout-wrapper">
+    <OrganismsHeader />
     <main class="account-main">
       <slot />
     </main>
