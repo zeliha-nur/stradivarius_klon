@@ -191,24 +191,21 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_1.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_1.webp",
+      "/images/triko/triko_2.webp",
+      "/images/triko/triko_3.webp",
+      "/images/triko/triko_4.webp",
+      "/images/triko/triko_5.webp"
     ],
     "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-10.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_1.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_2.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_3.webp" },
+      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_4.webp" },
+      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/triko/triko_5.webp" }
     ],
     "rating": 4.5,
     "inStock": true
@@ -553,22 +550,19 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_2.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_2.webp",
+      "/images/triko/triko_3.webp",
+      "/images/triko/triko_4.webp",
+      "/images/triko/triko_5.webp",
+      "/images/triko/triko_6.webp"
     ],
     "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_2.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_3.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_4.webp" }
     ],
     "rating": 4.5,
     "inStock": true
@@ -914,23 +908,20 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_3.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_3.webp",
+      "/images/triko/triko_4.webp",
+      "/images/triko/triko_5.webp",
+      "/images/triko/triko_6.webp",
+      "/images/triko/triko_7.webp"
     ],
     "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_3.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_4.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_5.webp" },
+      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_6.webp" }
     ],
     "rating": 4.5,
     "inStock": true
@@ -1277,24 +1268,21 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_4.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_4.webp",
+      "/images/triko/triko_5.webp",
+      "/images/triko/triko_6.webp",
+      "/images/triko/triko_7.webp",
+      "/images/triko/triko_8.webp"
     ],
     "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-10.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_4.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_5.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_6.webp" },
+      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_7.webp" },
+      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/triko/triko_8.webp" }
     ],
     "rating": 4.5,
     "inStock": true
@@ -1641,22 +1629,19 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_5.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_5.webp",
+      "/images/triko/triko_6.webp",
+      "/images/triko/triko_7.webp",
+      "/images/triko/triko_8.webp",
+      "/images/triko/triko_9.webp"
     ],
     "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_5.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_6.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_7.webp" }
     ],
     "rating": 4.5,
     "inStock": true
@@ -2002,23 +1987,20 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_6.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_6.webp",
+      "/images/triko/triko_7.webp",
+      "/images/triko/triko_8.webp",
+      "/images/triko/triko_9.webp",
+      "/images/triko/triko_10.webp"
     ],
     "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_6.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_7.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_8.webp" },
+      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_9.webp" }
     ],
     "rating": 4.5,
     "inStock": false
@@ -2365,24 +2347,21 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_7.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_7.webp",
+      "/images/triko/triko_8.webp",
+      "/images/triko/triko_9.webp",
+      "/images/triko/triko_10.webp",
+      "/images/triko/triko_1.webp"
     ],
     "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-10.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_7.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_8.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_9.webp" },
+      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_10.webp" },
+      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/triko/triko_1.webp" }
     ],
     "rating": 4.5,
     "inStock": true
@@ -2729,22 +2708,19 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_8.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_8.webp",
+      "/images/triko/triko_9.webp",
+      "/images/triko/triko_10.webp",
+      "/images/triko/triko_1.webp",
+      "/images/triko/triko_2.webp"
     ],
     "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_8.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_9.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_10.webp" }
     ],
     "rating": 4.5,
     "inStock": true
@@ -3090,23 +3066,20 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_9.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_9.webp",
+      "/images/triko/triko_10.webp",
+      "/images/triko/triko_1.webp",
+      "/images/triko/triko_2.webp",
+      "/images/triko/triko_3.webp"
     ],
     "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_9.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_10.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_1.webp" },
+      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_2.webp" }
     ],
     "rating": 4.5,
     "inStock": true
@@ -3453,24 +3426,20 @@
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": ["XS", "S", "M", "L", "XL"],
+    "image": "/images/triko/triko_10.webp",
     "gallery": [
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/triko/triko_10.webp",
+      "/images/triko/triko_1.webp",
+      "/images/triko/triko_2.webp",
+      "/images/triko/triko_3.webp",
+      "/images/triko/triko_4.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-10.jpg" }
+      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_10.webp" },
+      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_1.webp" },
+      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_2.webp" },
+      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_3.webp" }
     ],
     "rating": 4.5,
     "inStock": true
