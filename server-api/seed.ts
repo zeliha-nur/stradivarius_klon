@@ -37,17 +37,31 @@ const sampleImages = [
 ]
 
 // Jean kategorisindeki 10 ürünün özel görsel ve fiyat listesi
-const jeanOverrides: Record<number, { image: string; price: number }> = {
-  1:  { image: '/images/d-80_barel_fit_ana_görsel.webp', price: 2190 },
-  11: { image: '/images/jean_2.webp', price: 2190 },
-  21: { image: '/images/jean_3.webp', price: 2190 },
-  31: { image: '/images/jean_4.webp', price: 1990 },
-  41: { image: '/images/jean_5.webp', price: 2190 },
-  51: { image: '/images/jean_6.webp', price: 1990 },
-  61: { image: '/images/jean_7.webp', price: 2190 },
-  71: { image: '/images/jean_8.webp', price: 2190 },
-  81: { image: '/images/jean_9.webp', price: 2190 },
-  91: { image: '/images/jean_10.webp', price: 1990 }
+const jeanOverrides: Record<number, { image: string; price: number; gallery?: string[] }> = {
+  1: {
+    image: '/images/jean/d-80_barel_fit_ana_görsel.webp',
+    price: 2190,
+    gallery: [
+      '/images/jean/d-80_barel_fit_ana_görsel.webp',
+      '/images/jean/d80_2.webp',
+      '/images/jean/d80_3.webp',
+      '/images/jean/d80_4.webp',
+      '/images/jean/d80_5.webp',
+      '/images/jean/d80_6.webp',
+      '/images/jean/d80_7.webp',
+      '/images/jean/d80_8.webp',
+      '/images/jean/d80_9.webp'
+    ]
+  },
+  11: { image: '/images/jean/jean_2.webp', price: 2190 },
+  21: { image: '/images/jean/jean_3.webp', price: 2190 },
+  31: { image: '/images/jean/jean_4.webp', price: 1990 },
+  41: { image: '/images/jean/jean_5.webp', price: 2190 },
+  51: { image: '/images/jean/jean_6.webp', price: 1990 },
+  61: { image: '/images/jean/jean_7.webp', price: 2190 },
+  71: { image: '/images/jean/jean_8.webp', price: 2190 },
+  81: { image: '/images/jean/jean_9.webp', price: 2190 },
+  91: { image: '/images/jean/jean_10.webp', price: 1990 }
 }
 
 const colorPalette = [
@@ -105,9 +119,11 @@ const products = Array.from({ length: 100 }, (_, i) => {
     materialOuter: cat.slug === 'jean' ? '%99 pamuk, %1 elastan' : '%65 polyester, %30 viskoz, %5 elastan',
     materialLining: '%100 pamuk',
     sizes,
-    gallery: customJean
-      ? [customJean.image, ...Array.from({ length: 8 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!)]
-      : Array.from({ length: 9 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!),
+    gallery: customJean?.gallery
+      ? customJean.gallery
+      : customJean
+        ? [customJean.image, ...Array.from({ length: 8 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!)]
+        : Array.from({ length: 9 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!),
     colors: variants.map((v) => v.hex),
     colorVariants: variants,
     rating: Number((4 + (i % 10) * 0.1).toFixed(1)),
@@ -122,7 +138,7 @@ const campaigns = [
 ]
 
 const banners = [
-  { id: 1, title: 'Yeni Sezon Koleksiyonu', subtitle: 'D80 Barrel Fit & Yeni Denimler', image: '/images/d-80_barel_fit_ana_görsel.webp', link: '/category/jean' },
+  { id: 1, title: 'Yeni Sezon Koleksiyonu', subtitle: 'D80 Barrel Fit & Yeni Denimler', image: '/images/jean/d-80_barel_fit_ana_görsel.webp', link: '/category/jean' },
   { id: 2, title: 'Night Out', subtitle: 'Gece stiline özel parçalar', image: '/images/latest/latest-06.jpg', link: '/category/elbise' }
 ]
 
