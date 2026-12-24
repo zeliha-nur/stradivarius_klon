@@ -38,16 +38,16 @@ const sampleImages = [
 
 // Jean kategorisindeki 10 ürünün özel görsel ve fiyat listesi
 const jeanOverrides: Record<number, { image: string; price: number }> = {
-  1:  { image: '/images/products/d-80_barel_fit_ana_görsel_2.webp', price: 2190 },
-  11: { image: '/images/products/jean_2.webp', price: 2190 },
-  21: { image: '/images/products/jean_3.webp', price: 2190 },
-  31: { image: '/images/products/jean_4.webp', price: 1990 },
-  41: { image: '/images/products/jean_5.webp', price: 2190 },
-  51: { image: '/images/products/jean_6.webp', price: 1990 },
-  61: { image: '/images/products/jean_7.webp', price: 2190 },
-  71: { image: '/images/products/jean_8.webp', price: 2190 },
-  81: { image: '/images/products/jean_9.webp', price: 2190 },
-  91: { image: '/images/products/jean_10.webp', price: 1990 }
+  1:  { image: '/images/d-80_barel_fit_ana_görsel.webp', price: 2190 },
+  11: { image: '/images/jean_2.webp', price: 2190 },
+  21: { image: '/images/jean_3.webp', price: 2190 },
+  31: { image: '/images/jean_4.webp', price: 1990 },
+  41: { image: '/images/jean_5.webp', price: 2190 },
+  51: { image: '/images/jean_6.webp', price: 1990 },
+  61: { image: '/images/jean_7.webp', price: 2190 },
+  71: { image: '/images/jean_8.webp', price: 2190 },
+  81: { image: '/images/jean_9.webp', price: 2190 },
+  91: { image: '/images/jean_10.webp', price: 1990 }
 }
 
 const colorPalette = [
@@ -122,7 +122,7 @@ const campaigns = [
 ]
 
 const banners = [
-  { id: 1, title: 'Yeni Sezon Koleksiyonu', subtitle: 'D80 Barrel Fit & Yeni Denimler', image: '/images/products/d-80_barel_fit_ana_görsel_2.webp', link: '/category/jean' },
+  { id: 1, title: 'Yeni Sezon Koleksiyonu', subtitle: 'D80 Barrel Fit & Yeni Denimler', image: '/images/d-80_barel_fit_ana_görsel.webp', link: '/category/jean' },
   { id: 2, title: 'Night Out', subtitle: 'Gece stiline özel parçalar', image: '/images/latest/latest-06.jpg', link: '/category/elbise' }
 ]
 
