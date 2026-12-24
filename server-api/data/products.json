@@ -126,7 +126,7 @@
     "id": 3,
     "slug": "saten-midi-elbise-3",
     "title": "Saten midi elbise",
-    "price": 3990,
+    "price": 1190,
     "image": "/images/elbise/elbise_1.webp",
     "category": "elbise",
     "brand": "night-out",
@@ -245,7 +245,7 @@
     "id": 5,
     "slug": "basic-pamuklu-tisort-5",
     "title": "Basic pamuklu tişört",
-    "price": 2190,
+    "price": 1290,
     "image": "/images/tişört/tişört_1.webp",
     "category": "tisort",
     "brand": "casual-edit",
@@ -369,9 +369,9 @@
     "id": 7,
     "slug": "oversize-poplin-gomlek-7",
     "title": "Oversize poplin gömlek",
-    "price": 3990,
+    "price": 1590,
     "badge": "YENİ",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/gömlek/gömlek_1.webp",
     "category": "gomlek",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -388,15 +388,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_1.webp",
+      "/images/gömlek/gömlek_2.webp",
+      "/images/gömlek/gömlek_3.webp",
+      "/images/gömlek/gömlek_4.webp",
+      "/images/gömlek/gömlek_5.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -407,17 +403,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_1.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_2.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_3.webp"
       }
     ],
     "rating": 4.6,
@@ -751,8 +747,8 @@
     "id": 13,
     "slug": "buzgulu-mini-elbise-13",
     "title": "Büzgülü mini elbise",
-    "price": 1190,
-    "oldPrice": 1590,
+    "price": 1490,
+    "oldPrice": 1890,
     "badge": "İNDİRİM",
     "image": "/images/elbise/elbise_2.webp",
     "category": "elbise",
@@ -865,7 +861,7 @@
     "id": 15,
     "slug": "oversize-baskili-tisort-15",
     "title": "Oversize baskılı tişört",
-    "price": 1590,
+    "price": 1390,
     "image": "/images/tişört/tişört_2.webp",
     "category": "tisort",
     "brand": "minimal-line",
@@ -984,10 +980,10 @@
     "id": 17,
     "slug": "keten-karisimli-gomlek-17",
     "title": "Keten karışımlı gömlek",
-    "price": 1990,
-    "oldPrice": 2390,
+    "price": 1690,
+    "oldPrice": 2090,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/gömlek/gömlek_2.webp",
     "category": "gomlek",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -1004,15 +1000,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_2.webp",
+      "/images/gömlek/gömlek_3.webp",
+      "/images/gömlek/gömlek_4.webp",
+      "/images/gömlek/gömlek_5.webp",
+      "/images/gömlek/gömlek_6.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -1024,22 +1016,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_2.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_3.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_4.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/gömlek/gömlek_5.webp"
       }
     ],
     "rating": 4.6,
@@ -1368,7 +1360,7 @@
     "id": 23,
     "slug": "ribanali-uzun-elbise-23",
     "title": "Ribanalı uzun elbise",
-    "price": 1190,
+    "price": 1690,
     "image": "/images/elbise/elbise_3.webp",
     "category": "elbise",
     "brand": "minimal-line",
@@ -1492,8 +1484,8 @@
     "id": 25,
     "slug": "fitilli-kisa-kol-tisort-25",
     "title": "Fitilli kısa kol tişört",
-    "price": 1590,
-    "oldPrice": 1990,
+    "price": 1490,
+    "oldPrice": 1890,
     "badge": "İNDİRİM",
     "image": "/images/tişört/tişört_3.webp",
     "category": "tisort",
@@ -1606,8 +1598,8 @@
     "id": 27,
     "slug": "cizgili-klasik-gomlek-27",
     "title": "Çizgili klasik gömlek",
-    "price": 1990,
-    "image": "/images/latest/latest-06.jpg",
+    "price": 1790,
+    "image": "/images/gömlek/gömlek_3.webp",
     "category": "gomlek",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -1624,15 +1616,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_3.webp",
+      "/images/gömlek/gömlek_4.webp",
+      "/images/gömlek/gömlek_5.webp",
+      "/images/gömlek/gömlek_6.webp",
+      "/images/gömlek/gömlek_7.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -1645,27 +1633,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_3.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_4.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_5.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/gömlek/gömlek_6.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/gömlek/gömlek_7.webp"
       }
     ],
     "rating": 4.6,
@@ -1990,8 +1978,8 @@
     "id": 33,
     "slug": "v-yaka-drapeli-elbise-33",
     "title": "V yaka drapeli elbise",
-    "price": 1190,
-    "oldPrice": 1590,
+    "price": 1890,
+    "oldPrice": 2290,
     "badge": "İNDİRİM",
     "image": "/images/elbise/elbise_4.webp",
     "category": "elbise",
@@ -2235,10 +2223,10 @@
     "id": 37,
     "slug": "saten-dugmeli-gomlek-37",
     "title": "Saten düğmeli gömlek",
-    "price": 1990,
-    "oldPrice": 2390,
+    "price": 1890,
+    "oldPrice": 2290,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/gömlek/gömlek_4.webp",
     "category": "gomlek",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -2255,15 +2243,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_4.webp",
+      "/images/gömlek/gömlek_5.webp",
+      "/images/gömlek/gömlek_6.webp",
+      "/images/gömlek/gömlek_7.webp",
+      "/images/gömlek/gömlek_8.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -2274,17 +2258,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_4.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_5.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_6.webp"
       }
     ],
     "rating": 4.6,
@@ -2618,7 +2602,7 @@
     "id": 43,
     "slug": "askili-keten-elbise-43",
     "title": "Askılı keten elbise",
-    "price": 1190,
+    "price": 1990,
     "badge": "YENİ",
     "image": "/images/elbise/elbise_5.webp",
     "category": "elbise",
@@ -2731,8 +2715,8 @@
     "id": 45,
     "slug": "bisiklet-yaka-tisort-45",
     "title": "Bisiklet yaka tişört",
-    "price": 1590,
-    "oldPrice": 1990,
+    "price": 1790,
+    "oldPrice": 2190,
     "badge": "İNDİRİM",
     "image": "/images/tişört/tişört_5.webp",
     "category": "tisort",
@@ -2853,7 +2837,7 @@
     "slug": "kisa-kesim-gomlek-47",
     "title": "Kısa kesim gömlek",
     "price": 1990,
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/gömlek/gömlek_5.webp",
     "category": "gomlek",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -2870,15 +2854,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_5.webp",
+      "/images/gömlek/gömlek_6.webp",
+      "/images/gömlek/gömlek_7.webp",
+      "/images/gömlek/gömlek_8.webp",
+      "/images/gömlek/gömlek_9.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -2890,22 +2870,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_5.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_6.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_7.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/gömlek/gömlek_8.webp"
       }
     ],
     "rating": 4.6,
@@ -3235,8 +3215,8 @@
     "id": 53,
     "slug": "saten-midi-elbise-53",
     "title": "Saten midi elbise",
-    "price": 1190,
-    "oldPrice": 1590,
+    "price": 2190,
+    "oldPrice": 2590,
     "badge": "İNDİRİM",
     "image": "/images/elbise/elbise_6.webp",
     "category": "elbise",
@@ -3361,7 +3341,7 @@
     "id": 55,
     "slug": "basic-pamuklu-tisort-55",
     "title": "Basic pamuklu tişört",
-    "price": 1590,
+    "price": 1890,
     "badge": "YENİ",
     "image": "/images/tişört/tişört_6.webp",
     "category": "tisort",
@@ -3474,10 +3454,10 @@
     "id": 57,
     "slug": "oversize-poplin-gomlek-57",
     "title": "Oversize poplin gömlek",
-    "price": 1990,
-    "oldPrice": 2390,
+    "price": 2190,
+    "oldPrice": 2590,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/gömlek/gömlek_6.webp",
     "category": "gomlek",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -3494,15 +3474,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_6.webp",
+      "/images/gömlek/gömlek_7.webp",
+      "/images/gömlek/gömlek_8.webp",
+      "/images/gömlek/gömlek_9.webp",
+      "/images/gömlek/gömlek_10.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -3515,27 +3491,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_6.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_7.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_8.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/gömlek/gömlek_9.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/gömlek/gömlek_10.webp"
       }
     ],
     "rating": 4.6,
@@ -3858,7 +3834,7 @@
     "id": 63,
     "slug": "buzgulu-mini-elbise-63",
     "title": "Büzgülü mini elbise",
-    "price": 1190,
+    "price": 2390,
     "image": "/images/elbise/elbise_7.webp",
     "category": "elbise",
     "brand": "minimal-line",
@@ -3977,8 +3953,8 @@
     "id": 65,
     "slug": "oversize-baskili-tisort-65",
     "title": "Oversize baskılı tişört",
-    "price": 1590,
-    "oldPrice": 1990,
+    "price": 1990,
+    "oldPrice": 2390,
     "badge": "İNDİRİM",
     "image": "/images/tişört/tişört_7.webp",
     "category": "tisort",
@@ -4103,9 +4079,9 @@
     "id": 67,
     "slug": "keten-karisimli-gomlek-67",
     "title": "Keten karışımlı gömlek",
-    "price": 1990,
+    "price": 2290,
     "badge": "YENİ",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/gömlek/gömlek_7.webp",
     "category": "gomlek",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -4122,15 +4098,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_7.webp",
+      "/images/gömlek/gömlek_8.webp",
+      "/images/gömlek/gömlek_9.webp",
+      "/images/gömlek/gömlek_10.webp",
+      "/images/gömlek/gömlek_1.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -4141,17 +4113,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_7.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_8.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_9.webp"
       }
     ],
     "rating": 4.6,
@@ -4487,8 +4459,8 @@
     "id": 73,
     "slug": "ribanali-uzun-elbise-73",
     "title": "Ribanalı uzun elbise",
-    "price": 1190,
-    "oldPrice": 1590,
+    "price": 2590,
+    "oldPrice": 2990,
     "badge": "İNDİRİM",
     "image": "/images/elbise/elbise_8.webp",
     "category": "elbise",
@@ -4601,7 +4573,7 @@
     "id": 75,
     "slug": "fitilli-kisa-kol-tisort-75",
     "title": "Fitilli kısa kol tişört",
-    "price": 1590,
+    "price": 2190,
     "image": "/images/tişört/tişört_8.webp",
     "category": "tisort",
     "brand": "night-out",
@@ -4720,10 +4692,10 @@
     "id": 77,
     "slug": "cizgili-klasik-gomlek-77",
     "title": "Çizgili klasik gömlek",
-    "price": 1990,
-    "oldPrice": 2390,
+    "price": 2490,
+    "oldPrice": 2890,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/gömlek/gömlek_8.webp",
     "category": "gomlek",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -4740,15 +4712,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_8.webp",
+      "/images/gömlek/gömlek_9.webp",
+      "/images/gömlek/gömlek_10.webp",
+      "/images/gömlek/gömlek_1.webp",
+      "/images/gömlek/gömlek_2.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -4760,22 +4728,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_8.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_9.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_10.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/gömlek/gömlek_1.webp"
       }
     ],
     "rating": 4.6,
@@ -5104,7 +5072,7 @@
     "id": 83,
     "slug": "v-yaka-drapeli-elbise-83",
     "title": "V yaka drapeli elbise",
-    "price": 1190,
+    "price": 2790,
     "image": "/images/elbise/elbise_9.webp",
     "category": "elbise",
     "brand": "night-out",
@@ -5228,8 +5196,8 @@
     "id": 85,
     "slug": "v-yaka-basic-tisort-85",
     "title": "V yaka basic tişört",
-    "price": 1590,
-    "oldPrice": 1990,
+    "price": 2390,
+    "oldPrice": 2790,
     "badge": "İNDİRİM",
     "image": "/images/tişört/tişört_9.webp",
     "category": "tisort",
@@ -5342,8 +5310,8 @@
     "id": 87,
     "slug": "saten-dugmeli-gomlek-87",
     "title": "Saten düğmeli gömlek",
-    "price": 1990,
-    "image": "/images/latest/latest-06.jpg",
+    "price": 2690,
+    "image": "/images/gömlek/gömlek_9.webp",
     "category": "gomlek",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -5360,15 +5328,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_9.webp",
+      "/images/gömlek/gömlek_10.webp",
+      "/images/gömlek/gömlek_1.webp",
+      "/images/gömlek/gömlek_2.webp",
+      "/images/gömlek/gömlek_3.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -5381,27 +5345,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_9.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_10.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_1.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/gömlek/gömlek_2.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/gömlek/gömlek_3.webp"
       }
     ],
     "rating": 4.6,
@@ -5726,8 +5690,8 @@
     "id": 93,
     "slug": "askili-keten-elbise-93",
     "title": "Askılı keten elbise",
-    "price": 1190,
-    "oldPrice": 1590,
+    "price": 2990,
+    "oldPrice": 3390,
     "badge": "İNDİRİM",
     "image": "/images/elbise/elbise_10.webp",
     "category": "elbise",
@@ -5841,7 +5805,7 @@
     "id": 95,
     "slug": "bisiklet-yaka-tisort-95",
     "title": "Bisiklet yaka tişört",
-    "price": 1590,
+    "price": 2590,
     "image": "/images/tişört/tişört_10.webp",
     "category": "tisort",
     "brand": "minimal-line",
@@ -5959,10 +5923,10 @@
     "id": 97,
     "slug": "kisa-kesim-gomlek-97",
     "title": "Kısa kesim gömlek",
-    "price": 1990,
-    "oldPrice": 2390,
+    "price": 2790,
+    "oldPrice": 3190,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/gömlek/gömlek_10.webp",
     "category": "gomlek",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -5979,36 +5943,38 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/gömlek/gömlek_10.webp",
+      "/images/gömlek/gömlek_1.webp",
+      "/images/gömlek/gömlek_2.webp",
+      "/images/gömlek/gömlek_3.webp",
+      "/images/gömlek/gömlek_4.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3"
+      "#5a7fa3",
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/gömlek/gömlek_10.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/gömlek/gömlek_1.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/gömlek/gömlek_2.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/gömlek/gömlek_3.webp"
       }
     ],
     "rating": 4.6,
