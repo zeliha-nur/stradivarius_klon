@@ -9,7 +9,26 @@ interface CatalogProduct {
   category?: string
   description?: string
   images?: string[]
+  image?: string
+  thumbnail?: string
 }
+const categoryFallbackImages: Record<string, string[]> = {
+  jean: ['/images/latest/latest-06.jpg', '/images/latest/latest-08.jpg', '/images/latest/latest-01.jpg'],
+  pantolon: ['/images/latest/latest-10.jpg', '/images/latest/latest-08.jpg', '/images/latest/latest-06.jpg'],
+  elbise: ['/images/latest/latest-09.jpg', '/images/latest/latest-06.jpg', '/images/latest/latest-10.jpg'],
+  ceket: ['/images/latest/latest-01.jpg', '/images/latest/latest-09.jpg', '/images/latest/latest-08.jpg'],
+  triko: ['/images/latest/latest-10.jpg', '/images/latest/latest-09.jpg', '/images/latest/latest-01.jpg'],
+  ayakkabi: ['/images/latest/latest-08.jpg', '/images/latest/latest-01.jpg', '/images/latest/latest-06.jpg'],
+  aksesuar: ['/images/latest/latest-09.jpg', '/images/latest/latest-10.jpg', '/images/latest/latest-08.jpg']
+}
+
+const defaultFallbackImages = [
+  '/images/latest/latest-01.jpg',
+  '/images/latest/latest-06.jpg',
+  '/images/latest/latest-08.jpg',
+  '/images/latest/latest-09.jpg',
+  '/images/latest/latest-10.jpg'
+]
 
 const cartStore = useCartStore()
 const { favorites, toggleFavorite } = useUserData()
@@ -170,7 +189,25 @@ function formatPrice(price: number): string {
 }
 
 function getProductImage(product: CatalogProduct): string {
-  return product.images?.[0] || '/images/latest/latest-01.jpg'
+  const candidates = [
+    ...(Array.isArray(product.images) ? product.images : []),
+    product.image,
+    product.thumbnail
+  ].filter((src): src is string => typeof src === 'string' && src.trim().length > 0)
+
+  const firstCandidate = candidates[0]
+  if (firstCandidate) {
+    return firstCandidate
+  }
+
+  const key = (product.category ?? '').toLowerCase()
+  const matchedCategory = Object.keys(categoryFallbackImages).find((k) => key.includes(k))
+  const pool: string[] =
+    (matchedCategory ? categoryFallbackImages[matchedCategory] : undefined) ??
+    defaultFallbackImages
+
+  const numericId = Number(String(product.id).replace(/\D/g, '')) || 0
+  return pool[numericId % pool.length] ?? '/images/latest/latest-01.jpg'
 }
 
 function isFavorited(productId: string | number): boolean {
