@@ -17,8 +17,8 @@ const viewMode = ref<'editorial' | 'grid2' | 'grid4'>('editorial')
 const showFilterPanel = ref(false)
 const addedToast = ref('')
 
-// Beyaz arka planlı (light theme) kategoriler
-const isLightCategory = computed(() => slug.value === 'pantolon')
+// Sadece 'jean' gri arka planlı, diğer TÜM kategoriler beyaz arka planlı (light theme)
+const isLightCategory = computed(() => slug.value !== 'jean')
 
 const subFiltersByCategory: Record<string, string[]> = {
   jean: [
@@ -388,7 +388,7 @@ useSeoMeta({
   font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
 }
 
-/* Sabit parallax beton doku katmanı (Jean gibi koyu arka planlı kategoriler) */
+/* Sabit parallax beton doku katmanı (Sadece Jean) */
 .category-page::before {
   content: '';
   position: fixed;
@@ -406,7 +406,7 @@ useSeoMeta({
   will-change: transform;
 }
 
-/* Beyaz Arka Planlı Tema (Pantolon) */
+/* Beyaz Arka Planlı Tema (Jean dışındaki tüm kategoriler) */
 .category-page.theme-light {
   background-color: #ffffff;
   color: #111111;
@@ -656,7 +656,7 @@ useSeoMeta({
   grid-column: span 1;
 }
 
-/* Pantolon özel düzeni: ilk 2 ürün tam genişlik (boşluksuz), sonrakiler birbirine yakın ortalanmış 2'li */
+/* Beyaz tema özel düzeni: ilk 2 ürün tam genişlik (boşluksuz), sonrakiler birbirine yakın ortalanmış 2'li */
 .products-flow.pantolon-flow {
   gap: 32px 16px;
   padding-top: 0;

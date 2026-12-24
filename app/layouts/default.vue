@@ -6,7 +6,7 @@ const { favorites } = useUserData()
 const route = useRoute()
 const isHomePage = computed(() => route.path === '/')
 const isCategoryPage = computed(() => route.path.startsWith('/category/'))
-const isLightHeader = computed(() => route.path === '/category/pantolon')
+const isLightHeader = computed(() => isCategoryPage.value && route.path !== '/category/jean')
 const isSolidHeader = computed(() => !isHomePage.value && !isCategoryPage.value)
 
 const isMenuOpen = ref(false)
@@ -184,7 +184,7 @@ async function handleDrawerSearch() {
 
 <template>
   <div class="layout-default">
-    <!-- Ana sayfa ve kategori sayfalarında şeffaf, diğer sayfalarda beyaz zeminli üst menü -->
+    <!-- Ana sayfa ve /category/jean sayfasında şeffaf + beyaz; diğer kategori sayfalarında şeffaf + siyah; diğer sayfalarda beyaz zemin + siyah header -->
     <header class="site-header" :class="{ 'is-solid': isSolidHeader, 'is-light': isLightHeader }">
       <div class="header-left">
         <button class="menu-btn" aria-label="Menü" @click="isMenuOpen = true">
@@ -569,7 +569,7 @@ async function handleDrawerSearch() {
   color: #111111;
 }
 
-/* Pantolon gibi beyaz arka planlı kategori sayfalarında şeffaf + siyah yazı/ikon header */
+/* Jean dışındaki tüm kategori sayfalarında şeffaf + siyah yazı/ikon header */
 .site-header.is-light {
   background: transparent;
   color: #111111;
