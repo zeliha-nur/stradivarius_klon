@@ -14,7 +14,14 @@
     "description": "D80 barrel fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean/d-80_barel_fit_ana_görsel.webp",
       "/images/jean/d80_2.webp",
@@ -26,11 +33,27 @@
       "/images/jean/d80_8.webp",
       "/images/jean/d80_9.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean/d-80_barel_fit_ana_görsel.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean/d-80_barel_fit_ana_görsel.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -49,7 +72,14 @@
     "description": "Dik yakalı balon ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_1.webp",
       "/images/latest/latest-06.jpg",
@@ -61,12 +91,33 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_1.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_1.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -85,7 +136,13 @@
     "description": "Deri topuklu bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -97,13 +154,39 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": true
@@ -123,7 +206,13 @@
     "description": "Kruvaze düğmeli yün ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_1.webp",
       "/images/ceket/ceket_2.webp",
@@ -131,11 +220,27 @@
       "/images/ceket/ceket_4.webp",
       "/images/ceket/ceket_5.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_1.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_2.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_3.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_1.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_2.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_3.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": true
@@ -154,7 +259,13 @@
     "description": "Suni deri düz stretch bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -166,12 +277,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": true
@@ -181,7 +313,7 @@
     "slug": "d92-straight-fit-geniş-paça-jean-6",
     "title": "D92 Straight fit geniş paça jean",
     "price": 1990,
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_1.webp",
     "category": "triko",
     "brand": "basic-essentials",
     "tag": "NEW COLLECTION",
@@ -190,8 +322,13 @@
     "description": "D92 Straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_1.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_1.webp",
       "/images/triko/triko_2.webp",
@@ -199,13 +336,39 @@
       "/images/triko/triko_4.webp",
       "/images/triko/triko_5.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_1.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_2.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_3.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_4.webp" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/triko/triko_5.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_1.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_2.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_3.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/triko/triko_4.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/triko/triko_5.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": true
@@ -225,7 +388,13 @@
     "description": "Suni deri topuklu bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -237,11 +406,27 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": true
@@ -260,7 +445,13 @@
     "description": "D80 barrel fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -272,12 +463,33 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": true
@@ -296,7 +508,13 @@
     "description": "Dik yaka kaşe ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -308,13 +526,39 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": true
@@ -334,7 +578,13 @@
     "description": "Kıvrık belli düz kesim pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -346,11 +596,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": true
@@ -369,7 +635,14 @@
     "description": "D92 straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean_2.webp",
       "/images/latest/latest-01.jpg",
@@ -381,12 +654,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean_2.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean_2.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -405,7 +699,14 @@
     "description": "Bengalina yüksek bel çan pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_2.webp",
       "/images/latest/latest-06.jpg",
@@ -417,13 +718,39 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_2.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_2.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -444,7 +771,13 @@
     "description": "Saten askılı midi elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -456,11 +789,27 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": true
@@ -479,7 +828,13 @@
     "description": "Oversize suni deri biker ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_2.webp",
       "/images/ceket/ceket_3.webp",
@@ -487,12 +842,33 @@
       "/images/ceket/ceket_5.webp",
       "/images/ceket/ceket_6.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_2.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_3.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_4.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/ceket/ceket_5.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_2.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_3.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_4.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/ceket/ceket_5.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": true
@@ -511,7 +887,13 @@
     "description": "Fitted fit basic t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -523,13 +905,39 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": true
@@ -540,7 +948,7 @@
     "title": "V yaka düğmeli hırka",
     "price": 1790,
     "badge": "YENİ",
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_2.webp",
     "category": "triko",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
@@ -549,8 +957,13 @@
     "description": "V yaka düğmeli hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_2.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_2.webp",
       "/images/triko/triko_3.webp",
@@ -558,11 +971,27 @@
       "/images/triko/triko_5.webp",
       "/images/triko/triko_6.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_2.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_3.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_4.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_2.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_3.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_4.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": true
@@ -583,7 +1012,13 @@
     "description": "Saten dökümlü gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -595,12 +1030,33 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": true
@@ -619,7 +1075,13 @@
     "description": "Yırtmaçlı denim midi etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -631,13 +1093,39 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": true
@@ -657,7 +1145,13 @@
     "description": "Kalın tabanlı chelsea bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -669,11 +1163,27 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": true
@@ -692,7 +1202,13 @@
     "description": "Metal tokalı deri kemer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -704,12 +1220,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": true
@@ -728,7 +1265,14 @@
     "description": "D91 düşük bel geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean_3.webp",
       "/images/latest/latest-01.jpg",
@@ -740,13 +1284,39 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean_3.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean_3.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -766,7 +1336,14 @@
     "description": "Düşük bel barrel jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_3.webp",
       "/images/latest/latest-06.jpg",
@@ -778,11 +1355,27 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_3.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_3.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -801,7 +1394,13 @@
     "description": "Triko bodycon elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -813,12 +1412,33 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": false
@@ -837,7 +1457,13 @@
     "description": "Kruveze kesim blazer ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_3.webp",
       "/images/ceket/ceket_4.webp",
@@ -845,13 +1471,39 @@
       "/images/ceket/ceket_6.webp",
       "/images/ceket/ceket_7.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_3.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_4.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_5.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/ceket/ceket_6.webp" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/ceket/ceket_7.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_3.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_4.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_5.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/ceket/ceket_6.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/ceket/ceket_7.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": true
@@ -872,7 +1524,13 @@
     "description": "Baskılı oversize t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -884,11 +1542,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": true
@@ -898,7 +1572,7 @@
     "slug": "çizgili-oversize-triko-26",
     "title": "Çizgili oversize triko",
     "price": 1790,
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_3.webp",
     "category": "triko",
     "brand": "str-denim",
     "tag": "NEW COLLECTION",
@@ -907,8 +1581,13 @@
     "description": "Çizgili oversize triko. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_3.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_3.webp",
       "/images/triko/triko_4.webp",
@@ -916,12 +1595,33 @@
       "/images/triko/triko_6.webp",
       "/images/triko/triko_7.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_3.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_4.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_5.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_6.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_3.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_4.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_5.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/triko/triko_6.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": true
@@ -940,7 +1640,13 @@
     "description": "Çizgili boyfriend gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -952,13 +1658,39 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": true
@@ -978,7 +1710,13 @@
     "description": "Suni deri kalem etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -990,11 +1728,27 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": true
@@ -1015,7 +1769,13 @@
     "description": "Klasik rugan loafer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -1027,12 +1787,33 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": true
@@ -1051,7 +1832,13 @@
     "description": "Oversize kaşkol atkı. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -1063,13 +1850,39 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": true
@@ -1089,7 +1902,14 @@
     "description": "Çapraz belli baggy jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean_4.webp",
       "/images/latest/latest-01.jpg",
@@ -1101,11 +1921,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean_4.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean_4.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -1124,7 +1960,14 @@
     "description": "Düşük bel barrel jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_4.webp",
       "/images/latest/latest-06.jpg",
@@ -1136,12 +1979,33 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_4.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_4.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -1162,7 +2026,13 @@
     "description": "Oversize gömlek elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -1174,13 +2044,39 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": true
@@ -1200,7 +2096,13 @@
     "description": "Kısa kaşe ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_4.webp",
       "/images/ceket/ceket_5.webp",
@@ -1208,11 +2110,27 @@
       "/images/ceket/ceket_7.webp",
       "/images/ceket/ceket_8.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_4.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_5.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_6.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_4.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_5.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_6.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": false
@@ -1231,7 +2149,13 @@
     "description": "Dantel yakalı uzun kollu üst. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -1243,12 +2167,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": true
@@ -1258,7 +2203,7 @@
     "slug": "balıkçı-yaka-fitilli-kazak-36",
     "title": "Balıkçı yaka fitilli kazak",
     "price": 1790,
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_4.webp",
     "category": "triko",
     "brand": "str-teen",
     "tag": "NEW COLLECTION",
@@ -1267,8 +2212,13 @@
     "description": "Balıkçı yaka fitilli kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_4.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_4.webp",
       "/images/triko/triko_5.webp",
@@ -1276,13 +2226,39 @@
       "/images/triko/triko_7.webp",
       "/images/triko/triko_8.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_4.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_5.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_6.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_7.webp" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/triko/triko_8.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_4.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_5.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_6.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/triko/triko_7.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/triko/triko_8.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": true
@@ -1303,7 +2279,13 @@
     "description": "Kısa kesim keten gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -1315,11 +2297,27 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": true
@@ -1338,7 +2336,13 @@
     "description": "Saten biyeli midi etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -1350,12 +2354,33 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": true
@@ -1374,7 +2399,13 @@
     "description": "Düz günlük sneaker. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -1386,13 +2417,39 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": true
@@ -1412,7 +2469,13 @@
     "description": "Altın kaplama halka küpe. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -1424,11 +2487,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": true
@@ -1447,7 +2526,14 @@
     "description": "D85 mom fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean_5.webp",
       "/images/latest/latest-01.jpg",
@@ -1459,12 +2545,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean_5.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean_5.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -1483,7 +2590,14 @@
     "description": "Straight fit suni deri pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_5.webp",
       "/images/latest/latest-06.jpg",
@@ -1495,13 +2609,39 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_5.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_5.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -1521,7 +2661,13 @@
     "description": "Asimetrik kesim gece elbisesi. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -1533,11 +2679,27 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": true
@@ -1556,7 +2718,13 @@
     "description": "Yıkamalı denim ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_5.webp",
       "/images/ceket/ceket_6.webp",
@@ -1564,12 +2732,33 @@
       "/images/ceket/ceket_8.webp",
       "/images/ceket/ceket_9.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_5.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_6.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_7.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/ceket/ceket_8.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_5.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_6.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_7.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/ceket/ceket_8.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": true
@@ -1590,7 +2779,13 @@
     "description": "Kare yaka fitilli t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -1602,13 +2797,39 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": false
@@ -1619,7 +2840,7 @@
     "title": "Kısa kesim örgü hırka",
     "price": 1790,
     "badge": "YENİ",
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_5.webp",
     "category": "triko",
     "brand": "basic-essentials",
     "tag": "NEW COLLECTION",
@@ -1628,8 +2849,13 @@
     "description": "Kısa kesim örgü hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_5.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_5.webp",
       "/images/triko/triko_6.webp",
@@ -1637,11 +2863,27 @@
       "/images/triko/triko_8.webp",
       "/images/triko/triko_9.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_5.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_6.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_7.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_5.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_6.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_7.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": true
@@ -1660,7 +2902,13 @@
     "description": "Fiyonk yakalı bluz. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -1672,12 +2920,33 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": true
@@ -1696,7 +2965,13 @@
     "description": "Fırfırlı kısa etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -1708,13 +2983,39 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": true
@@ -1735,7 +3036,13 @@
     "description": "İnce bantlı topuklu sandalet. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -1747,11 +3054,27 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": true
@@ -1770,7 +3093,13 @@
     "description": "Güneş gözlüğü klasik çerçeve. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -1782,12 +3111,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": true
@@ -1806,7 +3156,14 @@
     "description": "D80 barrel fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean_6.webp",
       "/images/latest/latest-01.jpg",
@@ -1818,13 +3175,39 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean_6.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean_6.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -1844,7 +3227,14 @@
     "description": "Kemerli dökümlü düz kesim pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_6.webp",
       "/images/latest/latest-06.jpg",
@@ -1856,11 +3246,27 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_6.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_6.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -1881,7 +3287,13 @@
     "description": "Dantel detaylı mini elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -1893,12 +3305,33 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": true
@@ -1917,7 +3350,13 @@
     "description": "Basic dik yaka suni kürk ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_6.webp",
       "/images/ceket/ceket_7.webp",
@@ -1925,13 +3364,39 @@
       "/images/ceket/ceket_9.webp",
       "/images/ceket/ceket_10.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_6.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_7.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_8.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/ceket/ceket_9.webp" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/ceket/ceket_10.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_6.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_7.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_8.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/ceket/ceket_9.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/ceket/ceket_10.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": true
@@ -1951,7 +3416,13 @@
     "description": "Kaşmir uzun kollu V yaka t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -1963,11 +3434,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": true
@@ -1977,7 +3464,7 @@
     "slug": "bisiklet-yaka-yumuşak-kazak-56",
     "title": "Bisiklet yaka yumuşak kazak",
     "price": 1790,
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_6.webp",
     "category": "triko",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
@@ -1986,8 +3473,13 @@
     "description": "Bisiklet yaka yumuşak kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_6.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_6.webp",
       "/images/triko/triko_7.webp",
@@ -1995,12 +3487,33 @@
       "/images/triko/triko_9.webp",
       "/images/triko/triko_10.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_6.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_7.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_8.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_9.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_6.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_7.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_8.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/triko/triko_9.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": false
@@ -2021,7 +3534,13 @@
     "description": "Poplin oversize gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -2033,13 +3552,39 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": true
@@ -2059,7 +3604,13 @@
     "description": "Kemerli mini pileli etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -2071,11 +3622,27 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": true
@@ -2094,7 +3661,13 @@
     "description": "Topuklu sivri burun çizme. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -2106,12 +3679,33 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": true
@@ -2130,7 +3724,13 @@
     "description": "Omuz askılı suni deri çanta. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -2142,13 +3742,39 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": true
@@ -2168,7 +3794,14 @@
     "description": "D92 straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean_7.webp",
       "/images/latest/latest-01.jpg",
@@ -2180,11 +3813,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean_7.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean_7.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -2203,7 +3852,14 @@
     "description": "Ayarlanabilir düğmeli klasik pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_7.webp",
       "/images/latest/latest-06.jpg",
@@ -2215,12 +3871,33 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_7.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_7.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -2239,7 +3916,13 @@
     "description": "Saten askılı midi elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -2251,13 +3934,39 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": true
@@ -2277,7 +3986,13 @@
     "description": "Oversize suni deri biker ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_7.webp",
       "/images/ceket/ceket_8.webp",
@@ -2285,11 +4000,27 @@
       "/images/ceket/ceket_10.webp",
       "/images/ceket/ceket_1.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_7.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_8.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_9.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_7.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_8.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_9.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": true
@@ -2310,7 +4041,13 @@
     "description": "Fitted fit basic t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -2322,12 +4059,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": true
@@ -2337,7 +4095,7 @@
     "slug": "v-yaka-düğmeli-hırka-66",
     "title": "V yaka düğmeli hırka",
     "price": 1790,
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_7.webp",
     "category": "triko",
     "brand": "str-denim",
     "tag": "NEW COLLECTION",
@@ -2346,8 +4104,13 @@
     "description": "V yaka düğmeli hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_7.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_7.webp",
       "/images/triko/triko_8.webp",
@@ -2355,13 +4118,39 @@
       "/images/triko/triko_10.webp",
       "/images/triko/triko_1.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_7.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_8.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_9.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_10.webp" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/triko/triko_1.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_7.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_8.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_9.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/triko/triko_10.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/triko/triko_1.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": true
@@ -2381,7 +4170,13 @@
     "description": "Saten dökümlü gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -2393,11 +4188,27 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": false
@@ -2416,7 +4227,13 @@
     "description": "Yırtmaçlı denim midi etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -2428,12 +4245,33 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": true
@@ -2454,7 +4292,13 @@
     "description": "Kalın tabanlı chelsea bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -2466,13 +4310,39 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": true
@@ -2492,7 +4362,13 @@
     "description": "Metal tokalı deri kemer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -2504,11 +4380,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": true
@@ -2527,7 +4419,14 @@
     "description": "D91 düşük bel geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean_8.webp",
       "/images/latest/latest-01.jpg",
@@ -2539,12 +4438,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean_8.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean_8.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -2563,7 +4483,14 @@
     "description": "Yumuşak dokulu palazzo jogger pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_8.webp",
       "/images/latest/latest-06.jpg",
@@ -2575,13 +4502,39 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_8.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_8.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -2602,7 +4555,13 @@
     "description": "Triko bodycon elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -2614,11 +4573,27 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": true
@@ -2637,7 +4612,13 @@
     "description": "Kruveze kesim blazer ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_8.webp",
       "/images/ceket/ceket_9.webp",
@@ -2645,12 +4626,33 @@
       "/images/ceket/ceket_1.webp",
       "/images/ceket/ceket_2.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_8.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_9.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_10.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/ceket/ceket_1.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_8.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_9.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_10.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/ceket/ceket_1.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": true
@@ -2669,7 +4671,13 @@
     "description": "Baskılı oversize t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -2681,13 +4689,39 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": true
@@ -2698,7 +4732,7 @@
     "title": "Çizgili oversize triko",
     "price": 1790,
     "badge": "YENİ",
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_8.webp",
     "category": "triko",
     "brand": "str-teen",
     "tag": "NEW COLLECTION",
@@ -2707,8 +4741,13 @@
     "description": "Çizgili oversize triko. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_8.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_8.webp",
       "/images/triko/triko_9.webp",
@@ -2716,11 +4755,27 @@
       "/images/triko/triko_1.webp",
       "/images/triko/triko_2.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_8.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_9.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_10.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_8.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_9.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_10.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": true
@@ -2741,7 +4796,13 @@
     "description": "Çizgili boyfriend gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -2753,12 +4814,33 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": true
@@ -2777,7 +4859,13 @@
     "description": "Suni deri kalem etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -2789,13 +4877,39 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": false
@@ -2815,7 +4929,13 @@
     "description": "Klasik rugan loafer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -2827,11 +4947,27 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": true
@@ -2850,7 +4986,13 @@
     "description": "Oversize kaşkol atkı. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -2862,12 +5004,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": true
@@ -2886,7 +5049,14 @@
     "description": "Çapraz belli baggy jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean_9.webp",
       "/images/latest/latest-01.jpg",
@@ -2898,13 +5068,39 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean_9.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean_9.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -2924,7 +5120,14 @@
     "description": "Bengalina yüksek bel çan pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_9.webp",
       "/images/latest/latest-06.jpg",
@@ -2936,11 +5139,27 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_9.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_9.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -2959,7 +5178,13 @@
     "description": "Oversize gömlek elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -2971,12 +5196,33 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": true
@@ -2995,7 +5241,13 @@
     "description": "Kısa kaşe ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_9.webp",
       "/images/ceket/ceket_10.webp",
@@ -3003,13 +5255,39 @@
       "/images/ceket/ceket_2.webp",
       "/images/ceket/ceket_3.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_9.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_10.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_1.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/ceket/ceket_2.webp" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/ceket/ceket_3.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_9.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_10.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_1.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/ceket/ceket_2.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/ceket/ceket_3.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": true
@@ -3030,7 +5308,13 @@
     "description": "Dantel yakalı uzun kollu üst. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -3042,11 +5326,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": true
@@ -3056,7 +5356,7 @@
     "slug": "balıkçı-yaka-fitilli-kazak-86",
     "title": "Balıkçı yaka fitilli kazak",
     "price": 1790,
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_9.webp",
     "category": "triko",
     "brand": "basic-essentials",
     "tag": "NEW COLLECTION",
@@ -3065,8 +5365,13 @@
     "description": "Balıkçı yaka fitilli kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_9.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_9.webp",
       "/images/triko/triko_10.webp",
@@ -3074,12 +5379,33 @@
       "/images/triko/triko_2.webp",
       "/images/triko/triko_3.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_9.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_10.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_1.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_2.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_9.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_10.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_1.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/triko/triko_2.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": true
@@ -3098,7 +5424,13 @@
     "description": "Kısa kesim keten gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -3110,13 +5442,39 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": true
@@ -3136,7 +5494,13 @@
     "description": "Saten biyeli midi etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -3148,11 +5512,27 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": true
@@ -3173,7 +5553,13 @@
     "description": "Düz günlük sneaker. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -3185,12 +5571,33 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": false
@@ -3209,7 +5616,13 @@
     "description": "Altın kaplama halka küpe. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -3221,13 +5634,39 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": true
@@ -3247,7 +5686,14 @@
     "description": "D85 mom fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/jean_10.webp",
       "/images/latest/latest-01.jpg",
@@ -3259,11 +5705,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/jean_10.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/jean_10.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4,
     "inStock": true
@@ -3282,7 +5744,14 @@
     "description": "Kemerli dökümlü düz kesim pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["32", "34", "36", "38", "40", "42"],
+    "sizes": [
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
     "gallery": [
       "/images/pantolon/pant_10.webp",
       "/images/latest/latest-06.jpg",
@@ -3294,12 +5763,33 @@
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/pantolon/pant_10.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-10.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/pantolon/pant_10.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-10.jpg"
+      }
     ],
     "rating": 4.1,
     "inStock": true
@@ -3320,7 +5810,13 @@
     "description": "Asimetrik kesim gece elbisesi. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -3332,13 +5828,39 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.2,
     "inStock": true
@@ -3358,7 +5880,13 @@
     "description": "Yıkamalı denim ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/ceket/ceket_10.webp",
       "/images/ceket/ceket_1.webp",
@@ -3366,11 +5894,27 @@
       "/images/ceket/ceket_3.webp",
       "/images/ceket/ceket_4.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/ceket/ceket_10.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/ceket/ceket_1.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/ceket/ceket_2.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/ceket/ceket_10.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/ceket/ceket_1.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/ceket/ceket_2.webp"
+      }
     ],
     "rating": 4.3,
     "inStock": true
@@ -3389,7 +5933,13 @@
     "description": "Kare yaka fitilli t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -3401,12 +5951,33 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.4,
     "inStock": true
@@ -3416,7 +5987,7 @@
     "slug": "kısa-kesim-örgü-hırka-96",
     "title": "Kısa kesim örgü hırka",
     "price": 1790,
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/triko/triko_10.webp",
     "category": "triko",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
@@ -3425,8 +5996,13 @@
     "description": "Kısa kesim örgü hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "image": "/images/triko/triko_10.webp",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/triko/triko_10.webp",
       "/images/triko/triko_1.webp",
@@ -3434,12 +6010,33 @@
       "/images/triko/triko_3.webp",
       "/images/triko/triko_4.webp"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/triko/triko_10.webp" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/triko/triko_1.webp" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/triko/triko_2.webp" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/triko/triko_3.webp" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/triko/triko_10.webp"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/triko/triko_1.webp"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/triko/triko_2.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/triko/triko_3.webp"
+      }
     ],
     "rating": 4.5,
     "inStock": true
@@ -3460,7 +6057,13 @@
     "description": "Fiyonk yakalı bluz. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -3472,11 +6075,27 @@
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-09.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-09.jpg"
+      }
     ],
     "rating": 4.6,
     "inStock": true
@@ -3495,7 +6114,13 @@
     "description": "Fırfırlı kısa etek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -3507,12 +6132,33 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-08.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-01.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-08.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-01.jpg"
+      }
     ],
     "rating": 4.7,
     "inStock": true
@@ -3531,7 +6177,13 @@
     "description": "İnce bantlı topuklu sandalet. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["36", "37", "38", "39", "40"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
     "gallery": [
       "/images/latest/latest-09.jpg",
       "/images/latest/latest-10.jpg",
@@ -3543,13 +6195,39 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3", "#162238", "#222222"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3",
+      "#162238",
+      "#222222"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-09.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Koyu Mavi", "hex": "#162238", "image": "/images/latest/latest-06.jpg" },
-      { "name": "Koyu Gri", "hex": "#222222", "image": "/images/latest/latest-08.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-09.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/latest/latest-06.jpg"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/latest/latest-08.jpg"
+      }
     ],
     "rating": 4.8,
     "inStock": true
@@ -3569,7 +6247,13 @@
     "description": "Güneş gözlüğü klasik çerçeve. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
-    "sizes": ["XS", "S", "M", "L", "XL"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
     "gallery": [
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
@@ -3581,11 +6265,27 @@
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg"
     ],
-    "colors": ["#9ab4c9", "#3b2b23", "#5a7fa3"],
+    "colors": [
+      "#9ab4c9",
+      "#3b2b23",
+      "#5a7fa3"
+    ],
     "colorVariants": [
-      { "name": "Açık Mavi", "hex": "#9ab4c9", "image": "/images/latest/latest-10.jpg" },
-      { "name": "Kahverengi", "hex": "#3b2b23", "image": "/images/latest/latest-01.jpg" },
-      { "name": "Orta Mavi", "hex": "#5a7fa3", "image": "/images/latest/latest-06.jpg" }
+      {
+        "name": "Açık Mavi",
+        "hex": "#9ab4c9",
+        "image": "/images/latest/latest-10.jpg"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#3b2b23",
+        "image": "/images/latest/latest-01.jpg"
+      },
+      {
+        "name": "Orta Mavi",
+        "hex": "#5a7fa3",
+        "image": "/images/latest/latest-06.jpg"
+      }
     ],
     "rating": 4.9,
     "inStock": false
