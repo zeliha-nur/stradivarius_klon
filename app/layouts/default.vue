@@ -38,7 +38,7 @@ interface MenuItem {
 }
 
 const menuItems: MenuItem[] = [
-  { num: '01', label: 'YENİ', to: '/category/kadin-ceket', arrow: false },
+  { num: '01', label: 'YENİ', to: '/category/ceket', arrow: false },
   { num: '02', label: 'PARTY', to: '/category/elbise', arrow: false },
   { num: '03', key: 'giyim', label: 'GİYİM', to: '/category/giyim', arrow: true },
   { num: '04', key: 'ayakkabi', label: 'AYAKKABI', to: '/category/ayakkabi', arrow: true },
@@ -54,7 +54,7 @@ const subMenus: Record<string, SubMenuItem[]> = {
   giyim: [
     { label: 'JEAN', to: '/category/jean' },
     { label: 'PANTOLON', to: '/category/pantolon' },
-    { label: 'CEKETLER VE TRENÇKOTLAR', to: '/category/kadin-ceket' },
+    { label: 'CEKETLER VE TRENÇKOTLAR', to: '/category/ceket' },
     { label: 'KABAN', to: '/category/kaban' },
     { label: 'SUNİ KÜRK', to: '/category/suni-kurk' },
     { label: 'KAZAK VE HIRKA', to: '/category/kazak-hirka' },
@@ -63,7 +63,7 @@ const subMenus: Record<string, SubMenuItem[]> = {
     { label: 'ELBİSE', to: '/category/elbise' },
     { label: 'TOP VE BODY', to: '/category/top-body' },
     { label: 'TİŞÖRT', to: '/category/tisort' },
-    { label: 'GÖMLEK VE BLUZ', to: '/category/gomlek-bluz' },
+    { label: 'GÖMLEK VE BLUZ', to: '/category/gomlek' },
     { label: 'ETEK', to: '/category/etek' },
     { label: 'ŞORT VE BERMUDA', to: '/category/sort-bermuda' },
     { label: 'PARTY', to: '/category/party' },
