@@ -36,6 +36,20 @@ const sampleImages = [
   '/images/latest/latest-10.jpg'
 ]
 
+// Ana sayfadaki "SANA ÖZEL SON YENİLİKLER" ile birebir aynı isim ve fiyat listesi
+const latestOverrides: Record<number, { title: string; price: number }> = {
+  1: { title: 'D80 barrel fit jean', price: 2190 },
+  2: { title: 'Dik yakalı balon ceket', price: 2190 },
+  3: { title: 'Deri topuklu bot', price: 3990 },
+  4: { title: 'Uzun kollu henley t-shirt', price: 1290 },
+  5: { title: 'Suni deri düz stretch bot', price: 2190 },
+  6: { title: 'D92 Straight fit geniş paça jean', price: 1990 },
+  7: { title: 'Suni deri topuklu bot', price: 3990 },
+  8: { title: 'D80 barrel fit jean', price: 2190 },
+  9: { title: 'Dik yaka kaşe ceket', price: 2890 },
+  10: { title: 'Kıvrık belli düz kesim pantolon', price: 1690 }
+}
+
 // Jean kategorisindeki 10 ürünün özel görsel ve fiyat listesi
 const jeanOverrides: Record<number, { image: string; price: number; gallery?: string[] }> = {
   1: {
@@ -105,13 +119,14 @@ const products = Array.from({ length: 100 }, (_, i) => {
   const cat = categories[i % categories.length]!
   const brand = brands[i % brands.length]!
   const titlePool = baseTitles[cat.slug] ?? ['Yeni sezon ürün']
+  const customLatest = latestOverrides[id]
   const customJean = cat.slug === 'jean' ? jeanOverrides[id] : undefined
   const customPantolon = cat.slug === 'pantolon' ? pantolonOverrides[id] : undefined
   const custom = customJean || customPantolon
 
-  const baseTitle = customPantolon?.title ?? titlePool[Math.floor(i / categories.length) % titlePool.length]!
-  const price = custom ? custom.price : 790 + (i % 10) * 200
-  const hasDiscount = !custom && i % 4 === 0
+  const baseTitle = customLatest?.title ?? customPantolon?.title ?? titlePool[Math.floor(i / categories.length) % titlePool.length]!
+  const price = customLatest?.price ?? (custom ? custom.price : 790 + (i % 10) * 200)
+  const hasDiscount = !customLatest && !custom && i % 4 === 0
   const img = custom ? custom.image : sampleImages[i % sampleImages.length]!
   const sizes = cat.slug === 'jean' || cat.slug === 'pantolon' ? ['32', '34', '36', '38', '40', '42'] : cat.slug === 'ayakkabi' ? ['36', '37', '38', '39', '40'] : ['XS', 'S', 'M', 'L', 'XL']
   const variants = colorPalette.slice(0, 3 + (i % 3)).map((c, idx) => ({
@@ -143,7 +158,7 @@ const products = Array.from({ length: 100 }, (_, i) => {
     colors: variants.map((v) => v.hex),
     colorVariants: variants,
     rating: Number((4 + (i % 10) * 0.1).toFixed(1)),
-    inStock: custom ? true : i % 11 !== 0
+    inStock: customLatest || custom ? true : i % 11 !== 0
   }
 })
 

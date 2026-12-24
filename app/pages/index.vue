@@ -44,18 +44,28 @@ const looks = [
 ]
 
 // SANA ÖZEL SON YENİLİKLER (10 Ürün - Yatay Sürüklemeli)
-const latestItems = [
-  { id: 1, slug: 'd80-barrel-fit-jean-1', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg', colors: [], extraColors: 0, sizes: ['32', '34', '36', '38', '40'] },
-  { id: 2, slug: 'dik-yakali-balon-ceket', title: 'Dik yakalı balon ceket', price: '2.190,00 TL', image: '/images/latest/latest-02.jpg', colors: ['#7d8c99'], extraColors: 7, sizes: ['XS', 'S', 'M', 'L'] },
-  { id: 3, slug: 'deri-topuklu-bot', title: 'Deri topuklu bot', price: '3.990,00 TL', image: '/images/latest/latest-03.jpg', colors: [], extraColors: 0, sizes: ['36', '37', '38', '39', '40'] },
-  { id: 4, slug: 'uzun-kollu-henley-tshirt', title: 'Uzun kollu henley t-shirt', price: '1.290,00 TL', image: '/images/latest/latest-04.jpg', colors: [], extraColors: 0, sizes: ['XS', 'S', 'M', 'L'] },
-  { id: 5, slug: 'suni-deri-duz-stretch-bot', title: 'Suni deri düz stretch bot', price: '2.190,00 TL', image: '/images/latest/latest-05.jpg', colors: ['#008c8c'], extraColors: 3, sizes: ['36', '37', '38', '39', '40'] },
-  { id: 6, slug: 'd92-straight-fit-genis-paca-jean', title: 'D92 Straight fit geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-06.jpg', colors: ['#000000', '#2d0a10'], extraColors: 0, sizes: ['32', '34', '36', '38', '40'] },
-  { id: 7, slug: 'suni-deri-topuklu-bot', title: 'Suni deri topuklu bot', price: '3.990,00 TL', image: '/images/latest/latest-07.jpg', colors: ['#6c7a89'], extraColors: 10, sizes: ['35', '36', '37', '38', '39', '40', '41'] },
-  { id: 8, slug: 'd80-barrel-fit-jean-2', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-08.jpg', colors: [], extraColors: 0, sizes: ['32', '34', '36', '38', '40'] },
-  { id: 9, slug: 'dik-yaka-kase-ceket', title: 'Dik yaka kaşe ceket', price: '2.890,00 TL', image: '/images/latest/latest-09.jpg', colors: [], extraColors: 0, sizes: ['XS', 'S', 'M', 'L'] },
-  { id: 10, slug: 'kivrik-belli-duz-kesim-pantolon', title: 'Kıvrık belli düz kesim pantolon', price: '1.690,00 TL', image: '/images/latest/latest-10.jpg', colors: [], extraColors: 0, sizes: ['XS', 'S', 'M', 'L'] }
-]
+const latestItems = computed(() => {
+  const raw = [
+    { id: 1, title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg', colors: [], extraColors: 0, sizes: ['32', '34', '36', '38', '40'] },
+    { id: 2, title: 'Dik yakalı balon ceket', price: '2.190,00 TL', image: '/images/latest/latest-02.jpg', colors: ['#7d8c99'], extraColors: 7, sizes: ['XS', 'S', 'M', 'L'] },
+    { id: 3, title: 'Deri topuklu bot', price: '3.990,00 TL', image: '/images/latest/latest-03.jpg', colors: [], extraColors: 0, sizes: ['36', '37', '38', '39', '40'] },
+    { id: 4, title: 'Uzun kollu henley t-shirt', price: '1.290,00 TL', image: '/images/latest/latest-04.jpg', colors: [], extraColors: 0, sizes: ['XS', 'S', 'M', 'L'] },
+    { id: 5, title: 'Suni deri düz stretch bot', price: '2.190,00 TL', image: '/images/latest/latest-05.jpg', colors: ['#008c8c'], extraColors: 3, sizes: ['36', '37', '38', '39', '40'] },
+    { id: 6, title: 'D92 Straight fit geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-06.jpg', colors: ['#000000', '#2d0a10'], extraColors: 0, sizes: ['32', '34', '36', '38', '40'] },
+    { id: 7, title: 'Suni deri topuklu bot', price: '3.990,00 TL', image: '/images/latest/latest-07.jpg', colors: ['#6c7a89'], extraColors: 10, sizes: ['35', '36', '37', '38', '39', '40', '41'] },
+    { id: 8, title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-08.jpg', colors: [], extraColors: 0, sizes: ['32', '34', '36', '38', '40'] },
+    { id: 9, title: 'Dik yaka kaşe ceket', price: '2.890,00 TL', image: '/images/latest/latest-09.jpg', colors: [], extraColors: 0, sizes: ['XS', 'S', 'M', 'L'] },
+    { id: 10, title: 'Kıvrık belli düz kesim pantolon', price: '1.690,00 TL', image: '/images/latest/latest-10.jpg', colors: [], extraColors: 0, sizes: ['XS', 'S', 'M', 'L'] }
+  ]
+
+  return raw.map((item) => {
+    const matched = products.value.find((p) => String(p.id) === String(item.id)) ?? products.value[0]
+    return {
+      ...item,
+      slug: matched?.slug ?? 'd80-barrel-fit-jean-1'
+    }
+  })
+})
 
 // Fare ile tutup sürükleme (Drag-to-Scroll)
 const carouselRef = ref<HTMLElement | null>(null)
@@ -126,7 +136,7 @@ useSeoMeta({
         <div class="slide slide-strad">
           <div class="full-bg" style="background-image: url('/images/anasayfa_1.jpg')" />
           <h1 class="title-strad">STRADIVARIUS</h1>
-          <NuxtLink to="/category/kadin-ceket" class="corner-label">YENİ</NuxtLink>
+          <NuxtLink to="/category/ceket" class="corner-label">YENİ</NuxtLink>
         </div>
 
         <div class="slide slide-teen">
@@ -167,7 +177,7 @@ useSeoMeta({
         <NuxtLink to="/category/triko" class="half-link">
           <span class="corner-label">TOP - BODY</span>
         </NuxtLink>
-        <NuxtLink to="/category/pantolon" class="half-link">
+        <NuxtLink to="/category/jean" class="half-link">
           <span class="corner-label">JEAN</span>
         </NuxtLink>
       </div>
@@ -185,7 +195,7 @@ useSeoMeta({
       <NuxtLink to="/category/ayakkabi" class="split-card card-shoes">
         <span class="corner-label">AYAKKABI</span>
       </NuxtLink>
-      <NuxtLink to="/category/kadin-ceket" class="split-card card-coat">
+      <NuxtLink to="/category/ceket" class="split-card card-coat">
         <span class="corner-label">KABAN</span>
       </NuxtLink>
     </section>
@@ -220,7 +230,7 @@ useSeoMeta({
         </div>
         <div class="key-header-right">
           <p class="key-quote">Bir satın alma işleminden fazlası, bir yatırım.</p>
-          <NuxtLink to="/category/kadin-ceket" class="underlined-link">
+          <NuxtLink to="/category/ceket" class="underlined-link">
             DAHA FAZLA GÖRÜNÜM KEŞFET
           </NuxtLink>
         </div>
@@ -230,7 +240,7 @@ useSeoMeta({
         <NuxtLink
           v-for="look in looks"
           :key="look.id"
-          to="/category/kadin-ceket"
+          to="/category/ceket"
           class="look-card"
         >
           <div class="look-media-wrap">
