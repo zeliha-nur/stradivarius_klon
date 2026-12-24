@@ -6,6 +6,7 @@ const { favorites } = useUserData()
 const route = useRoute()
 const isHomePage = computed(() => route.path === '/')
 const isCategoryPage = computed(() => route.path.startsWith('/category/'))
+const isLightHeader = computed(() => route.path === '/category/pantolon')
 const isSolidHeader = computed(() => !isHomePage.value && !isCategoryPage.value)
 
 const isMenuOpen = ref(false)
@@ -184,7 +185,7 @@ async function handleDrawerSearch() {
 <template>
   <div class="layout-default">
     <!-- Ana sayfa ve kategori sayfalarında şeffaf, diğer sayfalarda beyaz zeminli üst menü -->
-    <header class="site-header" :class="{ 'is-solid': isSolidHeader }">
+    <header class="site-header" :class="{ 'is-solid': isSolidHeader, 'is-light': isLightHeader }">
       <div class="header-left">
         <button class="menu-btn" aria-label="Menü" @click="isMenuOpen = true">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
@@ -565,6 +566,27 @@ async function handleDrawerSearch() {
 
 .site-header.is-solid .search-box {
   background: #f4f4f4;
+  color: #111111;
+}
+
+/* Pantolon gibi beyaz arka planlı kategori sayfalarında şeffaf + siyah yazı/ikon header */
+.site-header.is-light {
+  background: transparent;
+  color: #111111;
+}
+
+.site-header.is-light .menu-btn {
+  border-color: #111111;
+  color: #111111;
+}
+
+.site-header.is-light .header-logo,
+.site-header.is-light .icon-btn {
+  color: #111111;
+}
+
+.site-header.is-light .search-box {
+  background: rgba(0, 0, 0, 0.06);
   color: #111111;
 }
 
