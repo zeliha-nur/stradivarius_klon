@@ -53,15 +53,15 @@ const jeanOverrides: Record<number, { image: string; price: number; gallery?: st
       '/images/jean/d80_9.webp'
     ]
   },
-  11: { image: '/images/jean/jean_2.webp', price: 2190 },
-  21: { image: '/images/jean/jean_3.webp', price: 2190 },
-  31: { image: '/images/jean/jean_4.webp', price: 1990 },
-  41: { image: '/images/jean/jean_5.webp', price: 2190 },
-  51: { image: '/images/jean/jean_6.webp', price: 1990 },
-  61: { image: '/images/jean/jean_7.webp', price: 2190 },
-  71: { image: '/images/jean/jean_8.webp', price: 2190 },
-  81: { image: '/images/jean/jean_9.webp', price: 2190 },
-  91: { image: '/images/jean/jean_10.webp', price: 1990 }
+  11: { image: '/images/jean_2.webp', price: 2190 },
+  21: { image: '/images/jean_3.webp', price: 2190 },
+  31: { image: '/images/jean_4.webp', price: 1990 },
+  41: { image: '/images/jean_5.webp', price: 2190 },
+  51: { image: '/images/jean_6.webp', price: 1990 },
+  61: { image: '/images/jean_7.webp', price: 2190 },
+  71: { image: '/images/jean_8.webp', price: 2190 },
+  81: { image: '/images/jean_9.webp', price: 2190 },
+  91: { image: '/images/jean_10.webp', price: 1990 }
 }
 
 // Pantolon kategorisindeki 10 ürünün özel görsel, başlık ve fiyat listesi
