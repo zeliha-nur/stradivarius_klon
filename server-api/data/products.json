@@ -531,7 +531,7 @@
     "title": "Kıvrık belli düz kesim pantolon",
     "price": 1690,
     "badge": "YENİ",
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_1.webp",
     "category": "aksesuar",
     "brand": "str-denim",
     "tag": "NEW COLLECTION",
@@ -548,15 +548,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_1.webp",
+      "/images/aksesuar/aksesuar_2.webp",
+      "/images/aksesuar/aksesuar_3.webp",
+      "/images/aksesuar/aksesuar_4.webp",
+      "/images/aksesuar/aksesuar_5.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -567,17 +563,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_1.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_2.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_3.webp"
       }
     ],
     "rating": 4.9,
@@ -1135,7 +1131,7 @@
     "slug": "metal-tokalı-deri-kemer-20",
     "title": "Metal tokalı deri kemer",
     "price": 2590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_2.webp",
     "category": "aksesuar",
     "brand": "str-teen",
     "tag": "NEW COLLECTION",
@@ -1152,15 +1148,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_2.webp",
+      "/images/aksesuar/aksesuar_3.webp",
+      "/images/aksesuar/aksesuar_4.webp",
+      "/images/aksesuar/aksesuar_5.webp",
+      "/images/aksesuar/aksesuar_6.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -1172,22 +1164,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_2.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_3.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_4.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/aksesuar/aksesuar_5.webp"
       }
     ],
     "rating": 4.9,
@@ -1763,7 +1755,7 @@
     "slug": "oversize-kaşkol-atkı-30",
     "title": "Oversize kaşkol atkı",
     "price": 2590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_3.webp",
     "category": "aksesuar",
     "brand": "basic-essentials",
     "tag": "NEW COLLECTION",
@@ -1780,15 +1772,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_3.webp",
+      "/images/aksesuar/aksesuar_4.webp",
+      "/images/aksesuar/aksesuar_5.webp",
+      "/images/aksesuar/aksesuar_6.webp",
+      "/images/aksesuar/aksesuar_7.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -1801,27 +1789,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_3.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_4.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_5.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/aksesuar/aksesuar_6.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/aksesuar/aksesuar_7.webp"
       }
     ],
     "rating": 4.9,
@@ -2362,7 +2350,7 @@
     "title": "Altın kaplama halka küpe",
     "price": 2590,
     "badge": "YENİ",
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_4.webp",
     "category": "aksesuar",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
@@ -2379,15 +2367,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_4.webp",
+      "/images/aksesuar/aksesuar_5.webp",
+      "/images/aksesuar/aksesuar_6.webp",
+      "/images/aksesuar/aksesuar_7.webp",
+      "/images/aksesuar/aksesuar_8.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -2398,17 +2382,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_4.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_5.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_6.webp"
       }
     ],
     "rating": 4.9,
@@ -2966,7 +2950,7 @@
     "slug": "güneş-gözlüğü-klasik-çerçeve-50",
     "title": "Güneş gözlüğü klasik çerçeve",
     "price": 2590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_5.webp",
     "category": "aksesuar",
     "brand": "str-denim",
     "tag": "NEW COLLECTION",
@@ -2983,15 +2967,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_5.webp",
+      "/images/aksesuar/aksesuar_6.webp",
+      "/images/aksesuar/aksesuar_7.webp",
+      "/images/aksesuar/aksesuar_8.webp",
+      "/images/aksesuar/aksesuar_9.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -3003,22 +2983,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_5.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_6.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_7.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/aksesuar/aksesuar_8.webp"
       }
     ],
     "rating": 4.9,
@@ -3595,7 +3575,7 @@
     "slug": "omuz-askılı-suni-deri-çanta-60",
     "title": "Omuz askılı suni deri çanta",
     "price": 2590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_6.webp",
     "category": "aksesuar",
     "brand": "str-teen",
     "tag": "NEW COLLECTION",
@@ -3612,15 +3592,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_6.webp",
+      "/images/aksesuar/aksesuar_7.webp",
+      "/images/aksesuar/aksesuar_8.webp",
+      "/images/aksesuar/aksesuar_9.jpg",
+      "/images/aksesuar/aksesuar_10.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -3633,27 +3609,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_6.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_7.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_8.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/aksesuar/aksesuar_9.jpg"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/aksesuar/aksesuar_10.webp"
       }
     ],
     "rating": 4.9,
@@ -4195,7 +4171,7 @@
     "title": "Metal tokalı deri kemer",
     "price": 2590,
     "badge": "YENİ",
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_7.webp",
     "category": "aksesuar",
     "brand": "basic-essentials",
     "tag": "NEW COLLECTION",
@@ -4212,15 +4188,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_7.webp",
+      "/images/aksesuar/aksesuar_8.webp",
+      "/images/aksesuar/aksesuar_9.jpg",
+      "/images/aksesuar/aksesuar_10.webp",
+      "/images/aksesuar/aksesuar_1.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -4231,17 +4203,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_7.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_8.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_9.jpg"
       }
     ],
     "rating": 4.9,
@@ -4799,7 +4771,7 @@
     "slug": "oversize-kaşkol-atkı-80",
     "title": "Oversize kaşkol atkı",
     "price": 2590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_8.webp",
     "category": "aksesuar",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
@@ -4816,15 +4788,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_8.webp",
+      "/images/aksesuar/aksesuar_9.jpg",
+      "/images/aksesuar/aksesuar_10.webp",
+      "/images/aksesuar/aksesuar_1.webp",
+      "/images/aksesuar/aksesuar_2.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -4836,22 +4804,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_8.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_9.jpg"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_10.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/aksesuar/aksesuar_1.webp"
       }
     ],
     "rating": 4.9,
@@ -5427,7 +5395,7 @@
     "slug": "altın-kaplama-halka-küpe-90",
     "title": "Altın kaplama halka küpe",
     "price": 2590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_9.jpg",
     "category": "aksesuar",
     "brand": "str-denim",
     "tag": "NEW COLLECTION",
@@ -5444,15 +5412,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_9.jpg",
+      "/images/aksesuar/aksesuar_10.webp",
+      "/images/aksesuar/aksesuar_1.webp",
+      "/images/aksesuar/aksesuar_2.webp",
+      "/images/aksesuar/aksesuar_3.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -5465,27 +5429,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_9.jpg"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_10.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_1.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/aksesuar/aksesuar_2.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/aksesuar/aksesuar_3.webp"
       }
     ],
     "rating": 4.9,
@@ -6032,7 +5996,7 @@
     "title": "Güneş gözlüğü klasik çerçeve",
     "price": 2590,
     "badge": "YENİ",
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/aksesuar/aksesuar_10.webp",
     "category": "aksesuar",
     "brand": "str-teen",
     "tag": "NEW COLLECTION",
@@ -6049,36 +6013,38 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/aksesuar/aksesuar_10.webp",
+      "/images/aksesuar/aksesuar_1.webp",
+      "/images/aksesuar/aksesuar_2.webp",
+      "/images/aksesuar/aksesuar_3.webp",
+      "/images/aksesuar/aksesuar_4.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3"
+      "#5a7fa3",
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/aksesuar/aksesuar_10.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/aksesuar/aksesuar_1.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/aksesuar/aksesuar_2.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/aksesuar/aksesuar_3.webp"
       }
     ],
     "rating": 4.9,
