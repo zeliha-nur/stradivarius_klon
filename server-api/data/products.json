@@ -246,7 +246,7 @@
     "slug": "suni-deri-düz-stretch-bot-5",
     "title": "Suni deri düz stretch bot",
     "price": 2190,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_1.webp",
     "category": "tisort",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -263,15 +263,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_1.webp",
+      "/images/tişört/tişört_2.webp",
+      "/images/tişört/tişört_3.webp",
+      "/images/tişört/tişört_4.webp",
+      "/images/tişört/tişört_5.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -283,22 +279,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_1.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_2.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_3.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/tişört/tişört_4.webp"
       }
     ],
     "rating": 4.4,
@@ -870,7 +866,7 @@
     "slug": "fitted-fit-basic-t-shirt-15",
     "title": "Fitted fit basic t-shirt",
     "price": 1590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_2.webp",
     "category": "tisort",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -887,15 +883,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_2.webp",
+      "/images/tişört/tişört_3.webp",
+      "/images/tişört/tişört_4.webp",
+      "/images/tişört/tişört_5.webp",
+      "/images/tişört/tişört_6.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -908,27 +900,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_2.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_3.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_4.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/tişört/tişört_5.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/tişört/tişört_6.webp"
       }
     ],
     "rating": 4.4,
@@ -1503,7 +1495,7 @@
     "price": 1590,
     "oldPrice": 1990,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_3.webp",
     "category": "tisort",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -1520,15 +1512,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_3.webp",
+      "/images/tişört/tişört_4.webp",
+      "/images/tişört/tişört_5.webp",
+      "/images/tişört/tişört_6.webp",
+      "/images/tişört/tişört_7.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -1539,17 +1527,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_3.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_4.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_5.webp"
       }
     ],
     "rating": 4.4,
@@ -2124,7 +2112,7 @@
     "slug": "dantel-yakalı-uzun-kollu-üst-35",
     "title": "Dantel yakalı uzun kollu üst",
     "price": 1590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_4.webp",
     "category": "tisort",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -2141,15 +2129,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_4.webp",
+      "/images/tişört/tişört_5.webp",
+      "/images/tişört/tişört_6.webp",
+      "/images/tişört/tişört_7.webp",
+      "/images/tişört/tişört_8.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -2161,22 +2145,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_4.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_5.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_6.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/tişört/tişört_7.webp"
       }
     ],
     "rating": 4.4,
@@ -2750,7 +2734,7 @@
     "price": 1590,
     "oldPrice": 1990,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_5.webp",
     "category": "tisort",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -2767,15 +2751,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_5.webp",
+      "/images/tişört/tişört_6.webp",
+      "/images/tişört/tişört_7.webp",
+      "/images/tişört/tişört_8.webp",
+      "/images/tişört/tişört_9.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -2788,27 +2768,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_5.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_6.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_7.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/tişört/tişört_8.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/tişört/tişört_9.webp"
       }
     ],
     "rating": 4.4,
@@ -3383,7 +3363,7 @@
     "title": "Kaşmir uzun kollu V yaka t-shirt",
     "price": 1590,
     "badge": "YENİ",
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_6.webp",
     "category": "tisort",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -3400,15 +3380,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_6.webp",
+      "/images/tişört/tişört_7.webp",
+      "/images/tişört/tişört_8.webp",
+      "/images/tişört/tişört_9.webp",
+      "/images/tişört/tişört_10.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -3419,17 +3395,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_6.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_7.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_8.webp"
       }
     ],
     "rating": 4.4,
@@ -4004,7 +3980,7 @@
     "price": 1590,
     "oldPrice": 1990,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_7.webp",
     "category": "tisort",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -4021,15 +3997,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_7.webp",
+      "/images/tişört/tişört_8.webp",
+      "/images/tişört/tişört_9.webp",
+      "/images/tişört/tişört_10.webp",
+      "/images/tişört/tişört_1.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -4041,22 +4013,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_7.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_8.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_9.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/tişört/tişört_10.webp"
       }
     ],
     "rating": 4.4,
@@ -4630,7 +4602,7 @@
     "slug": "baskılı-oversize-t-shirt-75",
     "title": "Baskılı oversize t-shirt",
     "price": 1590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_8.webp",
     "category": "tisort",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -4647,15 +4619,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_8.webp",
+      "/images/tişört/tişört_9.webp",
+      "/images/tişört/tişört_10.webp",
+      "/images/tişört/tişört_1.webp",
+      "/images/tişört/tişört_2.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -4668,27 +4636,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_8.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_9.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_10.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/tişört/tişört_1.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/tişört/tişört_2.webp"
       }
     ],
     "rating": 4.4,
@@ -5263,7 +5231,7 @@
     "price": 1590,
     "oldPrice": 1990,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_9.webp",
     "category": "tisort",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -5280,15 +5248,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_9.webp",
+      "/images/tişört/tişört_10.webp",
+      "/images/tişört/tişört_1.webp",
+      "/images/tişört/tişört_2.webp",
+      "/images/tişört/tişört_3.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -5299,17 +5263,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_9.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_10.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_1.webp"
       }
     ],
     "rating": 4.4,
@@ -5878,7 +5842,7 @@
     "slug": "kare-yaka-fitilli-t-shirt-95",
     "title": "Kare yaka fitilli t-shirt",
     "price": 1590,
-    "image": "/images/latest/latest-10.jpg",
+    "image": "/images/tişört/tişört_10.webp",
     "category": "tisort",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -5895,15 +5859,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg"
+      "/images/tişört/tişört_10.webp",
+      "/images/tişört/tişört_1.webp",
+      "/images/tişört/tişört_2.webp",
+      "/images/tişört/tişört_3.webp",
+      "/images/tişört/tişört_4.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -5915,22 +5875,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/tişört/tişört_10.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/tişört/tişört_1.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/tişört/tişört_2.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/tişört/tişört_3.webp"
       }
     ],
     "rating": 4.4,
