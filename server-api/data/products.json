@@ -127,7 +127,7 @@
     "slug": "deri-topuklu-bot-3",
     "title": "Deri topuklu bot",
     "price": 3990,
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_1.webp",
     "category": "elbise",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -144,15 +144,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_1.webp",
+      "/images/elbise/elbise_2.webp",
+      "/images/elbise/elbise_3.webp",
+      "/images/elbise/elbise_4.webp",
+      "/images/elbise/elbise_5.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -165,27 +161,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_1.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_2.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_3.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/elbise/elbise_4.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/elbise/elbise_5.webp"
       }
     ],
     "rating": 4.2,
@@ -762,7 +758,7 @@
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_2.webp",
     "category": "elbise",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -779,15 +775,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_2.webp",
+      "/images/elbise/elbise_3.webp",
+      "/images/elbise/elbise_4.webp",
+      "/images/elbise/elbise_5.webp",
+      "/images/elbise/elbise_6.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -798,17 +790,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_2.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_3.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_4.webp"
       }
     ],
     "rating": 4.2,
@@ -1385,7 +1377,7 @@
     "slug": "triko-bodycon-elbise-23",
     "title": "Triko bodycon elbise",
     "price": 1190,
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_3.webp",
     "category": "elbise",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -1402,15 +1394,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_3.webp",
+      "/images/elbise/elbise_4.webp",
+      "/images/elbise/elbise_5.webp",
+      "/images/elbise/elbise_6.webp",
+      "/images/elbise/elbise_7.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -1422,22 +1410,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_3.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_4.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_5.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/elbise/elbise_6.webp"
       }
     ],
     "rating": 4.2,
@@ -2017,7 +2005,7 @@
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_4.webp",
     "category": "elbise",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -2034,15 +2022,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_4.webp",
+      "/images/elbise/elbise_5.webp",
+      "/images/elbise/elbise_6.webp",
+      "/images/elbise/elbise_7.webp",
+      "/images/elbise/elbise_8.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -2055,27 +2039,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_4.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_5.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_6.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/elbise/elbise_7.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/elbise/elbise_8.webp"
       }
     ],
     "rating": 4.2,
@@ -2652,7 +2636,7 @@
     "title": "Asimetrik kesim gece elbisesi",
     "price": 1190,
     "badge": "YENİ",
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_5.webp",
     "category": "elbise",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -2669,15 +2653,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_5.webp",
+      "/images/elbise/elbise_6.webp",
+      "/images/elbise/elbise_7.webp",
+      "/images/elbise/elbise_8.webp",
+      "/images/elbise/elbise_9.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -2688,17 +2668,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_5.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_6.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_7.webp"
       }
     ],
     "rating": 4.2,
@@ -3278,7 +3258,7 @@
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_6.webp",
     "category": "elbise",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -3295,15 +3275,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_6.webp",
+      "/images/elbise/elbise_7.webp",
+      "/images/elbise/elbise_8.webp",
+      "/images/elbise/elbise_9.webp",
+      "/images/elbise/elbise_10.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -3315,22 +3291,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_6.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_7.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_8.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/elbise/elbise_9.webp"
       }
     ],
     "rating": 4.2,
@@ -3907,7 +3883,7 @@
     "slug": "saten-askılı-midi-elbise-63",
     "title": "Saten askılı midi elbise",
     "price": 1190,
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_7.webp",
     "category": "elbise",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -3924,15 +3900,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_7.webp",
+      "/images/elbise/elbise_8.webp",
+      "/images/elbise/elbise_9.webp",
+      "/images/elbise/elbise_10.webp",
+      "/images/elbise/elbise_1.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -3945,27 +3917,27 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_7.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_8.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_9.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/elbise/elbise_10.webp"
       },
       {
         "name": "Koyu Gri",
         "hex": "#222222",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/elbise/elbise_1.webp"
       }
     ],
     "rating": 4.2,
@@ -4546,7 +4518,7 @@
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_8.webp",
     "category": "elbise",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -4563,15 +4535,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_8.webp",
+      "/images/elbise/elbise_9.webp",
+      "/images/elbise/elbise_10.webp",
+      "/images/elbise/elbise_1.webp",
+      "/images/elbise/elbise_2.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -4582,17 +4550,17 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_8.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_9.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_10.webp"
       }
     ],
     "rating": 4.2,
@@ -5169,7 +5137,7 @@
     "slug": "oversize-gömlek-elbise-83",
     "title": "Oversize gömlek elbise",
     "price": 1190,
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_9.webp",
     "category": "elbise",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -5186,15 +5154,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_9.webp",
+      "/images/elbise/elbise_10.webp",
+      "/images/elbise/elbise_1.webp",
+      "/images/elbise/elbise_2.webp",
+      "/images/elbise/elbise_3.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -5206,22 +5170,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_9.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_10.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_1.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/elbise/elbise_2.webp"
       }
     ],
     "rating": 4.2,
@@ -5801,7 +5765,7 @@
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/elbise/elbise_10.webp",
     "category": "elbise",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -5818,48 +5782,38 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/elbise/elbise_10.webp",
+      "/images/elbise/elbise_1.webp",
+      "/images/elbise/elbise_2.webp",
+      "/images/elbise/elbise_3.webp",
+      "/images/elbise/elbise_4.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
       "#5a7fa3",
-      "#162238",
-      "#222222"
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/elbise/elbise_10.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/elbise/elbise_1.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/elbise/elbise_2.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
-      },
-      {
-        "name": "Koyu Gri",
-        "hex": "#222222",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/elbise/elbise_3.webp"
       }
     ],
     "rating": 4.2,
