@@ -476,8 +476,8 @@
     "id": 9,
     "slug": "suni-deri-topuklu-bot-9",
     "title": "Suni deri topuklu bot",
-    "price": 2890,
-    "image": "/images/latest/latest-09.jpg",
+    "price": 2190,
+    "image": "/images/ayakkabı/ayakkabı_1.webp",
     "category": "ayakkabi",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -494,48 +494,32 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_1.webp",
+      "/images/ayakkabı/ayakkabı_2.webp",
+      "/images/ayakkabı/ayakkabı_3.webp",
+      "/images/ayakkabı/ayakkabı_4.webp",
+      "/images/ayakkabı/ayakkabı_5.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3",
-      "#162238",
-      "#222222"
+      "#5a7fa3"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_1.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_2.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
-      },
-      {
-        "name": "Koyu Mavi",
-        "hex": "#162238",
-        "image": "/images/latest/latest-06.jpg"
-      },
-      {
-        "name": "Koyu Gri",
-        "hex": "#222222",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/ayakkabı/ayakkabı_3.webp"
       }
     ],
     "rating": 4.8,
@@ -1090,9 +1074,9 @@
     "id": 19,
     "slug": "suni-deri-duz-stretch-bot-19",
     "title": "Suni deri düz stretch bot",
-    "price": 2390,
+    "price": 2490,
     "badge": "YENİ",
-    "image": "/images/latest/latest-09.jpg",
+    "image": "/images/ayakkabı/ayakkabı_2.webp",
     "category": "ayakkabi",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -1109,36 +1093,38 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_2.webp",
+      "/images/ayakkabı/ayakkabı_3.webp",
+      "/images/ayakkabı/ayakkabı_4.webp",
+      "/images/ayakkabı/ayakkabı_5.webp",
+      "/images/ayakkabı/ayakkabı_6.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3"
+      "#5a7fa3",
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_2.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_3.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/ayakkabı/ayakkabı_4.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/ayakkabı/ayakkabı_5.webp"
       }
     ],
     "rating": 4.8,
@@ -1709,10 +1695,10 @@
     "id": 29,
     "slug": "bagcikli-postal-bot-29",
     "title": "Bağcıklı postal bot",
-    "price": 2390,
-    "oldPrice": 2790,
+    "price": 2790,
+    "oldPrice": 3190,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-09.jpg",
+    "image": "/images/ayakkabı/ayakkabı_3.webp",
     "category": "ayakkabi",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -1729,42 +1715,44 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_3.webp",
+      "/images/ayakkabı/ayakkabı_4.webp",
+      "/images/ayakkabı/ayakkabı_5.webp",
+      "/images/ayakkabı/ayakkabı_6.webp",
+      "/images/ayakkabı/ayakkabı_7.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
       "#5a7fa3",
-      "#162238"
+      "#162238",
+      "#222222"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_3.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_4.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/ayakkabı/ayakkabı_5.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/ayakkabı/ayakkabı_6.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/ayakkabı/ayakkabı_7.webp"
       }
     ],
     "rating": 4.8,
@@ -2319,8 +2307,8 @@
     "id": 39,
     "slug": "sivri-burun-topuklu-ayakkabi-39",
     "title": "Sivri burun topuklu ayakkabı",
-    "price": 2390,
-    "image": "/images/latest/latest-09.jpg",
+    "price": 2990,
+    "image": "/images/ayakkabı/ayakkabı_4.webp",
     "category": "ayakkabi",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -2337,48 +2325,32 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_4.webp",
+      "/images/ayakkabı/ayakkabı_5.webp",
+      "/images/ayakkabı/ayakkabı_6.webp",
+      "/images/ayakkabı/ayakkabı_7.webp",
+      "/images/ayakkabı/ayakkabı_8.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3",
-      "#162238",
-      "#222222"
+      "#5a7fa3"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_4.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_5.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
-      },
-      {
-        "name": "Koyu Mavi",
-        "hex": "#162238",
-        "image": "/images/latest/latest-06.jpg"
-      },
-      {
-        "name": "Koyu Gri",
-        "hex": "#222222",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/ayakkabı/ayakkabı_6.webp"
       }
     ],
     "rating": 4.8,
@@ -2932,10 +2904,10 @@
     "id": 49,
     "slug": "gunluk-beyaz-sneaker-49",
     "title": "Günlük beyaz sneaker",
-    "price": 2390,
-    "oldPrice": 2790,
+    "price": 3290,
+    "oldPrice": 3690,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-09.jpg",
+    "image": "/images/ayakkabı/ayakkabı_5.webp",
     "category": "ayakkabi",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -2952,36 +2924,38 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_5.webp",
+      "/images/ayakkabı/ayakkabı_6.webp",
+      "/images/ayakkabı/ayakkabı_7.webp",
+      "/images/ayakkabı/ayakkabı_8.webp",
+      "/images/ayakkabı/ayakkabı_9.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3"
+      "#5a7fa3",
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_5.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_6.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/ayakkabı/ayakkabı_7.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/ayakkabı/ayakkabı_8.webp"
       }
     ],
     "rating": 4.8,
@@ -3555,8 +3529,8 @@
     "id": 59,
     "slug": "suni-deri-topuklu-bot-59",
     "title": "Suni deri topuklu bot",
-    "price": 2390,
-    "image": "/images/latest/latest-09.jpg",
+    "price": 3590,
+    "image": "/images/ayakkabı/ayakkabı_6.webp",
     "category": "ayakkabi",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -3573,42 +3547,44 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_6.webp",
+      "/images/ayakkabı/ayakkabı_7.webp",
+      "/images/ayakkabı/ayakkabı_8.webp",
+      "/images/ayakkabı/ayakkabı_9.webp",
+      "/images/ayakkabı/ayakkabı_10.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
       "#5a7fa3",
-      "#162238"
+      "#162238",
+      "#222222"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_6.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_7.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/ayakkabı/ayakkabı_8.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/ayakkabı/ayakkabı_9.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/ayakkabı/ayakkabı_10.webp"
       }
     ],
     "rating": 4.8,
@@ -4162,10 +4138,10 @@
     "id": 69,
     "slug": "suni-deri-duz-stretch-bot-69",
     "title": "Suni deri düz stretch bot",
-    "price": 2390,
-    "oldPrice": 2790,
+    "price": 3890,
+    "oldPrice": 4290,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-09.jpg",
+    "image": "/images/ayakkabı/ayakkabı_7.webp",
     "category": "ayakkabi",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -4182,48 +4158,32 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_7.webp",
+      "/images/ayakkabı/ayakkabı_8.webp",
+      "/images/ayakkabı/ayakkabı_9.webp",
+      "/images/ayakkabı/ayakkabı_10.webp",
+      "/images/ayakkabı/ayakkabı_1.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3",
-      "#162238",
-      "#222222"
+      "#5a7fa3"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_7.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_8.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
-      },
-      {
-        "name": "Koyu Mavi",
-        "hex": "#162238",
-        "image": "/images/latest/latest-06.jpg"
-      },
-      {
-        "name": "Koyu Gri",
-        "hex": "#222222",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/ayakkabı/ayakkabı_9.webp"
       }
     ],
     "rating": 4.8,
@@ -4778,9 +4738,9 @@
     "id": 79,
     "slug": "bagcikli-postal-bot-79",
     "title": "Bağcıklı postal bot",
-    "price": 2390,
+    "price": 4190,
     "badge": "YENİ",
-    "image": "/images/latest/latest-09.jpg",
+    "image": "/images/ayakkabı/ayakkabı_8.webp",
     "category": "ayakkabi",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -4797,36 +4757,38 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_8.webp",
+      "/images/ayakkabı/ayakkabı_9.webp",
+      "/images/ayakkabı/ayakkabı_10.webp",
+      "/images/ayakkabı/ayakkabı_1.webp",
+      "/images/ayakkabı/ayakkabı_2.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3"
+      "#5a7fa3",
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_8.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_9.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/ayakkabı/ayakkabı_10.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/ayakkabı/ayakkabı_1.webp"
       }
     ],
     "rating": 4.8,
@@ -5397,10 +5359,10 @@
     "id": 89,
     "slug": "sivri-burun-topuklu-ayakkabi-89",
     "title": "Sivri burun topuklu ayakkabı",
-    "price": 2390,
-    "oldPrice": 2790,
+    "price": 4490,
+    "oldPrice": 4890,
     "badge": "İNDİRİM",
-    "image": "/images/latest/latest-09.jpg",
+    "image": "/images/ayakkabı/ayakkabı_9.webp",
     "category": "ayakkabi",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -5417,42 +5379,44 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_9.webp",
+      "/images/ayakkabı/ayakkabı_10.webp",
+      "/images/ayakkabı/ayakkabı_1.webp",
+      "/images/ayakkabı/ayakkabı_2.webp",
+      "/images/ayakkabı/ayakkabı_3.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
       "#5a7fa3",
-      "#162238"
+      "#162238",
+      "#222222"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_9.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_10.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/ayakkabı/ayakkabı_1.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/ayakkabı/ayakkabı_2.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/ayakkabı/ayakkabı_3.webp"
       }
     ],
     "rating": 4.8,
@@ -6007,8 +5971,8 @@
     "id": 99,
     "slug": "gunluk-beyaz-sneaker-99",
     "title": "Günlük beyaz sneaker",
-    "price": 2390,
-    "image": "/images/latest/latest-09.jpg",
+    "price": 4790,
+    "image": "/images/ayakkabı/ayakkabı_10.webp",
     "category": "ayakkabi",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -6025,48 +5989,38 @@
       "40"
     ],
     "gallery": [
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg"
+      "/images/ayakkabı/ayakkabı_10.webp",
+      "/images/ayakkabı/ayakkabı_1.webp",
+      "/images/ayakkabı/ayakkabı_2.webp",
+      "/images/ayakkabı/ayakkabı_3.webp",
+      "/images/ayakkabı/ayakkabı_4.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
       "#5a7fa3",
-      "#162238",
-      "#222222"
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/ayakkabı/ayakkabı_10.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/ayakkabı/ayakkabı_1.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/ayakkabı/ayakkabı_2.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-06.jpg"
-      },
-      {
-        "name": "Koyu Gri",
-        "hex": "#222222",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/ayakkabı/ayakkabı_3.webp"
       }
     ],
     "rating": 4.8,
