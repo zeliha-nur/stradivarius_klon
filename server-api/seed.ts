@@ -64,6 +64,20 @@ const jeanOverrides: Record<number, { image: string; price: number; gallery?: st
   91: { image: '/images/jean/jean_10.webp', price: 1990 }
 }
 
+// Pantolon kategorisindeki 10 ürünün özel görsel, başlık ve fiyat listesi
+const pantolonOverrides: Record<number, { title: string; image: string; price: number; tag?: string }> = {
+  2: { title: 'Çapraz belli şık bermuda', image: '/images/pantolon/pant_1.webp', price: 1690, tag: 'NIGHT OUT' },
+  12: { title: 'Bengalina yüksek bel çan pantolon', image: '/images/pantolon/pant_2.webp', price: 1690, tag: 'NIGHT OUT' },
+  22: { title: 'Düşük bel barrel jean', image: '/images/pantolon/pant_3.webp', price: 2190 },
+  32: { title: 'Düşük bel barrel jean', image: '/images/pantolon/pant_4.webp', price: 2190 },
+  42: { title: 'Straight fit suni deri pantolon', image: '/images/pantolon/pant_5.webp', price: 1890, tag: 'NIGHT OUT' },
+  52: { title: 'Kemerli dökümlü düz kesim pantolon', image: '/images/pantolon/pant_6.webp', price: 1890 },
+  62: { title: 'Ayarlanabilir düğmeli klasik pantolon', image: '/images/pantolon/pant_7.webp', price: 1890 },
+  72: { title: 'Yumuşak dokulu palazzo jogger pantolon', image: '/images/pantolon/pant_8.webp', price: 1890 },
+  82: { title: 'Bengalina yüksek bel çan pantolon', image: '/images/pantolon/pant_9.webp', price: 1690, tag: 'NIGHT OUT' },
+  92: { title: 'Kemerli dökümlü düz kesim pantolon', image: '/images/pantolon/pant_10.webp', price: 1890 }
+}
+
 const colorPalette = [
   { name: 'Açık Mavi', hex: '#9ab4c9' },
   { name: 'Kahverengi', hex: '#3b2b23' },
@@ -91,16 +105,18 @@ const products = Array.from({ length: 100 }, (_, i) => {
   const cat = categories[i % categories.length]!
   const brand = brands[i % brands.length]!
   const titlePool = baseTitles[cat.slug] ?? ['Yeni sezon ürün']
-  const baseTitle = titlePool[Math.floor(i / categories.length) % titlePool.length]!
   const customJean = cat.slug === 'jean' ? jeanOverrides[id] : undefined
+  const customPantolon = cat.slug === 'pantolon' ? pantolonOverrides[id] : undefined
+  const custom = customJean || customPantolon
 
-  const price = customJean ? customJean.price : 790 + (i % 10) * 200
-  const hasDiscount = !customJean && i % 4 === 0
-  const img = customJean ? customJean.image : sampleImages[i % sampleImages.length]!
-  const sizes = cat.slug === 'jean' ? ['32', '34', '36', '38', '40', '42'] : cat.slug === 'ayakkabi' ? ['36', '37', '38', '39', '40'] : ['XS', 'S', 'M', 'L', 'XL']
+  const baseTitle = customPantolon?.title ?? titlePool[Math.floor(i / categories.length) % titlePool.length]!
+  const price = custom ? custom.price : 790 + (i % 10) * 200
+  const hasDiscount = !custom && i % 4 === 0
+  const img = custom ? custom.image : sampleImages[i % sampleImages.length]!
+  const sizes = cat.slug === 'jean' || cat.slug === 'pantolon' ? ['32', '34', '36', '38', '40', '42'] : cat.slug === 'ayakkabi' ? ['36', '37', '38', '39', '40'] : ['XS', 'S', 'M', 'L', 'XL']
   const variants = colorPalette.slice(0, 3 + (i % 3)).map((c, idx) => ({
     ...c,
-    image: idx === 0 && customJean ? customJean.image : sampleImages[(i + idx) % sampleImages.length]!
+    image: idx === 0 && custom ? custom.image : sampleImages[(i + idx) % sampleImages.length]!
   }))
 
   return {
@@ -112,7 +128,7 @@ const products = Array.from({ length: 100 }, (_, i) => {
     image: img,
     category: cat.slug,
     brand: brand.slug,
-    tag: i % 2 === 0 ? 'NIGHT OUT' : 'NEW COLLECTION',
+    tag: customPantolon?.tag ?? (i % 2 === 0 ? 'NIGHT OUT' : 'NEW COLLECTION'),
     code: `${1400 + id}/${100 + (id % 899)}/712`,
     modelInfo: 'MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36',
     description: `${baseTitle}. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.`,
@@ -121,13 +137,13 @@ const products = Array.from({ length: 100 }, (_, i) => {
     sizes,
     gallery: customJean?.gallery
       ? customJean.gallery
-      : customJean
-        ? [customJean.image, ...Array.from({ length: 8 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!)]
+      : custom
+        ? [custom.image, ...Array.from({ length: 8 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!)]
         : Array.from({ length: 9 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!),
     colors: variants.map((v) => v.hex),
     colorVariants: variants,
     rating: Number((4 + (i % 10) * 0.1).toFixed(1)),
-    inStock: customJean ? true : i % 11 !== 0
+    inStock: custom ? true : i % 11 !== 0
   }
 })
 

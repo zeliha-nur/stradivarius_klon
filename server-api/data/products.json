@@ -60,26 +60,28 @@
   },
   {
     "id": 2,
-    "slug": "ayarlanabilir-düğmeli-klasik-pantolon-2",
-    "title": "Ayarlanabilir düğmeli klasik pantolon",
-    "price": 990,
-    "image": "/images/latest/latest-06.jpg",
+    "slug": "çapraz-belli-şık-bermuda-2",
+    "title": "Çapraz belli şık bermuda",
+    "price": 1690,
+    "image": "/images/pantolon/pant_1.webp",
     "category": "pantolon",
     "brand": "str-denim",
-    "tag": "NEW COLLECTION",
+    "tag": "NIGHT OUT",
     "code": "1402/102/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Ayarlanabilir düğmeli klasik pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Çapraz belli şık bermuda. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_1.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -87,8 +89,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -100,7 +101,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_1.webp"
       },
       {
         "name": "Kahverengi",
@@ -698,26 +699,28 @@
   },
   {
     "id": 12,
-    "slug": "geniş-paça-krep-pantolon-12",
-    "title": "Geniş paça krep pantolon",
-    "price": 990,
-    "image": "/images/latest/latest-06.jpg",
+    "slug": "bengalina-yüksek-bel-çan-pantolon-12",
+    "title": "Bengalina yüksek bel çan pantolon",
+    "price": 1690,
+    "image": "/images/pantolon/pant_2.webp",
     "category": "pantolon",
     "brand": "str-teen",
-    "tag": "NEW COLLECTION",
+    "tag": "NIGHT OUT",
     "code": "1412/112/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Geniş paça krep pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Bengalina yüksek bel çan pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_2.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -725,8 +728,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -739,7 +741,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_2.webp"
       },
       {
         "name": "Kahverengi",
@@ -763,7 +765,7 @@
       }
     ],
     "rating": 4.1,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": 13,
@@ -1341,27 +1343,29 @@
   },
   {
     "id": 22,
-    "slug": "yüksek-bel-pileli-pantolon-22",
-    "title": "Yüksek bel pileli pantolon",
-    "price": 990,
+    "slug": "düşük-bel-barrel-jean-22",
+    "title": "Düşük bel barrel jean",
+    "price": 2190,
     "badge": "YENİ",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/pantolon/pant_3.webp",
     "category": "pantolon",
     "brand": "basic-essentials",
     "tag": "NEW COLLECTION",
     "code": "1422/122/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Yüksek bel pileli pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Düşük bel barrel jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_3.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -1369,8 +1373,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -1381,7 +1384,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_3.webp"
       },
       {
         "name": "Kahverengi",
@@ -1973,26 +1976,28 @@
   },
   {
     "id": 32,
-    "slug": "kargo-cepli-rahat-pantolon-32",
-    "title": "Kargo cepli rahat pantolon",
-    "price": 990,
-    "image": "/images/latest/latest-06.jpg",
+    "slug": "düşük-bel-barrel-jean-32",
+    "title": "Düşük bel barrel jean",
+    "price": 2190,
+    "image": "/images/pantolon/pant_4.webp",
     "category": "pantolon",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
     "code": "1432/132/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kargo cepli rahat pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Düşük bel barrel jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_4.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -2000,8 +2005,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -2013,7 +2017,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_4.webp"
       },
       {
         "name": "Kahverengi",
@@ -2610,26 +2614,28 @@
   },
   {
     "id": 42,
-    "slug": "düz-kesim-ofis-pantolonu-42",
-    "title": "Düz kesim ofis pantolonu",
-    "price": 990,
-    "image": "/images/latest/latest-06.jpg",
+    "slug": "straight-fit-suni-deri-pantolon-42",
+    "title": "Straight fit suni deri pantolon",
+    "price": 1890,
+    "image": "/images/pantolon/pant_5.webp",
     "category": "pantolon",
     "brand": "str-denim",
-    "tag": "NEW COLLECTION",
+    "tag": "NIGHT OUT",
     "code": "1442/142/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Düz kesim ofis pantolonu. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Straight fit suni deri pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_5.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -2637,8 +2643,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -2651,7 +2656,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_5.webp"
       },
       {
         "name": "Kahverengi",
@@ -3253,27 +3258,29 @@
   },
   {
     "id": 52,
-    "slug": "ayarlanabilir-düğmeli-klasik-pantolon-52",
-    "title": "Ayarlanabilir düğmeli klasik pantolon",
-    "price": 990,
+    "slug": "kemerli-dökümlü-düz-kesim-pantolon-52",
+    "title": "Kemerli dökümlü düz kesim pantolon",
+    "price": 1890,
     "badge": "YENİ",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/pantolon/pant_6.webp",
     "category": "pantolon",
     "brand": "str-teen",
     "tag": "NEW COLLECTION",
     "code": "1452/152/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Ayarlanabilir düğmeli klasik pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kemerli dökümlü düz kesim pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_6.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -3281,8 +3288,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -3293,7 +3299,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_6.webp"
       },
       {
         "name": "Kahverengi",
@@ -3886,26 +3892,28 @@
   },
   {
     "id": 62,
-    "slug": "geniş-paça-krep-pantolon-62",
-    "title": "Geniş paça krep pantolon",
-    "price": 990,
-    "image": "/images/latest/latest-06.jpg",
+    "slug": "ayarlanabilir-düğmeli-klasik-pantolon-62",
+    "title": "Ayarlanabilir düğmeli klasik pantolon",
+    "price": 1890,
+    "image": "/images/pantolon/pant_7.webp",
     "category": "pantolon",
     "brand": "basic-essentials",
     "tag": "NEW COLLECTION",
     "code": "1462/162/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Geniş paça krep pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Ayarlanabilir düğmeli klasik pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_7.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -3913,8 +3921,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -3926,7 +3933,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_7.webp"
       },
       {
         "name": "Kahverengi",
@@ -4524,26 +4531,28 @@
   },
   {
     "id": 72,
-    "slug": "yüksek-bel-pileli-pantolon-72",
-    "title": "Yüksek bel pileli pantolon",
-    "price": 990,
-    "image": "/images/latest/latest-06.jpg",
+    "slug": "yumuşak-dokulu-palazzo-jogger-pantolon-72",
+    "title": "Yumuşak dokulu palazzo jogger pantolon",
+    "price": 1890,
+    "image": "/images/pantolon/pant_8.webp",
     "category": "pantolon",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
     "code": "1472/172/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Yüksek bel pileli pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Yumuşak dokulu palazzo jogger pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_8.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -4551,8 +4560,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -4565,7 +4573,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_8.webp"
       },
       {
         "name": "Kahverengi",
@@ -5167,27 +5175,29 @@
   },
   {
     "id": 82,
-    "slug": "kargo-cepli-rahat-pantolon-82",
-    "title": "Kargo cepli rahat pantolon",
-    "price": 990,
+    "slug": "bengalina-yüksek-bel-çan-pantolon-82",
+    "title": "Bengalina yüksek bel çan pantolon",
+    "price": 1690,
     "badge": "YENİ",
-    "image": "/images/latest/latest-06.jpg",
+    "image": "/images/pantolon/pant_9.webp",
     "category": "pantolon",
     "brand": "str-denim",
-    "tag": "NEW COLLECTION",
+    "tag": "NIGHT OUT",
     "code": "1482/182/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kargo cepli rahat pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Bengalina yüksek bel çan pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_9.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -5195,8 +5205,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -5207,7 +5216,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_9.webp"
       },
       {
         "name": "Kahverengi",
@@ -5799,26 +5808,28 @@
   },
   {
     "id": 92,
-    "slug": "düz-kesim-ofis-pantolonu-92",
-    "title": "Düz kesim ofis pantolonu",
-    "price": 990,
-    "image": "/images/latest/latest-06.jpg",
+    "slug": "kemerli-dökümlü-düz-kesim-pantolon-92",
+    "title": "Kemerli dökümlü düz kesim pantolon",
+    "price": 1890,
+    "image": "/images/pantolon/pant_10.webp",
     "category": "pantolon",
     "brand": "str-teen",
     "tag": "NEW COLLECTION",
     "code": "1492/192/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Düz kesim ofis pantolonu. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kemerli dökümlü düz kesim pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
-      "XS",
-      "S",
-      "M",
-      "L",
-      "XL"
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42"
     ],
     "gallery": [
+      "/images/pantolon/pant_10.webp",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
       "/images/latest/latest-09.jpg",
@@ -5826,8 +5837,7 @@
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg"
+      "/images/latest/latest-09.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -5839,7 +5849,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/pantolon/pant_10.webp"
       },
       {
         "name": "Kahverengi",
