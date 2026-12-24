@@ -17,6 +17,9 @@ const viewMode = ref<'editorial' | 'grid2' | 'grid4'>('editorial')
 const showFilterPanel = ref(false)
 const addedToast = ref('')
 
+// Beyaz arka planlı (light theme) kategoriler
+const isLightCategory = computed(() => slug.value === 'pantolon')
+
 const subFiltersByCategory: Record<string, string[]> = {
   jean: [
     'TÜMÜNÜ GÖR',
@@ -31,6 +34,18 @@ const subFiltersByCategory: Record<string, string[]> = {
     'DÜŞÜK BEL',
     'KISA - UZUN',
     'STR TEEN'
+  ],
+  pantolon: [
+    'TÜMÜNÜ GÖR',
+    'EŞOFMAN',
+    'SMART CASUAL',
+    'BARREL',
+    'KARGO',
+    'EKOSE',
+    'BERMUDA ŞORT',
+    'KISA - UZUN',
+    'STR TEEN',
+    'SPORT GİYİM'
   ]
 }
 
@@ -127,6 +142,7 @@ function formatPrice(val: number): string {
 
 // Editöryel modda: 0 = ortalanmış tek büyük, 1-2 = yan yana 2'li, 3 = ortalanmış tek büyük...
 function isCenteredEditorial(idx: number): boolean {
+  if (isLightCategory.value) return false
   return idx % 3 === 0
 }
 
@@ -137,12 +153,16 @@ useSeoMeta({
 </script>
 
 <template>
-  <section ref="pageEl" class="category-page">
-    <!-- Şeffaf Üst Kategori & Filtre Çubuğu -->
+  <section ref="pageEl" class="category-page" :class="{ 'theme-light': isLightCategory }">
+    <!-- Başlık (sticky dışında: kaydırınca sayfa ile birlikte yukarı gider) -->
+    <div class="editorial-title-wrap">
+      <h1 class="editorial-title">{{ categoryTitle }}</h1>
+    </div>
+
+    <!-- Şeffaf Yapışkan Filtre Çubuğu (sadece alt kategoriler + görünüm + filtrele) -->
     <div class="editorial-topbar">
       <div class="topbar-inner">
         <div class="topbar-left">
-          <h1 class="editorial-title">{{ categoryTitle }}</h1>
           <div class="subfilter-list">
             <button
               v-for="sub in currentSubFilters"
@@ -250,14 +270,19 @@ useSeoMeta({
 
     <!-- Ürün Akışı -->
     <template v-else>
-      <div class="products-flow" :class="`mode-${viewMode}`">
+      <div
+        class="products-flow"
+        :class="[`mode-${viewMode}`, { 'pantolon-flow': isLightCategory && viewMode === 'editorial' }]"
+      >
         <article
           v-for="(item, idx) in filteredProducts"
           :key="item.id"
           class="editorial-card"
           :class="{
             'is-centered': viewMode === 'editorial' && isCenteredEditorial(idx),
-            'is-half': viewMode === 'editorial' && !isCenteredEditorial(idx)
+            'is-half': viewMode === 'editorial' && !isCenteredEditorial(idx),
+            'is-hero-pair': isLightCategory && viewMode === 'editorial' && idx < 2,
+            'is-contained-pair': isLightCategory && viewMode === 'editorial' && idx >= 2
           }"
         >
           <div class="card-media">
@@ -363,7 +388,7 @@ useSeoMeta({
   font-family: 'Barlow', 'Helvetica Neue', Arial, sans-serif;
 }
 
-/* Sabit parallax beton doku katmanı */
+/* Sabit parallax beton doku katmanı (Jean gibi koyu arka planlı kategoriler) */
 .category-page::before {
   content: '';
   position: fixed;
@@ -381,24 +406,44 @@ useSeoMeta({
   will-change: transform;
 }
 
+/* Beyaz Arka Planlı Tema (Pantolon) */
+.category-page.theme-light {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.category-page.theme-light::before {
+  display: none;
+}
+
 .category-page > * {
   position: relative;
   z-index: 1;
 }
 
-/* Tam Şeffaf Üst Bar (ürünler kayarken duvar dokusu görünür) */
+/* Başlık: kaydırınca sayfa ile birlikte yukarı gider */
+.editorial-title-wrap {
+  padding: 20px 28px 6px;
+}
+
+/* Tam Şeffaf Yapışkan Filtre Çubuğu */
 .editorial-topbar {
   position: sticky;
   top: 72px;
   z-index: 40;
   background: transparent;
   color: #ffffff;
-  padding: 20px 28px 18px;
+  padding: 10px 28px 14px;
+}
+
+.theme-light .editorial-topbar {
+  background: transparent;
+  color: #111111;
 }
 
 .topbar-inner {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
   gap: 24px;
   flex-wrap: wrap;
@@ -407,7 +452,7 @@ useSeoMeta({
 .topbar-left {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
 }
 
 .editorial-title {
@@ -417,6 +462,11 @@ useSeoMeta({
   margin: 0;
   color: #ffffff;
   text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+.theme-light .editorial-title {
+  color: #111111;
+  text-shadow: none;
 }
 
 .subfilter-list {
@@ -438,13 +488,27 @@ useSeoMeta({
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
 }
 
+.theme-light .subfilter-btn {
+  color: #555555;
+  text-shadow: none;
+}
+
 .subfilter-btn:hover {
   color: #ffffff;
+}
+
+.theme-light .subfilter-btn:hover {
+  color: #111111;
 }
 
 .subfilter-btn.active {
   color: #ffffff;
   border-color: #ffffff;
+}
+
+.theme-light .subfilter-btn.active {
+  color: #111111;
+  border-color: #111111;
 }
 
 .topbar-right {
@@ -468,6 +532,11 @@ useSeoMeta({
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
 }
 
+.theme-light .control-label {
+  color: #111111;
+  text-shadow: none;
+}
+
 .view-icon-btn {
   border: none;
   background: transparent;
@@ -479,8 +548,16 @@ useSeoMeta({
   cursor: pointer;
 }
 
+.theme-light .view-icon-btn {
+  color: rgba(17, 17, 17, 0.35);
+}
+
 .view-icon-btn.active {
   color: #ffffff;
+}
+
+.theme-light .view-icon-btn.active {
+  color: #111111;
 }
 
 .filter-toggle-btn {
@@ -497,6 +574,11 @@ useSeoMeta({
   cursor: pointer;
 }
 
+.theme-light .filter-toggle-btn {
+  background: #111111;
+  color: #ffffff;
+}
+
 .filter-dropdown {
   margin-top: 14px;
   padding-top: 12px;
@@ -508,9 +590,17 @@ useSeoMeta({
   gap: 12px;
 }
 
+.theme-light .filter-dropdown {
+  border-top-color: #e5e5e5;
+}
+
 .filter-count {
   font-size: 12px;
   color: #ffffff;
+}
+
+.theme-light .filter-count {
+  color: #111111;
 }
 
 .sort-pills {
@@ -528,9 +618,21 @@ useSeoMeta({
   cursor: pointer;
 }
 
+.theme-light .sort-pills button {
+  border-color: #cccccc;
+  background: #ffffff;
+  color: #111111;
+}
+
 .sort-pills button.active {
   background: #ffffff;
   color: #111111;
+}
+
+.theme-light .sort-pills button.active {
+  background: #111111;
+  color: #ffffff;
+  border-color: #111111;
 }
 
 /* Editöryel & Grid Akışları */
@@ -552,6 +654,35 @@ useSeoMeta({
 
 .products-flow.mode-editorial .editorial-card.is-half {
   grid-column: span 1;
+}
+
+/* Pantolon özel düzeni: ilk 2 ürün tam genişlik (boşluksuz), sonrakiler birbirine yakın ortalanmış 2'li */
+.products-flow.pantolon-flow {
+  gap: 32px 16px;
+  padding-top: 0;
+}
+
+.products-flow.pantolon-flow .editorial-card.is-hero-pair {
+  grid-column: span 1;
+}
+
+.products-flow.pantolon-flow .editorial-card.is-hero-pair .card-info {
+  padding: 10px 16px 0;
+}
+
+.products-flow.pantolon-flow .editorial-card.is-contained-pair {
+  grid-column: span 1;
+  width: 100%;
+  max-width: 540px;
+  margin: 0;
+}
+
+.products-flow.pantolon-flow .editorial-card.is-contained-pair:nth-child(odd) {
+  justify-self: end;
+}
+
+.products-flow.pantolon-flow .editorial-card.is-contained-pair:nth-child(even) {
+  justify-self: start;
 }
 
 .products-flow.mode-grid2 {
@@ -579,6 +710,10 @@ useSeoMeta({
   aspect-ratio: 3 / 4;
   overflow: hidden;
   background: rgba(242, 242, 242, 0.25);
+}
+
+.theme-light .card-media {
+  background: #ffffff;
 }
 
 .media-link {
@@ -688,6 +823,11 @@ useSeoMeta({
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
 }
 
+.theme-light .item-title {
+  color: #111111;
+  text-shadow: none;
+}
+
 .item-title:hover {
   text-decoration: underline;
 }
@@ -698,6 +838,11 @@ useSeoMeta({
   color: #ffffff;
   margin: 0;
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
+}
+
+.theme-light .item-price {
+  color: #111111;
+  text-shadow: none;
 }
 
 .info-right {
@@ -713,6 +858,10 @@ useSeoMeta({
   border: 1px solid rgba(255, 255, 255, 0.5);
 }
 
+.theme-light .variant-thumb {
+  border-color: rgba(17, 17, 17, 0.15);
+}
+
 .state-box {
   padding: 80px 20px;
   text-align: center;
@@ -720,8 +869,16 @@ useSeoMeta({
   color: #ffffff;
 }
 
+.theme-light .state-box {
+  color: #111111;
+}
+
 .error-box {
   color: #ffe4e6;
+}
+
+.theme-light .error-box {
+  color: #b91c1c;
 }
 
 .retry-btn {
@@ -753,6 +910,11 @@ useSeoMeta({
   cursor: pointer;
 }
 
+.theme-light .page-btn {
+  border-color: #111111;
+  color: #111111;
+}
+
 .page-btn:disabled {
   opacity: 0.35;
   cursor: not-allowed;
@@ -762,6 +924,10 @@ useSeoMeta({
   font-size: 13px;
   font-weight: 600;
   color: #ffffff;
+}
+
+.theme-light .page-info {
+  color: #111111;
 }
 
 .added-toast {
@@ -784,15 +950,26 @@ useSeoMeta({
   .products-flow.mode-editorial .editorial-card.is-centered {
     width: 82%;
   }
+  .products-flow.pantolon-flow .editorial-card.is-contained-pair {
+    max-width: none;
+  }
 }
 
 @media (max-width: 640px) {
+  .editorial-title-wrap {
+    padding: 16px 16px 4px;
+  }
   .editorial-topbar {
-    padding: 14px 16px;
+    padding: 10px 16px;
   }
   .products-flow.mode-editorial .editorial-card.is-centered {
     width: 100%;
     margin: 0;
+  }
+  .products-flow.pantolon-flow .editorial-card.is-contained-pair {
+    width: 100%;
+    max-width: none;
+    padding: 0 12px;
   }
   .products-flow.mode-grid4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
