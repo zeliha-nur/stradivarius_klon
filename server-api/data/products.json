@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "slug": "d80-barrel-fit-jean-1",
-    "title": "D80 barrel fit jean",
+    "slug": "d92-straight-fit-genis-paca-jean-1",
+    "title": "D92 Straight fit geniş paça jean",
     "price": 2190,
     "badge": "YENİ",
     "image": "/images/jean/d-80_barel_fit_ana_görsel.webp",
@@ -11,7 +11,7 @@
     "tag": "NIGHT OUT",
     "code": "1401/101/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "D80 barrel fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "D92 Straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -60,8 +60,8 @@
   },
   {
     "id": 2,
-    "slug": "dik-yakalı-balon-ceket-2",
-    "title": "Dik yakalı balon ceket",
+    "slug": "yuksek-bel-bol-paca-pantolon-2",
+    "title": "Yüksek bel bol paça pantolon",
     "price": 2190,
     "image": "/images/pantolon/pant_1.webp",
     "category": "pantolon",
@@ -69,7 +69,7 @@
     "tag": "NIGHT OUT",
     "code": "1402/102/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Dik yakalı balon ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Yüksek bel bol paça pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -124,8 +124,8 @@
   },
   {
     "id": 3,
-    "slug": "deri-topuklu-bot-3",
-    "title": "Deri topuklu bot",
+    "slug": "saten-midi-elbise-3",
+    "title": "Saten midi elbise",
     "price": 3990,
     "image": "/images/elbise/elbise_1.webp",
     "category": "elbise",
@@ -133,7 +133,7 @@
     "tag": "NIGHT OUT",
     "code": "1403/103/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Deri topuklu bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Saten midi elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -189,8 +189,8 @@
   },
   {
     "id": 4,
-    "slug": "kruvaze-dugmeli-yun-ceket-4",
-    "title": "Kruvaze düğmeli yün ceket",
+    "slug": "dik-yakali-balon-ceket-4",
+    "title": "Dik yakalı balon ceket",
     "price": 2490,
     "badge": "YENİ",
     "image": "/images/ceket/ceket_1.webp",
@@ -199,7 +199,7 @@
     "tag": "NEW COLLECTION",
     "code": "1404/104/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kruvaze düğmeli yün ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Dik yakalı balon ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -243,8 +243,8 @@
   },
   {
     "id": 5,
-    "slug": "suni-deri-düz-stretch-bot-5",
-    "title": "Suni deri düz stretch bot",
+    "slug": "basic-pamuklu-tisort-5",
+    "title": "Basic pamuklu tişört",
     "price": 2190,
     "image": "/images/tişört/tişört_1.webp",
     "category": "tisort",
@@ -252,7 +252,7 @@
     "tag": "NIGHT OUT",
     "code": "1405/105/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Suni deri düz stretch bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Basic pamuklu tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -302,8 +302,8 @@
   },
   {
     "id": 6,
-    "slug": "d92-straight-fit-geniş-paça-jean-6",
-    "title": "D92 Straight fit geniş paça jean",
+    "slug": "oversize-orgu-triko-kazak-6",
+    "title": "Oversize örgü triko kazak",
     "price": 1990,
     "image": "/images/triko/triko_1.webp",
     "category": "triko",
@@ -311,7 +311,7 @@
     "tag": "NEW COLLECTION",
     "code": "1406/106/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "D92 Straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Oversize örgü triko kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -367,8 +367,8 @@
   },
   {
     "id": 7,
-    "slug": "suni-deri-topuklu-bot-7",
-    "title": "Suni deri topuklu bot",
+    "slug": "oversize-poplin-gomlek-7",
+    "title": "Oversize poplin gömlek",
     "price": 3990,
     "badge": "YENİ",
     "image": "/images/latest/latest-06.jpg",
@@ -377,7 +377,7 @@
     "tag": "NIGHT OUT",
     "code": "1407/107/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Suni deri topuklu bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Oversize poplin gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -488,8 +488,8 @@
   },
   {
     "id": 9,
-    "slug": "dik-yaka-kaşe-ceket-9",
-    "title": "Dik yaka kaşe ceket",
+    "slug": "suni-deri-topuklu-bot-9",
+    "title": "Suni deri topuklu bot",
     "price": 2890,
     "image": "/images/latest/latest-09.jpg",
     "category": "ayakkabi",
@@ -497,7 +497,7 @@
     "tag": "NIGHT OUT",
     "code": "1409/109/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Dik yaka kaşe ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Suni deri topuklu bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -615,8 +615,8 @@
   },
   {
     "id": 11,
-    "slug": "d92-straight-fit-geniş-paça-jean-11",
-    "title": "D92 straight fit geniş paça jean",
+    "slug": "yuksek-bel-mom-jean-11",
+    "title": "Yüksek bel mom jean",
     "price": 2190,
     "image": "/images/jean_2.webp",
     "category": "jean",
@@ -624,7 +624,7 @@
     "tag": "NIGHT OUT",
     "code": "1411/111/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "D92 straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Yüksek bel mom jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -679,8 +679,8 @@
   },
   {
     "id": 12,
-    "slug": "bengalina-yüksek-bel-çan-pantolon-12",
-    "title": "Bengalina yüksek bel çan pantolon",
+    "slug": "pileli-kumas-pantolon-12",
+    "title": "Pileli kumaş pantolon",
     "price": 1690,
     "image": "/images/pantolon/pant_2.webp",
     "category": "pantolon",
@@ -688,7 +688,7 @@
     "tag": "NIGHT OUT",
     "code": "1412/112/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Bengalina yüksek bel çan pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Pileli kumaş pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -749,8 +749,8 @@
   },
   {
     "id": 13,
-    "slug": "saten-askılı-midi-elbise-13",
-    "title": "Saten askılı midi elbise",
+    "slug": "buzgulu-mini-elbise-13",
+    "title": "Büzgülü mini elbise",
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
@@ -760,7 +760,7 @@
     "tag": "NIGHT OUT",
     "code": "1413/113/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Saten askılı midi elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Büzgülü mini elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -804,8 +804,8 @@
   },
   {
     "id": 14,
-    "slug": "oversize-suni-deri-biker-ceket-14",
-    "title": "Oversize suni deri biker ceket",
+    "slug": "oversize-suni-deri-ceket-14",
+    "title": "Oversize suni deri ceket",
     "price": 3190,
     "image": "/images/ceket/ceket_2.webp",
     "category": "ceket",
@@ -813,7 +813,7 @@
     "tag": "NEW COLLECTION",
     "code": "1414/114/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Oversize suni deri biker ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Oversize suni deri ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -863,8 +863,8 @@
   },
   {
     "id": 15,
-    "slug": "fitted-fit-basic-t-shirt-15",
-    "title": "Fitted fit basic t-shirt",
+    "slug": "oversize-baskili-tisort-15",
+    "title": "Oversize baskılı tişört",
     "price": 1590,
     "image": "/images/tişört/tişört_2.webp",
     "category": "tisort",
@@ -872,7 +872,7 @@
     "tag": "NIGHT OUT",
     "code": "1415/115/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Fitted fit basic t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Oversize baskılı tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -928,8 +928,8 @@
   },
   {
     "id": 16,
-    "slug": "v-yaka-düğmeli-hırka-16",
-    "title": "V yaka düğmeli hırka",
+    "slug": "yumusak-dokulu-hirka-16",
+    "title": "Yumuşak dokulu hırka",
     "price": 1790,
     "badge": "YENİ",
     "image": "/images/triko/triko_2.webp",
@@ -938,7 +938,7 @@
     "tag": "NEW COLLECTION",
     "code": "1416/116/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "V yaka düğmeli hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Yumuşak dokulu hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -982,8 +982,8 @@
   },
   {
     "id": 17,
-    "slug": "saten-dökümlü-gömlek-17",
-    "title": "Saten dökümlü gömlek",
+    "slug": "keten-karisimli-gomlek-17",
+    "title": "Keten karışımlı gömlek",
     "price": 1990,
     "oldPrice": 2390,
     "badge": "İNDİRİM",
@@ -993,7 +993,7 @@
     "tag": "NIGHT OUT",
     "code": "1417/117/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Saten dökümlü gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Keten karışımlı gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1116,8 +1116,8 @@
   },
   {
     "id": 19,
-    "slug": "kalın-tabanlı-chelsea-bot-19",
-    "title": "Kalın tabanlı chelsea bot",
+    "slug": "suni-deri-duz-stretch-bot-19",
+    "title": "Suni deri düz stretch bot",
     "price": 2390,
     "badge": "YENİ",
     "image": "/images/latest/latest-09.jpg",
@@ -1126,7 +1126,7 @@
     "tag": "NIGHT OUT",
     "code": "1419/119/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kalın tabanlı chelsea bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Suni deri düz stretch bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1237,8 +1237,8 @@
   },
   {
     "id": 21,
-    "slug": "d91-düşük-bel-geniş-paça-jean-21",
-    "title": "D91 düşük bel geniş paça jean",
+    "slug": "wide-leg-bol-paca-jean-21",
+    "title": "Wide leg bol paça jean",
     "price": 2190,
     "image": "/images/jean_3.webp",
     "category": "jean",
@@ -1246,7 +1246,7 @@
     "tag": "NIGHT OUT",
     "code": "1421/121/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "D91 düşük bel geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Wide leg bol paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1307,8 +1307,8 @@
   },
   {
     "id": 22,
-    "slug": "düşük-bel-barrel-jean-22",
-    "title": "Düşük bel barrel jean",
+    "slug": "genis-paca-kargo-pantolon-22",
+    "title": "Geniş paça kargo pantolon",
     "price": 2190,
     "badge": "YENİ",
     "image": "/images/pantolon/pant_3.webp",
@@ -1317,7 +1317,7 @@
     "tag": "NEW COLLECTION",
     "code": "1422/122/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Düşük bel barrel jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Geniş paça kargo pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1366,8 +1366,8 @@
   },
   {
     "id": 23,
-    "slug": "triko-bodycon-elbise-23",
-    "title": "Triko bodycon elbise",
+    "slug": "ribanali-uzun-elbise-23",
+    "title": "Ribanalı uzun elbise",
     "price": 1190,
     "image": "/images/elbise/elbise_3.webp",
     "category": "elbise",
@@ -1375,7 +1375,7 @@
     "tag": "NIGHT OUT",
     "code": "1423/123/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Triko bodycon elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Ribanalı uzun elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1425,8 +1425,8 @@
   },
   {
     "id": 24,
-    "slug": "kruveze-kesim-blazer-ceket-24",
-    "title": "Kruveze kesim blazer ceket",
+    "slug": "klasik-kesim-blazer-ceket-24",
+    "title": "Klasik kesim blazer ceket",
     "price": 2790,
     "image": "/images/ceket/ceket_3.webp",
     "category": "ceket",
@@ -1434,7 +1434,7 @@
     "tag": "NEW COLLECTION",
     "code": "1424/124/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kruveze kesim blazer ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Klasik kesim blazer ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1490,8 +1490,8 @@
   },
   {
     "id": 25,
-    "slug": "baskılı-oversize-t-shirt-25",
-    "title": "Baskılı oversize t-shirt",
+    "slug": "fitilli-kisa-kol-tisort-25",
+    "title": "Fitilli kısa kol tişört",
     "price": 1590,
     "oldPrice": 1990,
     "badge": "İNDİRİM",
@@ -1501,7 +1501,7 @@
     "tag": "NIGHT OUT",
     "code": "1425/125/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Baskılı oversize t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Fitilli kısa kol tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1545,8 +1545,8 @@
   },
   {
     "id": 26,
-    "slug": "çizgili-oversize-triko-26",
-    "title": "Çizgili oversize triko",
+    "slug": "balikci-yaka-triko-26",
+    "title": "Balıkçı yaka triko",
     "price": 1790,
     "image": "/images/triko/triko_3.webp",
     "category": "triko",
@@ -1554,7 +1554,7 @@
     "tag": "NEW COLLECTION",
     "code": "1426/126/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Çizgili oversize triko. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Balıkçı yaka triko. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1604,8 +1604,8 @@
   },
   {
     "id": 27,
-    "slug": "çizgili-boyfriend-gömlek-27",
-    "title": "Çizgili boyfriend gömlek",
+    "slug": "cizgili-klasik-gomlek-27",
+    "title": "Çizgili klasik gömlek",
     "price": 1990,
     "image": "/images/latest/latest-06.jpg",
     "category": "gomlek",
@@ -1613,7 +1613,7 @@
     "tag": "NIGHT OUT",
     "code": "1427/127/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Çizgili boyfriend gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Çizgili klasik gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1731,8 +1731,8 @@
   },
   {
     "id": 29,
-    "slug": "klasik-rugan-loafer-29",
-    "title": "Klasik rugan loafer",
+    "slug": "bagcikli-postal-bot-29",
+    "title": "Bağcıklı postal bot",
     "price": 2390,
     "oldPrice": 2790,
     "badge": "İNDİRİM",
@@ -1742,7 +1742,7 @@
     "tag": "NIGHT OUT",
     "code": "1429/129/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Klasik rugan loafer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Bağcıklı postal bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1865,8 +1865,8 @@
   },
   {
     "id": 31,
-    "slug": "çapraz-belli-baggy-jean-31",
-    "title": "Çapraz belli baggy jean",
+    "slug": "flared-ispanyol-paca-jean-31",
+    "title": "Flared ispanyol paça jean",
     "price": 1990,
     "badge": "YENİ",
     "image": "/images/jean_4.webp",
@@ -1875,7 +1875,7 @@
     "tag": "NIGHT OUT",
     "code": "1431/131/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Çapraz belli baggy jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Flared ispanyol paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1924,8 +1924,8 @@
   },
   {
     "id": 32,
-    "slug": "düşük-bel-barrel-jean-32",
-    "title": "Düşük bel barrel jean",
+    "slug": "straight-fit-pantolon-32",
+    "title": "Straight fit pantolon",
     "price": 2190,
     "image": "/images/pantolon/pant_4.webp",
     "category": "pantolon",
@@ -1933,7 +1933,7 @@
     "tag": "NEW COLLECTION",
     "code": "1432/132/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Düşük bel barrel jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Straight fit pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -1988,8 +1988,8 @@
   },
   {
     "id": 33,
-    "slug": "oversize-gömlek-elbise-33",
-    "title": "Oversize gömlek elbise",
+    "slug": "v-yaka-drapeli-elbise-33",
+    "title": "V yaka drapeli elbise",
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
@@ -1999,7 +1999,7 @@
     "tag": "NIGHT OUT",
     "code": "1433/133/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Oversize gömlek elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "V yaka drapeli elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2055,8 +2055,8 @@
   },
   {
     "id": 34,
-    "slug": "kısa-kaşe-ceket-34",
-    "title": "Kısa kaşe ceket",
+    "slug": "kapitone-kisa-ceket-34",
+    "title": "Kapitone kısa ceket",
     "price": 2190,
     "badge": "YENİ",
     "image": "/images/ceket/ceket_4.webp",
@@ -2065,7 +2065,7 @@
     "tag": "NEW COLLECTION",
     "code": "1434/134/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kısa kaşe ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kapitone kısa ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2109,8 +2109,8 @@
   },
   {
     "id": 35,
-    "slug": "dantel-yakalı-uzun-kollu-üst-35",
-    "title": "Dantel yakalı uzun kollu üst",
+    "slug": "v-yaka-basic-tisort-35",
+    "title": "V yaka basic tişört",
     "price": 1590,
     "image": "/images/tişört/tişört_4.webp",
     "category": "tisort",
@@ -2118,7 +2118,7 @@
     "tag": "NIGHT OUT",
     "code": "1435/135/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Dantel yakalı uzun kollu üst. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "V yaka basic tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2168,8 +2168,8 @@
   },
   {
     "id": 36,
-    "slug": "balıkçı-yaka-fitilli-kazak-36",
-    "title": "Balıkçı yaka fitilli kazak",
+    "slug": "kisa-kesim-orgu-hirka-36",
+    "title": "Kısa kesim örgü hırka",
     "price": 1790,
     "image": "/images/triko/triko_4.webp",
     "category": "triko",
@@ -2177,7 +2177,7 @@
     "tag": "NEW COLLECTION",
     "code": "1436/136/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Balıkçı yaka fitilli kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kısa kesim örgü hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2233,8 +2233,8 @@
   },
   {
     "id": 37,
-    "slug": "kısa-kesim-keten-gömlek-37",
-    "title": "Kısa kesim keten gömlek",
+    "slug": "saten-dugmeli-gomlek-37",
+    "title": "Saten düğmeli gömlek",
     "price": 1990,
     "oldPrice": 2390,
     "badge": "İNDİRİM",
@@ -2244,7 +2244,7 @@
     "tag": "NIGHT OUT",
     "code": "1437/137/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kısa kesim keten gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Saten düğmeli gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2355,8 +2355,8 @@
   },
   {
     "id": 39,
-    "slug": "düz-günlük-sneaker-39",
-    "title": "Düz günlük sneaker",
+    "slug": "sivri-burun-topuklu-ayakkabi-39",
+    "title": "Sivri burun topuklu ayakkabı",
     "price": 2390,
     "image": "/images/latest/latest-09.jpg",
     "category": "ayakkabi",
@@ -2364,7 +2364,7 @@
     "tag": "NIGHT OUT",
     "code": "1439/139/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Düz günlük sneaker. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Sivri burun topuklu ayakkabı. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2482,8 +2482,8 @@
   },
   {
     "id": 41,
-    "slug": "d85-mom-fit-jean-41",
-    "title": "D85 mom fit jean",
+    "slug": "slim-fit-yuksek-bel-jean-41",
+    "title": "Slim fit yüksek bel jean",
     "price": 2190,
     "image": "/images/jean_5.webp",
     "category": "jean",
@@ -2491,7 +2491,7 @@
     "tag": "NIGHT OUT",
     "code": "1441/141/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "D85 mom fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Slim fit yüksek bel jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2546,8 +2546,8 @@
   },
   {
     "id": 42,
-    "slug": "straight-fit-suni-deri-pantolon-42",
-    "title": "Straight fit suni deri pantolon",
+    "slug": "bengalina-yuksek-bel-pantolon-42",
+    "title": "Bengalina yüksek bel pantolon",
     "price": 1890,
     "image": "/images/pantolon/pant_5.webp",
     "category": "pantolon",
@@ -2555,7 +2555,7 @@
     "tag": "NIGHT OUT",
     "code": "1442/142/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Straight fit suni deri pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Bengalina yüksek bel pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2616,8 +2616,8 @@
   },
   {
     "id": 43,
-    "slug": "asimetrik-kesim-gece-elbisesi-43",
-    "title": "Asimetrik kesim gece elbisesi",
+    "slug": "askili-keten-elbise-43",
+    "title": "Askılı keten elbise",
     "price": 1190,
     "badge": "YENİ",
     "image": "/images/elbise/elbise_5.webp",
@@ -2626,7 +2626,7 @@
     "tag": "NIGHT OUT",
     "code": "1443/143/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Asimetrik kesim gece elbisesi. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Askılı keten elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2670,8 +2670,8 @@
   },
   {
     "id": 44,
-    "slug": "yıkamalı-denim-ceket-44",
-    "title": "Yıkamalı denim ceket",
+    "slug": "kruvaze-yunlu-ceket-44",
+    "title": "Kruvaze yünlü ceket",
     "price": 1990,
     "image": "/images/ceket/ceket_5.webp",
     "category": "ceket",
@@ -2679,7 +2679,7 @@
     "tag": "NEW COLLECTION",
     "code": "1444/144/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Yıkamalı denim ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kruvaze yünlü ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2729,8 +2729,8 @@
   },
   {
     "id": 45,
-    "slug": "kare-yaka-fitilli-t-shirt-45",
-    "title": "Kare yaka fitilli t-shirt",
+    "slug": "bisiklet-yaka-tisort-45",
+    "title": "Bisiklet yaka tişört",
     "price": 1590,
     "oldPrice": 1990,
     "badge": "İNDİRİM",
@@ -2740,7 +2740,7 @@
     "tag": "NIGHT OUT",
     "code": "1445/145/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kare yaka fitilli t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Bisiklet yaka tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2796,8 +2796,8 @@
   },
   {
     "id": 46,
-    "slug": "kısa-kesim-örgü-hırka-46",
-    "title": "Kısa kesim örgü hırka",
+    "slug": "fitilli-triko-ust-46",
+    "title": "Fitilli triko üst",
     "price": 1790,
     "badge": "YENİ",
     "image": "/images/triko/triko_5.webp",
@@ -2806,7 +2806,7 @@
     "tag": "NEW COLLECTION",
     "code": "1446/146/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kısa kesim örgü hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Fitilli triko üst. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2850,8 +2850,8 @@
   },
   {
     "id": 47,
-    "slug": "fiyonk-yakalı-bluz-47",
-    "title": "Fiyonk yakalı bluz",
+    "slug": "kisa-kesim-gomlek-47",
+    "title": "Kısa kesim gömlek",
     "price": 1990,
     "image": "/images/latest/latest-06.jpg",
     "category": "gomlek",
@@ -2859,7 +2859,7 @@
     "tag": "NIGHT OUT",
     "code": "1447/147/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Fiyonk yakalı bluz. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kısa kesim gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -2982,8 +2982,8 @@
   },
   {
     "id": 49,
-    "slug": "ince-bantlı-topuklu-sandalet-49",
-    "title": "İnce bantlı topuklu sandalet",
+    "slug": "gunluk-beyaz-sneaker-49",
+    "title": "Günlük beyaz sneaker",
     "price": 2390,
     "oldPrice": 2790,
     "badge": "İNDİRİM",
@@ -2993,7 +2993,7 @@
     "tag": "NIGHT OUT",
     "code": "1449/149/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "İnce bantlı topuklu sandalet. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Günlük beyaz sneaker. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3104,8 +3104,8 @@
   },
   {
     "id": 51,
-    "slug": "d80-barrel-fit-jean-51",
-    "title": "D80 barrel fit jean",
+    "slug": "d92-straight-fit-genis-paca-jean-51",
+    "title": "D92 Straight fit geniş paça jean",
     "price": 1990,
     "image": "/images/jean_6.webp",
     "category": "jean",
@@ -3113,7 +3113,7 @@
     "tag": "NIGHT OUT",
     "code": "1451/151/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "D80 barrel fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "D92 Straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3174,8 +3174,8 @@
   },
   {
     "id": 52,
-    "slug": "kemerli-dökümlü-düz-kesim-pantolon-52",
-    "title": "Kemerli dökümlü düz kesim pantolon",
+    "slug": "yuksek-bel-bol-paca-pantolon-52",
+    "title": "Yüksek bel bol paça pantolon",
     "price": 1890,
     "badge": "YENİ",
     "image": "/images/pantolon/pant_6.webp",
@@ -3184,7 +3184,7 @@
     "tag": "NEW COLLECTION",
     "code": "1452/152/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kemerli dökümlü düz kesim pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Yüksek bel bol paça pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3233,8 +3233,8 @@
   },
   {
     "id": 53,
-    "slug": "dantel-detaylı-mini-elbise-53",
-    "title": "Dantel detaylı mini elbise",
+    "slug": "saten-midi-elbise-53",
+    "title": "Saten midi elbise",
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
@@ -3244,7 +3244,7 @@
     "tag": "NIGHT OUT",
     "code": "1453/153/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Dantel detaylı mini elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Saten midi elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3294,8 +3294,8 @@
   },
   {
     "id": 54,
-    "slug": "basic-dik-yaka-suni-kürk-ceket-54",
-    "title": "Basic dik yaka suni kürk ceket",
+    "slug": "dik-yakali-balon-ceket-54",
+    "title": "Dik yakalı balon ceket",
     "price": 3490,
     "image": "/images/ceket/ceket_6.webp",
     "category": "ceket",
@@ -3303,7 +3303,7 @@
     "tag": "NEW COLLECTION",
     "code": "1454/154/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Basic dik yaka suni kürk ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Dik yakalı balon ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3359,8 +3359,8 @@
   },
   {
     "id": 55,
-    "slug": "kaşmir-uzun-kollu-v-yaka-t-shirt-55",
-    "title": "Kaşmir uzun kollu V yaka t-shirt",
+    "slug": "basic-pamuklu-tisort-55",
+    "title": "Basic pamuklu tişört",
     "price": 1590,
     "badge": "YENİ",
     "image": "/images/tişört/tişört_6.webp",
@@ -3369,7 +3369,7 @@
     "tag": "NIGHT OUT",
     "code": "1455/155/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kaşmir uzun kollu V yaka t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Basic pamuklu tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3413,8 +3413,8 @@
   },
   {
     "id": 56,
-    "slug": "bisiklet-yaka-yumuşak-kazak-56",
-    "title": "Bisiklet yaka yumuşak kazak",
+    "slug": "oversize-orgu-triko-kazak-56",
+    "title": "Oversize örgü triko kazak",
     "price": 1790,
     "image": "/images/triko/triko_6.webp",
     "category": "triko",
@@ -3422,7 +3422,7 @@
     "tag": "NEW COLLECTION",
     "code": "1456/156/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Bisiklet yaka yumuşak kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Oversize örgü triko kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3472,8 +3472,8 @@
   },
   {
     "id": 57,
-    "slug": "poplin-oversize-gömlek-57",
-    "title": "Poplin oversize gömlek",
+    "slug": "oversize-poplin-gomlek-57",
+    "title": "Oversize poplin gömlek",
     "price": 1990,
     "oldPrice": 2390,
     "badge": "İNDİRİM",
@@ -3483,7 +3483,7 @@
     "tag": "NIGHT OUT",
     "code": "1457/157/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Poplin oversize gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Oversize poplin gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3601,8 +3601,8 @@
   },
   {
     "id": 59,
-    "slug": "topuklu-sivri-burun-çizme-59",
-    "title": "Topuklu sivri burun çizme",
+    "slug": "suni-deri-topuklu-bot-59",
+    "title": "Suni deri topuklu bot",
     "price": 2390,
     "image": "/images/latest/latest-09.jpg",
     "category": "ayakkabi",
@@ -3610,7 +3610,7 @@
     "tag": "NIGHT OUT",
     "code": "1459/159/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Topuklu sivri burun çizme. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Suni deri topuklu bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3733,8 +3733,8 @@
   },
   {
     "id": 61,
-    "slug": "d92-straight-fit-geniş-paça-jean-61",
-    "title": "D92 straight fit geniş paça jean",
+    "slug": "yuksek-bel-mom-jean-61",
+    "title": "Yüksek bel mom jean",
     "price": 2190,
     "badge": "YENİ",
     "image": "/images/jean_7.webp",
@@ -3743,7 +3743,7 @@
     "tag": "NIGHT OUT",
     "code": "1461/161/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "D92 straight fit geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Yüksek bel mom jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3792,8 +3792,8 @@
   },
   {
     "id": 62,
-    "slug": "ayarlanabilir-düğmeli-klasik-pantolon-62",
-    "title": "Ayarlanabilir düğmeli klasik pantolon",
+    "slug": "pileli-kumas-pantolon-62",
+    "title": "Pileli kumaş pantolon",
     "price": 1890,
     "image": "/images/pantolon/pant_7.webp",
     "category": "pantolon",
@@ -3801,7 +3801,7 @@
     "tag": "NEW COLLECTION",
     "code": "1462/162/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Ayarlanabilir düğmeli klasik pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Pileli kumaş pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3856,8 +3856,8 @@
   },
   {
     "id": 63,
-    "slug": "saten-askılı-midi-elbise-63",
-    "title": "Saten askılı midi elbise",
+    "slug": "buzgulu-mini-elbise-63",
+    "title": "Büzgülü mini elbise",
     "price": 1190,
     "image": "/images/elbise/elbise_7.webp",
     "category": "elbise",
@@ -3865,7 +3865,7 @@
     "tag": "NIGHT OUT",
     "code": "1463/163/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Saten askılı midi elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Büzgülü mini elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3921,8 +3921,8 @@
   },
   {
     "id": 64,
-    "slug": "oversize-suni-deri-biker-ceket-64",
-    "title": "Oversize suni deri biker ceket",
+    "slug": "oversize-suni-deri-ceket-64",
+    "title": "Oversize suni deri ceket",
     "price": 2890,
     "badge": "YENİ",
     "image": "/images/ceket/ceket_7.webp",
@@ -3931,7 +3931,7 @@
     "tag": "NEW COLLECTION",
     "code": "1464/164/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Oversize suni deri biker ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Oversize suni deri ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -3975,8 +3975,8 @@
   },
   {
     "id": 65,
-    "slug": "fitted-fit-basic-t-shirt-65",
-    "title": "Fitted fit basic t-shirt",
+    "slug": "oversize-baskili-tisort-65",
+    "title": "Oversize baskılı tişört",
     "price": 1590,
     "oldPrice": 1990,
     "badge": "İNDİRİM",
@@ -3986,7 +3986,7 @@
     "tag": "NIGHT OUT",
     "code": "1465/165/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Fitted fit basic t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Oversize baskılı tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4036,8 +4036,8 @@
   },
   {
     "id": 66,
-    "slug": "v-yaka-düğmeli-hırka-66",
-    "title": "V yaka düğmeli hırka",
+    "slug": "yumusak-dokulu-hirka-66",
+    "title": "Yumuşak dokulu hırka",
     "price": 1790,
     "image": "/images/triko/triko_7.webp",
     "category": "triko",
@@ -4045,7 +4045,7 @@
     "tag": "NEW COLLECTION",
     "code": "1466/166/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "V yaka düğmeli hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Yumuşak dokulu hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4101,8 +4101,8 @@
   },
   {
     "id": 67,
-    "slug": "saten-dökümlü-gömlek-67",
-    "title": "Saten dökümlü gömlek",
+    "slug": "keten-karisimli-gomlek-67",
+    "title": "Keten karışımlı gömlek",
     "price": 1990,
     "badge": "YENİ",
     "image": "/images/latest/latest-06.jpg",
@@ -4111,7 +4111,7 @@
     "tag": "NIGHT OUT",
     "code": "1467/167/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Saten dökümlü gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Keten karışımlı gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4222,8 +4222,8 @@
   },
   {
     "id": 69,
-    "slug": "kalın-tabanlı-chelsea-bot-69",
-    "title": "Kalın tabanlı chelsea bot",
+    "slug": "suni-deri-duz-stretch-bot-69",
+    "title": "Suni deri düz stretch bot",
     "price": 2390,
     "oldPrice": 2790,
     "badge": "İNDİRİM",
@@ -4233,7 +4233,7 @@
     "tag": "NIGHT OUT",
     "code": "1469/169/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kalın tabanlı chelsea bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Suni deri düz stretch bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4351,8 +4351,8 @@
   },
   {
     "id": 71,
-    "slug": "d91-düşük-bel-geniş-paça-jean-71",
-    "title": "D91 düşük bel geniş paça jean",
+    "slug": "wide-leg-bol-paca-jean-71",
+    "title": "Wide leg bol paça jean",
     "price": 2190,
     "image": "/images/jean_8.webp",
     "category": "jean",
@@ -4360,7 +4360,7 @@
     "tag": "NIGHT OUT",
     "code": "1471/171/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "D91 düşük bel geniş paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Wide leg bol paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4415,8 +4415,8 @@
   },
   {
     "id": 72,
-    "slug": "yumuşak-dokulu-palazzo-jogger-pantolon-72",
-    "title": "Yumuşak dokulu palazzo jogger pantolon",
+    "slug": "genis-paca-kargo-pantolon-72",
+    "title": "Geniş paça kargo pantolon",
     "price": 1890,
     "image": "/images/pantolon/pant_8.webp",
     "category": "pantolon",
@@ -4424,7 +4424,7 @@
     "tag": "NEW COLLECTION",
     "code": "1472/172/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Yumuşak dokulu palazzo jogger pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Geniş paça kargo pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4485,8 +4485,8 @@
   },
   {
     "id": 73,
-    "slug": "triko-bodycon-elbise-73",
-    "title": "Triko bodycon elbise",
+    "slug": "ribanali-uzun-elbise-73",
+    "title": "Ribanalı uzun elbise",
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
@@ -4496,7 +4496,7 @@
     "tag": "NIGHT OUT",
     "code": "1473/173/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Triko bodycon elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Ribanalı uzun elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4540,8 +4540,8 @@
   },
   {
     "id": 74,
-    "slug": "kruveze-kesim-blazer-ceket-74",
-    "title": "Kruveze kesim blazer ceket",
+    "slug": "klasik-kesim-blazer-ceket-74",
+    "title": "Klasik kesim blazer ceket",
     "price": 3890,
     "image": "/images/ceket/ceket_8.webp",
     "category": "ceket",
@@ -4549,7 +4549,7 @@
     "tag": "NEW COLLECTION",
     "code": "1474/174/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kruveze kesim blazer ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Klasik kesim blazer ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4599,8 +4599,8 @@
   },
   {
     "id": 75,
-    "slug": "baskılı-oversize-t-shirt-75",
-    "title": "Baskılı oversize t-shirt",
+    "slug": "fitilli-kisa-kol-tisort-75",
+    "title": "Fitilli kısa kol tişört",
     "price": 1590,
     "image": "/images/tişört/tişört_8.webp",
     "category": "tisort",
@@ -4608,7 +4608,7 @@
     "tag": "NIGHT OUT",
     "code": "1475/175/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Baskılı oversize t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Fitilli kısa kol tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4664,8 +4664,8 @@
   },
   {
     "id": 76,
-    "slug": "çizgili-oversize-triko-76",
-    "title": "Çizgili oversize triko",
+    "slug": "balikci-yaka-triko-76",
+    "title": "Balıkçı yaka triko",
     "price": 1790,
     "badge": "YENİ",
     "image": "/images/triko/triko_8.webp",
@@ -4674,7 +4674,7 @@
     "tag": "NEW COLLECTION",
     "code": "1476/176/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Çizgili oversize triko. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Balıkçı yaka triko. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4718,8 +4718,8 @@
   },
   {
     "id": 77,
-    "slug": "çizgili-boyfriend-gömlek-77",
-    "title": "Çizgili boyfriend gömlek",
+    "slug": "cizgili-klasik-gomlek-77",
+    "title": "Çizgili klasik gömlek",
     "price": 1990,
     "oldPrice": 2390,
     "badge": "İNDİRİM",
@@ -4729,7 +4729,7 @@
     "tag": "NIGHT OUT",
     "code": "1477/177/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Çizgili boyfriend gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Çizgili klasik gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4852,8 +4852,8 @@
   },
   {
     "id": 79,
-    "slug": "klasik-rugan-loafer-79",
-    "title": "Klasik rugan loafer",
+    "slug": "bagcikli-postal-bot-79",
+    "title": "Bağcıklı postal bot",
     "price": 2390,
     "badge": "YENİ",
     "image": "/images/latest/latest-09.jpg",
@@ -4862,7 +4862,7 @@
     "tag": "NIGHT OUT",
     "code": "1479/179/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Klasik rugan loafer. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Bağcıklı postal bot. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -4973,8 +4973,8 @@
   },
   {
     "id": 81,
-    "slug": "çapraz-belli-baggy-jean-81",
-    "title": "Çapraz belli baggy jean",
+    "slug": "flared-ispanyol-paca-jean-81",
+    "title": "Flared ispanyol paça jean",
     "price": 2190,
     "image": "/images/jean_9.webp",
     "category": "jean",
@@ -4982,7 +4982,7 @@
     "tag": "NIGHT OUT",
     "code": "1481/181/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Çapraz belli baggy jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Flared ispanyol paça jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5043,8 +5043,8 @@
   },
   {
     "id": 82,
-    "slug": "bengalina-yüksek-bel-çan-pantolon-82",
-    "title": "Bengalina yüksek bel çan pantolon",
+    "slug": "straight-fit-pantolon-82",
+    "title": "Straight fit pantolon",
     "price": 1690,
     "badge": "YENİ",
     "image": "/images/pantolon/pant_9.webp",
@@ -5053,7 +5053,7 @@
     "tag": "NIGHT OUT",
     "code": "1482/182/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Bengalina yüksek bel çan pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Straight fit pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5102,8 +5102,8 @@
   },
   {
     "id": 83,
-    "slug": "oversize-gömlek-elbise-83",
-    "title": "Oversize gömlek elbise",
+    "slug": "v-yaka-drapeli-elbise-83",
+    "title": "V yaka drapeli elbise",
     "price": 1190,
     "image": "/images/elbise/elbise_9.webp",
     "category": "elbise",
@@ -5111,7 +5111,7 @@
     "tag": "NIGHT OUT",
     "code": "1483/183/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Oversize gömlek elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "V yaka drapeli elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5161,8 +5161,8 @@
   },
   {
     "id": 84,
-    "slug": "kısa-kaşe-ceket-84",
-    "title": "Kısa kaşe ceket",
+    "slug": "kapitone-kisa-ceket-84",
+    "title": "Kapitone kısa ceket",
     "price": 2590,
     "image": "/images/ceket/ceket_9.webp",
     "category": "ceket",
@@ -5170,7 +5170,7 @@
     "tag": "NEW COLLECTION",
     "code": "1484/184/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kısa kaşe ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kapitone kısa ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5226,8 +5226,8 @@
   },
   {
     "id": 85,
-    "slug": "dantel-yakalı-uzun-kollu-üst-85",
-    "title": "Dantel yakalı uzun kollu üst",
+    "slug": "v-yaka-basic-tisort-85",
+    "title": "V yaka basic tişört",
     "price": 1590,
     "oldPrice": 1990,
     "badge": "İNDİRİM",
@@ -5237,7 +5237,7 @@
     "tag": "NIGHT OUT",
     "code": "1485/185/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Dantel yakalı uzun kollu üst. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "V yaka basic tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5281,8 +5281,8 @@
   },
   {
     "id": 86,
-    "slug": "balıkçı-yaka-fitilli-kazak-86",
-    "title": "Balıkçı yaka fitilli kazak",
+    "slug": "kisa-kesim-orgu-hirka-86",
+    "title": "Kısa kesim örgü hırka",
     "price": 1790,
     "image": "/images/triko/triko_9.webp",
     "category": "triko",
@@ -5290,7 +5290,7 @@
     "tag": "NEW COLLECTION",
     "code": "1486/186/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Balıkçı yaka fitilli kazak. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kısa kesim örgü hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5340,8 +5340,8 @@
   },
   {
     "id": 87,
-    "slug": "kısa-kesim-keten-gömlek-87",
-    "title": "Kısa kesim keten gömlek",
+    "slug": "saten-dugmeli-gomlek-87",
+    "title": "Saten düğmeli gömlek",
     "price": 1990,
     "image": "/images/latest/latest-06.jpg",
     "category": "gomlek",
@@ -5349,7 +5349,7 @@
     "tag": "NIGHT OUT",
     "code": "1487/187/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kısa kesim keten gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Saten düğmeli gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5467,8 +5467,8 @@
   },
   {
     "id": 89,
-    "slug": "düz-günlük-sneaker-89",
-    "title": "Düz günlük sneaker",
+    "slug": "sivri-burun-topuklu-ayakkabi-89",
+    "title": "Sivri burun topuklu ayakkabı",
     "price": 2390,
     "oldPrice": 2790,
     "badge": "İNDİRİM",
@@ -5478,7 +5478,7 @@
     "tag": "NIGHT OUT",
     "code": "1489/189/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Düz günlük sneaker. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Sivri burun topuklu ayakkabı. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5601,8 +5601,8 @@
   },
   {
     "id": 91,
-    "slug": "d85-mom-fit-jean-91",
-    "title": "D85 mom fit jean",
+    "slug": "slim-fit-yuksek-bel-jean-91",
+    "title": "Slim fit yüksek bel jean",
     "price": 1990,
     "badge": "YENİ",
     "image": "/images/jean_10.webp",
@@ -5611,7 +5611,7 @@
     "tag": "NIGHT OUT",
     "code": "1491/191/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "D85 mom fit jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Slim fit yüksek bel jean. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%99 pamuk, %1 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5660,8 +5660,8 @@
   },
   {
     "id": 92,
-    "slug": "kemerli-dökümlü-düz-kesim-pantolon-92",
-    "title": "Kemerli dökümlü düz kesim pantolon",
+    "slug": "bengalina-yuksek-bel-pantolon-92",
+    "title": "Bengalina yüksek bel pantolon",
     "price": 1890,
     "image": "/images/pantolon/pant_10.webp",
     "category": "pantolon",
@@ -5669,7 +5669,7 @@
     "tag": "NEW COLLECTION",
     "code": "1492/192/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kemerli dökümlü düz kesim pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Bengalina yüksek bel pantolon. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5724,8 +5724,8 @@
   },
   {
     "id": 93,
-    "slug": "asimetrik-kesim-gece-elbisesi-93",
-    "title": "Asimetrik kesim gece elbisesi",
+    "slug": "askili-keten-elbise-93",
+    "title": "Askılı keten elbise",
     "price": 1190,
     "oldPrice": 1590,
     "badge": "İNDİRİM",
@@ -5735,7 +5735,7 @@
     "tag": "NIGHT OUT",
     "code": "1493/193/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Asimetrik kesim gece elbisesi. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Askılı keten elbise. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5785,8 +5785,8 @@
   },
   {
     "id": 94,
-    "slug": "yıkamalı-denim-ceket-94",
-    "title": "Yıkamalı denim ceket",
+    "slug": "kruvaze-yunlu-ceket-94",
+    "title": "Kruvaze yünlü ceket",
     "price": 3290,
     "badge": "YENİ",
     "image": "/images/ceket/ceket_10.webp",
@@ -5795,7 +5795,7 @@
     "tag": "NEW COLLECTION",
     "code": "1494/194/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Yıkamalı denim ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kruvaze yünlü ceket. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5839,8 +5839,8 @@
   },
   {
     "id": 95,
-    "slug": "kare-yaka-fitilli-t-shirt-95",
-    "title": "Kare yaka fitilli t-shirt",
+    "slug": "bisiklet-yaka-tisort-95",
+    "title": "Bisiklet yaka tişört",
     "price": 1590,
     "image": "/images/tişört/tişört_10.webp",
     "category": "tisort",
@@ -5848,7 +5848,7 @@
     "tag": "NIGHT OUT",
     "code": "1495/195/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kare yaka fitilli t-shirt. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Bisiklet yaka tişört. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5898,8 +5898,8 @@
   },
   {
     "id": 96,
-    "slug": "kısa-kesim-örgü-hırka-96",
-    "title": "Kısa kesim örgü hırka",
+    "slug": "fitilli-triko-ust-96",
+    "title": "Fitilli triko üst",
     "price": 1790,
     "image": "/images/triko/triko_10.webp",
     "category": "triko",
@@ -5907,7 +5907,7 @@
     "tag": "NEW COLLECTION",
     "code": "1496/196/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Kısa kesim örgü hırka. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Fitilli triko üst. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -5957,8 +5957,8 @@
   },
   {
     "id": 97,
-    "slug": "fiyonk-yakalı-bluz-97",
-    "title": "Fiyonk yakalı bluz",
+    "slug": "kisa-kesim-gomlek-97",
+    "title": "Kısa kesim gömlek",
     "price": 1990,
     "oldPrice": 2390,
     "badge": "İNDİRİM",
@@ -5968,7 +5968,7 @@
     "tag": "NIGHT OUT",
     "code": "1497/197/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "Fiyonk yakalı bluz. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Kısa kesim gömlek. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
@@ -6079,8 +6079,8 @@
   },
   {
     "id": 99,
-    "slug": "ince-bantlı-topuklu-sandalet-99",
-    "title": "İnce bantlı topuklu sandalet",
+    "slug": "gunluk-beyaz-sneaker-99",
+    "title": "Günlük beyaz sneaker",
     "price": 2390,
     "image": "/images/latest/latest-09.jpg",
     "category": "ayakkabi",
@@ -6088,7 +6088,7 @@
     "tag": "NIGHT OUT",
     "code": "1499/199/712",
     "modelInfo": "MODELİN BOYU: 173 CM - MODELİN GİYDİĞİ BEDEN: 36",
-    "description": "İnce bantlı topuklu sandalet. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
+    "description": "Günlük beyaz sneaker. Günlük ve şehir stiline uygun, modern kalıplı yeni sezon tasarımı.",
     "materialOuter": "%65 polyester, %30 viskoz, %5 elastan",
     "materialLining": "%100 pamuk",
     "sizes": [
