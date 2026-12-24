@@ -1,8 +1,18 @@
 <script setup lang="ts">
 import { useCartStore } from '../stores/cart'
 
+interface CatalogProduct {
+  id: string | number
+  slug: string
+  title: string
+  price: number
+  category?: string
+  description?: string
+  images?: string[]
+}
+
 const cartStore = useCartStore()
-const { favorites } = useUserData()
+const { favorites, toggleFavorite } = useUserData()
 const route = useRoute()
 const isHomePage = computed(() => route.path === '/')
 const isCategoryPage = computed(() => route.path.startsWith('/category/'))
@@ -125,27 +135,63 @@ function handleMenuItemClick(item: MenuItem, e: MouseEvent) {
   closeMenu()
 }
 
-const recommendedItems = [
-  { id: 1, slug: 'd92-straight-fit-genis-paca-jean', title: 'D92 Straight fit geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-06.jpg' },
-  { id: 2, slug: 'ayarlanabilir-dugmeli-kisa-paca-pantolon', title: 'Ayarlanabilir düğmeli klasik pantolon', price: '1.890,00 TL', image: '/images/latest/latest-10.jpg' },
-  { id: 3, slug: 'd80-barrel-fit-jean-1', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg' },
-  { id: 4, slug: 'd92-straight-fit-genis-paca-jean-2', title: 'D92 Straight fit geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-08.jpg' },
-  { id: 5, slug: 'd80-barrel-fit-jean-2', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-01.jpg' },
-  { id: 6, slug: 'd91-dusuk-bel-genis-paca-jean', title: 'D91 düşük bel geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-06.jpg' },
-  { id: 7, slug: 'd91-dusuk-bel-genis-paca-jean-2', title: 'D91 düşük bel geniş paça jean', price: '1.990,00 TL', image: '/images/latest/latest-08.jpg' },
-  { id: 8, slug: 'leopar-desenli-flok-baskili-jean', title: 'Leopar desenli flok baskılı jean', price: '2.890,00 TL', image: '/images/latest/latest-09.jpg' },
-  { id: 9, slug: 'd80-barrel-fit-jean-3', title: 'D80 barrel fit jean', price: '2.190,00 TL', image: '/images/latest/latest-10.jpg' }
-]
+const { fetchProducts } = useProducts()
+const allProducts = ref<CatalogProduct[]>([])
+const isCatalogLoading = ref(false)
 
-const filteredRecommended = computed(() => {
+async function ensureCatalogLoaded() {
+  if (allProducts.value.length > 0 || isCatalogLoading.value) return
+  isCatalogLoading.value = true
+  try {
+    const res: unknown = await fetchProducts({ limit: 200 })
+    if (Array.isArray(res)) {
+      allProducts.value = res as CatalogProduct[]
+    } else if (res && typeof res === 'object') {
+      const record = res as Record<string, unknown>
+      if (Array.isArray(record.products)) {
+        allProducts.value = record.products as CatalogProduct[]
+      } else if (Array.isArray(record.data)) {
+        allProducts.value = record.data as CatalogProduct[]
+      } else {
+        allProducts.value = []
+      }
+    } else {
+      allProducts.value = []
+    }
+  } catch {
+    allProducts.value = []
+  } finally {
+    isCatalogLoading.value = false
+  }
+}
+
+function formatPrice(price: number): string {
+  return `${price.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} TL`
+}
+
+function getProductImage(product: CatalogProduct): string {
+  return product.images?.[0] || '/images/latest/latest-01.jpg'
+}
+
+function isFavorited(productId: string | number): boolean {
+  return favorites.value.includes(String(productId))
+}
+
+const filteredProducts = computed(() => {
   const q = overlaySearch.value.trim().toLowerCase()
-  if (!q) return recommendedItems
-  return recommendedItems.filter((item) => item.title.toLowerCase().includes(q))
+  if (!q) {
+    return allProducts.value.slice(0, 16)
+  }
+  return allProducts.value.filter((p: CatalogProduct) => {
+    const haystack = `${p.title} ${p.category ?? ''} ${p.slug} ${p.description ?? ''}`.toLowerCase()
+    return haystack.includes(q)
+  })
 })
 
 function openSearchOverlay() {
   closeMenu()
   isSearchOpen.value = true
+  void ensureCatalogLoaded()
   nextTick(() => {
     searchInputRef.value?.focus()
   })
@@ -291,31 +337,57 @@ async function handleDrawerSearch() {
         </div>
 
         <div class="recommended-section">
-          <h3 class="recommended-title">SENİN İÇİN ÖNERİLENLER</h3>
+          <h3 class="recommended-title">
+            {{ overlaySearch.trim() ? `ARAMA SONUÇLARI (${filteredProducts.length})` : 'SENİN İÇİN ÖNERİLENLER' }}
+          </h3>
 
-          <div class="recommended-carousel-wrap">
+          <p v-if="isCatalogLoading" class="recommended-empty">Ürünler yükleniyor...</p>
+          <p v-else-if="filteredProducts.length === 0" class="recommended-empty">
+            "{{ overlaySearch.trim() }}" için ürün bulunamadı. Enter ile tüm arama sayfasına gidebilirsin.
+          </p>
+
+          <div v-else class="recommended-carousel-wrap">
             <div ref="recommendedRef" class="recommended-carousel">
               <NuxtLink
-                v-for="item in filteredRecommended"
+                v-for="item in filteredProducts"
                 :key="item.id"
                 :to="`/product/${item.slug}`"
                 class="recommended-card"
                 @click="closeSearchOverlay"
               >
                 <div class="recommended-image-wrap">
-                  <img :src="item.image" :alt="item.title" class="recommended-image" />
-                  <span class="recommended-heart" aria-label="Favorilere ekle" @click.prevent>
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <img :src="getProductImage(item)" :alt="item.title" class="recommended-image" />
+                  <button
+                    type="button"
+                    class="recommended-heart"
+                    :class="{ 'is-active': isFavorited(item.id) }"
+                    aria-label="Favorilere ekle"
+                    @click.prevent.stop="toggleFavorite(String(item.id))"
+                  >
+                    <svg
+                      width="15"
+                      height="15"
+                      viewBox="0 0 24 24"
+                      :fill="isFavorited(item.id) ? 'currentColor' : 'none'"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                    >
                       <path d="M12 20s-7-4.5-9-9.5C1.5 7 3.8 4 7 4c2 0 3.5 1 5 2.8C13.5 5 15 4 17 4c3.2 0 5.5 3 4 6.5C19 15.5 12 20 12 20z" />
                     </svg>
-                  </span>
+                  </button>
                 </div>
                 <p class="recommended-name">{{ item.title }}</p>
-                <p class="recommended-price">{{ item.price }}</p>
+                <p class="recommended-price">{{ formatPrice(item.price) }}</p>
               </NuxtLink>
             </div>
 
-            <button class="recommended-next-btn" aria-label="Sağa kaydır" @click="scrollRecommendedRight">
+            <button
+              v-if="filteredProducts.length > 4"
+              type="button"
+              class="recommended-next-btn"
+              aria-label="Sağa kaydır"
+              @click="scrollRecommendedRight"
+            >
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="9 6 15 12 9 18" />
               </svg>
@@ -751,6 +823,12 @@ async function handleDrawerSearch() {
   margin-bottom: 16px;
 }
 
+.recommended-empty {
+  font-size: 13px;
+  color: #555555;
+  padding: 12px 0;
+}
+
 .recommended-carousel-wrap {
   position: relative;
 }
@@ -794,10 +872,18 @@ async function handleDrawerSearch() {
   position: absolute;
   top: 8px;
   right: 8px;
+  border: none;
+  background: transparent;
+  padding: 0;
   color: #111111;
   display: flex;
   align-items: center;
   justify-content: center;
+  cursor: pointer;
+}
+
+.recommended-heart.is-active {
+  color: #e60023;
 }
 
 .recommended-name {
