@@ -36,6 +36,20 @@ const sampleImages = [
   '/images/latest/latest-10.jpg'
 ]
 
+// Jean kategorisindeki 10 ürünün özel görsel ve fiyat listesi
+const jeanOverrides: Record<number, { image: string; price: number }> = {
+  1:  { image: '/images/products/d-80_barel_fit_ana_görsel_2.webp', price: 2190 },
+  11: { image: '/images/products/jean_2.webp', price: 2190 },
+  21: { image: '/images/products/jean_3.webp', price: 2190 },
+  31: { image: '/images/products/jean_4.webp', price: 1990 },
+  41: { image: '/images/products/jean_5.webp', price: 2190 },
+  51: { image: '/images/products/jean_6.webp', price: 1990 },
+  61: { image: '/images/products/jean_7.webp', price: 2190 },
+  71: { image: '/images/products/jean_8.webp', price: 2190 },
+  81: { image: '/images/products/jean_9.webp', price: 2190 },
+  91: { image: '/images/products/jean_10.webp', price: 1990 }
+}
+
 const colorPalette = [
   { name: 'Açık Mavi', hex: '#9ab4c9' },
   { name: 'Kahverengi', hex: '#3b2b23' },
@@ -64,13 +78,15 @@ const products = Array.from({ length: 100 }, (_, i) => {
   const brand = brands[i % brands.length]!
   const titlePool = baseTitles[cat.slug] ?? ['Yeni sezon ürün']
   const baseTitle = titlePool[Math.floor(i / categories.length) % titlePool.length]!
-  const price = 790 + (i % 10) * 200
-  const hasDiscount = i % 4 === 0
-  const img = sampleImages[i % sampleImages.length]!
+  const customJean = cat.slug === 'jean' ? jeanOverrides[id] : undefined
+
+  const price = customJean ? customJean.price : 790 + (i % 10) * 200
+  const hasDiscount = !customJean && i % 4 === 0
+  const img = customJean ? customJean.image : sampleImages[i % sampleImages.length]!
   const sizes = cat.slug === 'jean' ? ['32', '34', '36', '38', '40', '42'] : cat.slug === 'ayakkabi' ? ['36', '37', '38', '39', '40'] : ['XS', 'S', 'M', 'L', 'XL']
   const variants = colorPalette.slice(0, 3 + (i % 3)).map((c, idx) => ({
     ...c,
-    image: sampleImages[(i + idx) % sampleImages.length]!
+    image: idx === 0 && customJean ? customJean.image : sampleImages[(i + idx) % sampleImages.length]!
   }))
 
   return {
@@ -89,11 +105,13 @@ const products = Array.from({ length: 100 }, (_, i) => {
     materialOuter: cat.slug === 'jean' ? '%99 pamuk, %1 elastan' : '%65 polyester, %30 viskoz, %5 elastan',
     materialLining: '%100 pamuk',
     sizes,
-    gallery: Array.from({ length: 9 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!),
+    gallery: customJean
+      ? [customJean.image, ...Array.from({ length: 8 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!)]
+      : Array.from({ length: 9 }, (_, g) => sampleImages[(i + g) % sampleImages.length]!),
     colors: variants.map((v) => v.hex),
     colorVariants: variants,
     rating: Number((4 + (i % 10) * 0.1).toFixed(1)),
-    inStock: i % 11 !== 0
+    inStock: customJean ? true : i % 11 !== 0
   }
 })
 
@@ -104,7 +122,7 @@ const campaigns = [
 ]
 
 const banners = [
-  { id: 1, title: 'Yeni Sezon Koleksiyonu', subtitle: 'D80 Barrel Fit & Yeni Denimler', image: '/images/latest/latest-01.jpg', link: '/category/jean' },
+  { id: 1, title: 'Yeni Sezon Koleksiyonu', subtitle: 'D80 Barrel Fit & Yeni Denimler', image: '/images/products/d-80_barel_fit_ana_görsel_2.webp', link: '/category/jean' },
   { id: 2, title: 'Night Out', subtitle: 'Gece stiline özel parçalar', image: '/images/latest/latest-06.jpg', link: '/category/elbise' }
 ]
 

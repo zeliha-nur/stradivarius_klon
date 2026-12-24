@@ -3,10 +3,9 @@
     "id": 1,
     "slug": "d80-barrel-fit-jean-1",
     "title": "D80 barrel fit jean",
-    "price": 790,
-    "oldPrice": 1190,
-    "badge": "İNDİRİM",
-    "image": "/images/latest/latest-01.jpg",
+    "price": 2190,
+    "badge": "YENİ",
+    "image": "/images/products/d-80_barel_fit_ana_görsel_2.webp",
     "category": "jean",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -24,6 +23,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/d-80_barel_fit_ana_görsel_2.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -31,8 +31,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -43,7 +42,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/d-80_barel_fit_ana_görsel_2.webp"
       },
       {
         "name": "Kahverengi",
@@ -57,7 +56,7 @@
       }
     ],
     "rating": 4,
-    "inStock": false
+    "inStock": true
   },
   {
     "id": 2,
@@ -637,8 +636,8 @@
     "id": 11,
     "slug": "d92-straight-fit-geniş-paça-jean-11",
     "title": "D92 straight fit geniş paça jean",
-    "price": 790,
-    "image": "/images/latest/latest-01.jpg",
+    "price": 2190,
+    "image": "/images/products/jean_2.webp",
     "category": "jean",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -656,6 +655,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/jean_2.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -663,8 +663,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -676,7 +675,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/jean_2.webp"
       },
       {
         "name": "Kahverengi",
@@ -1274,10 +1273,8 @@
     "id": 21,
     "slug": "d91-düşük-bel-geniş-paça-jean-21",
     "title": "D91 düşük bel geniş paça jean",
-    "price": 790,
-    "oldPrice": 1190,
-    "badge": "İNDİRİM",
-    "image": "/images/latest/latest-01.jpg",
+    "price": 2190,
+    "image": "/images/products/jean_3.webp",
     "category": "jean",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -1295,6 +1292,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/jean_3.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -1302,8 +1300,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -1316,7 +1313,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/jean_3.webp"
       },
       {
         "name": "Kahverengi",
@@ -1919,9 +1916,9 @@
     "id": 31,
     "slug": "çapraz-belli-baggy-jean-31",
     "title": "Çapraz belli baggy jean",
-    "price": 790,
+    "price": 1990,
     "badge": "YENİ",
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/products/jean_4.webp",
     "category": "jean",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -1939,6 +1936,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/jean_4.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -1946,8 +1944,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -1958,7 +1955,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/jean_4.webp"
       },
       {
         "name": "Kahverengi",
@@ -2551,10 +2548,8 @@
     "id": 41,
     "slug": "d85-mom-fit-jean-41",
     "title": "D85 mom fit jean",
-    "price": 790,
-    "oldPrice": 1190,
-    "badge": "İNDİRİM",
-    "image": "/images/latest/latest-01.jpg",
+    "price": 2190,
+    "image": "/images/products/jean_5.webp",
     "category": "jean",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -2572,6 +2567,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/jean_5.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -2579,8 +2575,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -2592,7 +2587,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/jean_5.webp"
       },
       {
         "name": "Kahverengi",
@@ -3190,8 +3185,8 @@
     "id": 51,
     "slug": "d80-barrel-fit-jean-51",
     "title": "D80 barrel fit jean",
-    "price": 790,
-    "image": "/images/latest/latest-01.jpg",
+    "price": 1990,
+    "image": "/images/products/jean_6.webp",
     "category": "jean",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -3209,6 +3204,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/jean_6.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -3216,8 +3212,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -3230,7 +3225,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/jean_6.webp"
       },
       {
         "name": "Kahverengi",
@@ -3834,10 +3829,9 @@
     "id": 61,
     "slug": "d92-straight-fit-geniş-paça-jean-61",
     "title": "D92 straight fit geniş paça jean",
-    "price": 790,
-    "oldPrice": 1190,
-    "badge": "İNDİRİM",
-    "image": "/images/latest/latest-01.jpg",
+    "price": 2190,
+    "badge": "YENİ",
+    "image": "/images/products/jean_7.webp",
     "category": "jean",
     "brand": "casual-edit",
     "tag": "NIGHT OUT",
@@ -3855,6 +3849,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/jean_7.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -3862,8 +3857,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -3874,7 +3868,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/jean_7.webp"
       },
       {
         "name": "Kahverengi",
@@ -4468,8 +4462,8 @@
     "id": 71,
     "slug": "d91-düşük-bel-geniş-paça-jean-71",
     "title": "D91 düşük bel geniş paça jean",
-    "price": 790,
-    "image": "/images/latest/latest-01.jpg",
+    "price": 2190,
+    "image": "/images/products/jean_8.webp",
     "category": "jean",
     "brand": "minimal-line",
     "tag": "NIGHT OUT",
@@ -4487,6 +4481,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/jean_8.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -4494,8 +4489,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -4507,7 +4501,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/jean_8.webp"
       },
       {
         "name": "Kahverengi",
@@ -5105,10 +5099,8 @@
     "id": 81,
     "slug": "çapraz-belli-baggy-jean-81",
     "title": "Çapraz belli baggy jean",
-    "price": 790,
-    "oldPrice": 1190,
-    "badge": "İNDİRİM",
-    "image": "/images/latest/latest-01.jpg",
+    "price": 2190,
+    "image": "/images/products/jean_9.webp",
     "category": "jean",
     "brand": "stradivarius-studio",
     "tag": "NIGHT OUT",
@@ -5126,6 +5118,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/jean_9.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -5133,8 +5126,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -5147,7 +5139,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/jean_9.webp"
       },
       {
         "name": "Kahverengi",
@@ -5750,9 +5742,9 @@
     "id": 91,
     "slug": "d85-mom-fit-jean-91",
     "title": "D85 mom fit jean",
-    "price": 790,
+    "price": 1990,
     "badge": "YENİ",
-    "image": "/images/latest/latest-01.jpg",
+    "image": "/images/products/jean_10.webp",
     "category": "jean",
     "brand": "night-out",
     "tag": "NIGHT OUT",
@@ -5770,6 +5762,7 @@
       "42"
     ],
     "gallery": [
+      "/images/products/jean_10.webp",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
       "/images/latest/latest-08.jpg",
@@ -5777,8 +5770,7 @@
       "/images/latest/latest-10.jpg",
       "/images/latest/latest-01.jpg",
       "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg"
+      "/images/latest/latest-08.jpg"
     ],
     "colors": [
       "#9ab4c9",
@@ -5789,7 +5781,7 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/products/jean_10.webp"
       },
       {
         "name": "Kahverengi",
