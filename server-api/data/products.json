@@ -423,8 +423,8 @@
     "id": 8,
     "slug": "d80-barrel-fit-jean-8",
     "title": "D80 barrel fit jean",
-    "price": 2190,
-    "image": "/images/latest/latest-08.jpg",
+    "price": 1490,
+    "image": "/images/etek/etek_1.webp",
     "category": "etek",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
@@ -441,42 +441,32 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_1.webp",
+      "/images/etek/etek_2.webp",
+      "/images/etek/etek_3.webp",
+      "/images/etek/etek_4.webp",
+      "/images/etek/etek_5.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3",
-      "#162238"
+      "#5a7fa3"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_1.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_2.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
-      },
-      {
-        "name": "Koyu Mavi",
-        "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/etek/etek_3.webp"
       }
     ],
     "rating": 4.7,
@@ -1041,8 +1031,8 @@
     "id": 18,
     "slug": "yırtmaçlı-denim-midi-etek-18",
     "title": "Yırtmaçlı denim midi etek",
-    "price": 2190,
-    "image": "/images/latest/latest-08.jpg",
+    "price": 1690,
+    "image": "/images/etek/etek_2.webp",
     "category": "etek",
     "brand": "str-denim",
     "tag": "NEW COLLECTION",
@@ -1059,48 +1049,38 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_2.webp",
+      "/images/etek/etek_3.webp",
+      "/images/etek/etek_4.webp",
+      "/images/etek/etek_5.webp",
+      "/images/etek/etek_6.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
       "#5a7fa3",
-      "#162238",
-      "#222222"
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_2.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_3.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/etek/etek_4.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
-      },
-      {
-        "name": "Koyu Gri",
-        "hex": "#222222",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/etek/etek_5.webp"
       }
     ],
     "rating": 4.7,
@@ -1663,9 +1643,9 @@
     "id": 28,
     "slug": "suni-deri-kalem-etek-28",
     "title": "Suni deri kalem etek",
-    "price": 2190,
+    "price": 1890,
     "badge": "YENİ",
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/etek/etek_3.webp",
     "category": "etek",
     "brand": "str-teen",
     "tag": "NEW COLLECTION",
@@ -1682,36 +1662,44 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_3.webp",
+      "/images/etek/etek_4.webp",
+      "/images/etek/etek_5.webp",
+      "/images/etek/etek_6.webp",
+      "/images/etek/etek_7.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3"
+      "#5a7fa3",
+      "#162238",
+      "#222222"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_3.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_4.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/etek/etek_5.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/etek/etek_6.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/etek/etek_7.webp"
       }
     ],
     "rating": 4.7,
@@ -2279,7 +2267,7 @@
     "slug": "saten-biyeli-midi-etek-38",
     "title": "Saten biyeli midi etek",
     "price": 2190,
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/etek/etek_4.webp",
     "category": "etek",
     "brand": "basic-essentials",
     "tag": "NEW COLLECTION",
@@ -2296,42 +2284,32 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_4.webp",
+      "/images/etek/etek_5.webp",
+      "/images/etek/etek_6.webp",
+      "/images/etek/etek_7.webp",
+      "/images/etek/etek_8.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3",
-      "#162238"
+      "#5a7fa3"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_4.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_5.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
-      },
-      {
-        "name": "Koyu Mavi",
-        "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/etek/etek_6.webp"
       }
     ],
     "rating": 4.7,
@@ -2895,8 +2873,8 @@
     "id": 48,
     "slug": "fırfırlı-kısa-etek-48",
     "title": "Fırfırlı kısa etek",
-    "price": 2190,
-    "image": "/images/latest/latest-08.jpg",
+    "price": 2390,
+    "image": "/images/etek/etek_5.webp",
     "category": "etek",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
@@ -2913,48 +2891,38 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_5.webp",
+      "/images/etek/etek_6.webp",
+      "/images/etek/etek_7.webp",
+      "/images/etek/etek_8.webp",
+      "/images/etek/etek_9.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
       "#5a7fa3",
-      "#162238",
-      "#222222"
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_5.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_6.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/etek/etek_7.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
-      },
-      {
-        "name": "Koyu Gri",
-        "hex": "#222222",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/etek/etek_8.webp"
       }
     ],
     "rating": 4.7,
@@ -3521,9 +3489,9 @@
     "id": 58,
     "slug": "kemerli-mini-pileli-etek-58",
     "title": "Kemerli mini pileli etek",
-    "price": 2190,
+    "price": 2590,
     "badge": "YENİ",
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/etek/etek_6.webp",
     "category": "etek",
     "brand": "str-denim",
     "tag": "NEW COLLECTION",
@@ -3540,36 +3508,44 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_6.webp",
+      "/images/etek/etek_7.webp",
+      "/images/etek/etek_8.webp",
+      "/images/etek/etek_9.webp",
+      "/images/etek/etek_10.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3"
+      "#5a7fa3",
+      "#162238",
+      "#222222"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_6.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_7.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/etek/etek_8.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/etek/etek_9.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/etek/etek_10.webp"
       }
     ],
     "rating": 4.7,
@@ -4133,8 +4109,8 @@
     "id": 68,
     "slug": "yırtmaçlı-denim-midi-etek-68",
     "title": "Yırtmaçlı denim midi etek",
-    "price": 2190,
-    "image": "/images/latest/latest-08.jpg",
+    "price": 2890,
+    "image": "/images/etek/etek_7.webp",
     "category": "etek",
     "brand": "str-teen",
     "tag": "NEW COLLECTION",
@@ -4151,42 +4127,32 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_7.webp",
+      "/images/etek/etek_8.webp",
+      "/images/etek/etek_9.webp",
+      "/images/etek/etek_10.webp",
+      "/images/etek/etek_1.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3",
-      "#162238"
+      "#5a7fa3"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_7.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_8.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
-      },
-      {
-        "name": "Koyu Mavi",
-        "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/etek/etek_9.webp"
       }
     ],
     "rating": 4.7,
@@ -4753,8 +4719,8 @@
     "id": 78,
     "slug": "suni-deri-kalem-etek-78",
     "title": "Suni deri kalem etek",
-    "price": 2190,
-    "image": "/images/latest/latest-08.jpg",
+    "price": 3190,
+    "image": "/images/etek/etek_8.webp",
     "category": "etek",
     "brand": "basic-essentials",
     "tag": "NEW COLLECTION",
@@ -4771,48 +4737,38 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_8.webp",
+      "/images/etek/etek_9.webp",
+      "/images/etek/etek_10.webp",
+      "/images/etek/etek_1.webp",
+      "/images/etek/etek_2.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
       "#5a7fa3",
-      "#162238",
-      "#222222"
+      "#162238"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_8.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_9.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/etek/etek_10.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
-      },
-      {
-        "name": "Koyu Gri",
-        "hex": "#222222",
-        "image": "/images/latest/latest-06.jpg"
+        "image": "/images/etek/etek_1.webp"
       }
     ],
     "rating": 4.7,
@@ -5375,9 +5331,9 @@
     "id": 88,
     "slug": "saten-biyeli-midi-etek-88",
     "title": "Saten biyeli midi etek",
-    "price": 2190,
+    "price": 3490,
     "badge": "YENİ",
-    "image": "/images/latest/latest-08.jpg",
+    "image": "/images/etek/etek_9.webp",
     "category": "etek",
     "brand": "limited-edition",
     "tag": "NEW COLLECTION",
@@ -5394,36 +5350,44 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_9.webp",
+      "/images/etek/etek_10.webp",
+      "/images/etek/etek_1.webp",
+      "/images/etek/etek_2.webp",
+      "/images/etek/etek_3.webp"
     ],
     "colors": [
       "#9ab4c9",
       "#3b2b23",
-      "#5a7fa3"
+      "#5a7fa3",
+      "#162238",
+      "#222222"
     ],
     "colorVariants": [
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_9.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_10.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/etek/etek_1.webp"
+      },
+      {
+        "name": "Koyu Mavi",
+        "hex": "#162238",
+        "image": "/images/etek/etek_2.webp"
+      },
+      {
+        "name": "Koyu Gri",
+        "hex": "#222222",
+        "image": "/images/etek/etek_3.webp"
       }
     ],
     "rating": 4.7,
@@ -5984,8 +5948,8 @@
     "id": 98,
     "slug": "fırfırlı-kısa-etek-98",
     "title": "Fırfırlı kısa etek",
-    "price": 2190,
-    "image": "/images/latest/latest-08.jpg",
+    "price": 3790,
+    "image": "/images/etek/etek_10.webp",
     "category": "etek",
     "brand": "str-denim",
     "tag": "NEW COLLECTION",
@@ -6002,15 +5966,11 @@
       "XL"
     ],
     "gallery": [
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg",
-      "/images/latest/latest-06.jpg",
-      "/images/latest/latest-08.jpg",
-      "/images/latest/latest-09.jpg",
-      "/images/latest/latest-10.jpg",
-      "/images/latest/latest-01.jpg"
+      "/images/etek/etek_10.webp",
+      "/images/etek/etek_1.webp",
+      "/images/etek/etek_2.webp",
+      "/images/etek/etek_3.webp",
+      "/images/etek/etek_4.webp"
     ],
     "colors": [
       "#9ab4c9",
@@ -6022,22 +5982,22 @@
       {
         "name": "Açık Mavi",
         "hex": "#9ab4c9",
-        "image": "/images/latest/latest-08.jpg"
+        "image": "/images/etek/etek_10.webp"
       },
       {
         "name": "Kahverengi",
         "hex": "#3b2b23",
-        "image": "/images/latest/latest-09.jpg"
+        "image": "/images/etek/etek_1.webp"
       },
       {
         "name": "Orta Mavi",
         "hex": "#5a7fa3",
-        "image": "/images/latest/latest-10.jpg"
+        "image": "/images/etek/etek_2.webp"
       },
       {
         "name": "Koyu Mavi",
         "hex": "#162238",
-        "image": "/images/latest/latest-01.jpg"
+        "image": "/images/etek/etek_3.webp"
       }
     ],
     "rating": 4.7,
